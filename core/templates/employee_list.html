@@ -1,57 +1,222 @@
 {% extends 'base.html' %}
 
-{% block title %}Employee List{% endblock %}
+{% block title %}Employee List - Proflow{% endblock %}
+
+{% block extra_css %}
+<style>
+    .filter-card {
+        padding: 1.25rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .filter-form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        align-items: flex-end;
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.375rem;
+        flex: 1;
+        min-width: 220px;
+    }
+
+    .form-group label {
+        font-size: 0.7rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--ink-muted);
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 0.55rem 0.75rem;
+        font-family: inherit;
+        font-size: 0.875rem;
+        color: var(--ink-primary);
+        background-color: var(--bg-canvas);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-md);
+        outline: none;
+    }
+
+    .form-control:focus {
+        background-color: var(--bg-surface);
+        border-color: var(--ink-primary);
+    }
+
+    .filter-actions {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    .table-wrapper {
+        overflow: hidden;
+    }
+
+    .table-scroll {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        font-size: 0.85rem;
+    }
+
+    .data-table th {
+        background-color: var(--bg-subtle);
+        color: var(--ink-muted);
+        font-size: 0.7rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 0.8rem 1rem;
+        border-bottom: 1px solid var(--border-hairline);
+        white-space: nowrap;
+    }
+
+    .data-table td {
+        padding: 0.875rem 1rem;
+        border-bottom: 1px solid #F0EEE8;
+        color: var(--ink-primary);
+        white-space: nowrap;
+    }
+
+    .data-table tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    .data-table tbody tr:hover {
+        background-color: var(--bg-hover);
+    }
+
+    .emp-link {
+        font-weight: 600;
+        text-decoration: none;
+        color: var(--ink-primary);
+    }
+
+    .emp-link:hover {
+        text-decoration: underline;
+    }
+
+    .text-secondary {
+        color: var(--ink-secondary);
+    }
+
+    .id-code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--ink-primary);
+    }
+
+    .empty-cell {
+        text-align: center;
+        padding: 3rem 1rem !important;
+        color: var(--ink-muted);
+    }
+
+    .pagination-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.875rem 1.25rem;
+        background-color: var(--bg-hover);
+        border-top: 1px solid var(--border-hairline);
+    }
+
+    .pagination-info {
+        font-size: 0.8rem;
+        color: var(--ink-secondary);
+    }
+
+    .pagination-controls {
+        display: flex;
+        align-items: center;
+        gap: 0.375rem;
+    }
+
+    .page-btn {
+        padding: 0.35rem 0.65rem;
+        font-size: 0.775rem;
+        font-weight: 500;
+        border: 1px solid var(--border-strong);
+        border-radius: 6px;
+        background-color: var(--bg-surface);
+        color: var(--ink-primary);
+        text-decoration: none;
+    }
+
+    .page-btn:hover {
+        background-color: var(--bg-subtle);
+    }
+
+    .page-current {
+        padding: 0.35rem 0.65rem;
+        font-size: 0.775rem;
+        font-weight: 600;
+        border-radius: 6px;
+        background-color: var(--ink-primary);
+        color: #FFFFFF;
+        border: 1px solid var(--ink-primary);
+    }
+</style>
+{% endblock %}
 
 {% block content %}
-<div class="employee-container">
-    
     <div class="page-header">
-        <h2>Employee Directory</h2>
-        <p class="subtitle">Manage and filter your organization's workforce.</p>
+        <div>
+            <p class="page-eyebrow">Workforce</p>
+            <h1 class="page-title">Employee Directory</h1>
+            <p class="page-subtitle">Manage and filter your organization's workforce.</p>
+        </div>
     </div>
 
-    <!-- Filter & Search Form Card -->
-    <div class="filter-card">
+    <div class="card filter-card">
         <form method="GET" class="filter-form">
-            
-            <!-- Search Input Field -->
             <div class="form-group">
                 <label for="search">Search Employee</label>
-                <input 
-                    type="text" 
-                    name="q" 
-                    id="search" 
-                    value="{{ request.GET.q }}" 
-                    placeholder="Search by ID or Name..." 
-                    class="form-input">
+                <input
+                    type="text"
+                    name="q"
+                    id="search"
+                    value="{{ request.GET.q|default:'' }}"
+                    placeholder="Search by ID or Name..."
+                    class="form-control">
             </div>
 
-            <!-- Filter by Department Dropdown -->
-            <div class="form-group">
+            <div class="form-group" style="max-width: 260px;">
                 <label for="department">Filter by Department</label>
-                <select name="department" id="department" class="form-select">
+                <select name="department" id="department" class="form-control">
                     <option value="">All Departments</option>
                     {% for department in departments %}
-                        <option value="{{ department }}"
-                            {% if department == selected_department %}
-                                selected
-                            {% endif %}>
+                        <option value="{{ department }}" {% if department == selected_department %}selected{% endif %}>
                             {{ department }}
                         </option>
                     {% endfor %}
                 </select>
             </div>
 
-            <div class="form-actions">
+            <div class="filter-actions">
                 <button type="submit" class="btn btn-primary">Apply</button>
                 <a href="{% url 'employee_list' %}" class="btn btn-secondary">Clear</a>
             </div>
         </form>
     </div>
 
-    <!-- Employee Table Container -->
-    <div class="table-card">
-        <div class="table-responsive">
+    <div class="card table-wrapper">
+        <div class="table-scroll">
             <table class="data-table">
                 <thead>
                     <tr>
@@ -66,37 +231,33 @@
                         <th>Status</th>
                     </tr>
                 </thead>
-
                 <tbody>
                     {% for employee in employees %}
                     <tr>
-                        <td><span class="id-badge">{{ employee.employee_id }}</span></td>
+                        <td><span class="id-code tabular">{{ employee.employee_id }}</span></td>
                         <td>
-                            <a href="{% url 'employee_detail' employee.id %}" class="employee-link">
+                            <a href="{% url 'employee_detail' employee.id %}" class="emp-link">
                                 {{ employee.name }}
                             </a>
                         </td>
-                        <td class="text-muted">{{ employee.email }}</td>
-                        <td class="text-muted">{{ employee.phone }}</td>
+                        <td class="text-secondary">{{ employee.email }}</td>
+                        <td class="text-secondary tabular">{{ employee.phone }}</td>
                         <td>{{ employee.department }}</td>
-                        <td>{{ employee.designation }}</td>
-                        <td class="text-muted">{{ employee.date_of_joining }}</td>
-                        <td class="salary-col">${{ employee.salary }}</td>
+                        <td class="text-secondary">{{ employee.designation }}</td>
+                        <td class="text-secondary tabular">{{ employee.date_of_joining }}</td>
+                        <td class="tabular" style="font-weight: 500;">${{ employee.salary }}</td>
                         <td>
                             {% if employee.is_active %}
-                                <span class="badge badge-active">Active</span>
+                                <span class="badge badge-success">Active</span>
                             {% else %}
-                                <span class="badge badge-inactive">Inactive</span>
+                                <span class="badge badge-neutral">Inactive</span>
                             {% endif %}
                         </td>
                     </tr>
                     {% empty %}
                     <tr>
-                        <td colspan="9" class="empty-state">
-                            <div class="empty-content">
-                                <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"></path></svg>
-                                <p>No employees found matching your criteria.</p>
-                            </div>
+                        <td colspan="9" class="empty-cell">
+                            No employees found matching your criteria.
                         </td>
                     </tr>
                     {% endfor %}
@@ -104,10 +265,9 @@
             </table>
         </div>
 
-        <!-- Pagination Footer -->
         {% if page_obj.has_other_pages %}
-        <div class="pagination-footer">
-            <span class="pagination-info">
+        <div class="pagination-bar">
+            <span class="pagination-info tabular">
                 Showing page <strong>{{ page_obj.number }}</strong> of <strong>{{ page_obj.paginator.num_pages }}</strong>
             </span>
             <div class="pagination-controls">
@@ -116,7 +276,7 @@
                     <a href="?page={{ page_obj.previous_page_number }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if selected_department %}&department={{ selected_department }}{% endif %}" class="page-btn">Previous</a>
                 {% endif %}
 
-                <span class="page-current">{{ page_obj.number }}</span>
+                <span class="page-current tabular">{{ page_obj.number }}</span>
 
                 {% if page_obj.has_next %}
                     <a href="?page={{ page_obj.next_page_number }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if selected_department %}&department={{ selected_department }}{% endif %}" class="page-btn">Next</a>
@@ -126,307 +286,4 @@
         </div>
         {% endif %}
     </div>
-
-</div>
-
-<style>
-    .employee-container {
-        max-width: 1320px;
-        margin: 0 auto;
-        padding: 2.5rem 2rem;
-    }
-
-    .page-header {
-        margin-bottom: 1.75rem;
-    }
-
-    .page-header h2 {
-        font-size: 1.75rem;
-        font-weight: 700;
-        margin: 0 0 0.25rem 0;
-        color: var(--text-main);
-        letter-spacing: -0.025em;
-    }
-
-    .page-header .subtitle {
-        margin: 0;
-        font-size: 0.925rem;
-        color: var(--text-muted);
-    }
-
-    /* Filter Card Styling */
-    .filter-card {
-        background-color: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 0.75rem;
-        padding: 1.5rem;
-        margin-bottom: 1.75rem;
-        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
-    }
-
-    .filter-form {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 1.25rem;
-        align-items: flex-end;
-    }
-
-    .form-group {
-        display: flex;
-        flex-direction: column;
-        gap: 0.4rem;
-        flex: 1;
-        min-width: 240px;
-    }
-
-    .form-group label {
-        font-size: 0.75rem;
-        font-weight: 700;
-        color: var(--text-muted);
-        text-transform: uppercase;
-        letter-spacing: 0.05em;
-    }
-
-    .form-input, .form-select {
-        padding: 0.625rem 0.875rem;
-        border: 1px solid var(--border-color);
-        border-radius: 0.5rem;
-        background-color: var(--bg-color);
-        color: var(--text-main);
-        font-size: 0.925rem;
-        outline: none;
-        transition: all 0.2s ease;
-    }
-
-    .form-input:focus, .form-select:focus {
-        border-color: #483d8b;
-        box-shadow: 0 0 0 3px rgba(72, 61, 139, 0.12);
-        background-color: var(--card-bg);
-    }
-
-    .form-actions {
-        display: flex;
-        gap: 0.75rem;
-        align-items: center;
-    }
-
-    /* Button Styling */
-    .btn {
-        padding: 0.625rem 1.25rem;
-        border-radius: 0.5rem;
-        font-size: 0.9rem;
-        font-weight: 500;
-        text-decoration: none;
-        cursor: pointer;
-        transition: all 0.15s ease;
-        border: 1px solid transparent;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-    }
-
-    .btn-primary {
-        background-color: #483d8b;
-        color: #ffffff;
-    }
-
-    .btn-primary:hover {
-        background-color: #372f6b;
-    }
-
-    .btn-secondary {
-        background-color: var(--card-bg);
-        color: var(--text-muted);
-        border-color: var(--border-color);
-    }
-
-    .btn-secondary:hover {
-        background-color: #f1f5f9;
-        color: var(--text-main);
-        border-color: #94a3b8;
-    }
-
-    /* Table Card Layout */
-    .table-card {
-        background-color: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 0.75rem;
-        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
-        overflow: hidden;
-    }
-
-    .table-responsive {
-        width: 100%;
-        overflow-x: auto;
-    }
-
-    .data-table {
-        width: 100%;
-        border-collapse: collapse;
-        text-align: left;
-        font-size: 0.9rem;
-    }
-
-    .data-table th {
-        background-color: var(--bg-color);
-        color: var(--text-muted);
-        font-weight: 700;
-        text-transform: uppercase;
-        font-size: 0.7rem;
-        letter-spacing: 0.07em;
-        padding: 1rem 1.25rem;
-        border-bottom: 1px solid var(--border-color);
-    }
-
-    .data-table td {
-        padding: 1rem 1.25rem;
-        border-bottom: 1px solid #f1f5f9;
-        color: var(--text-main);
-        white-space: nowrap;
-    }
-
-    .data-table tbody tr:last-child td {
-        border-bottom: none;
-    }
-
-    .data-table tbody tr {
-        transition: background-color 0.1s ease;
-    }
-
-    .data-table tbody tr:hover {
-        background-color: var(--bg-color);
-    }
-
-    /* Pagination Footer Styling */
-    .pagination-footer {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 1rem 1.5rem;
-        background-color: var(--bg-color);
-        border-top: 1px solid var(--border-color);
-        flex-wrap: wrap;
-        gap: 1rem;
-    }
-
-    .pagination-info {
-        font-size: 0.875rem;
-        color: var(--text-muted);
-    }
-
-    .pagination-controls {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-    }
-
-    .page-btn {
-        padding: 0.375rem 0.75rem;
-        background-color: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 0.375rem;
-        font-size: 0.875rem;
-        color: var(--text-main);
-        text-decoration: none;
-        transition: all 0.15s ease;
-    }
-
-    .page-btn:hover {
-        background-color: #f1f5f9;
-        border-color: #94a3b8;
-        color: var(--text-main);
-    }
-
-    .page-current {
-        padding: 0.375rem 0.75rem;
-        background-color: #483d8b;
-        border: 1px solid #483d8b;
-        border-radius: 0.375rem;
-        font-size: 0.875rem;
-        color: #ffffff;
-        font-weight: 600;
-    }
-
-    /* Utilities & Components */
-    .employee-link {
-        color: #483d8b;
-        font-weight: 600;
-        text-decoration: none;
-        transition: color 0.15s ease;
-    }
-
-    .employee-link:hover {
-        color: #372f6b;
-        text-decoration: underline;
-    }
-
-    .text-muted {
-        color: var(--text-muted);
-    }
-
-    .id-badge {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        background-color: #f1f5f9;
-        padding: 0.2rem 0.5rem;
-        border-radius: 0.375rem;
-        font-size: 0.8rem;
-        color: var(--text-main);
-        border: 1px solid var(--border-color);
-        font-weight: 600;
-    }
-
-    .salary-col {
-        font-weight: 600;
-        color: #059669;
-    }
-
-    .badge {
-        display: inline-flex;
-        align-items: center;
-        padding: 0.25rem 0.75rem;
-        border-radius: 9999px;
-        font-size: 0.75rem;
-        font-weight: 600;
-        letter-spacing: 0.025em;
-    }
-
-    .badge-active {
-        background-color: #dcfce7;
-        color: #166534;
-        border: 1px solid #bbf7d0;
-    }
-
-    .badge-inactive {
-        background-color: #f1f5f9;
-        color: var(--text-muted);
-        border: 1px solid var(--border-color);
-    }
-
-    /* Empty State */
-    .empty-state {
-        text-align: center;
-        padding: 4rem 2rem !important;
-    }
-
-    .empty-content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 0.75rem;
-        color: var(--text-muted);
-    }
-
-    .empty-content svg {
-        width: 48px;
-        height: 48px;
-        color: #94a3b8;
-    }
-
-    .empty-content p {
-        margin: 0;
-        font-size: 0.95rem;
-        font-style: italic;
-    }
-</style>
 {% endblock %}

@@ -5,40 +5,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Proflow{% endblock %}</title>
-    
-    <!-- Custom Favicon Image Link -->
     <link rel="icon" type="image/png" href="{% static 'images/favicon.png' %}">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-color: #483d8b;    /* Dark slate blue theme */
-            --primary-hover: #372f6b;
-            --bg-color: #f7f7f9;        /* Minimal warm off-white background */
-            --header-bg: #ffffff;
-            --sidebar-bg: #ffffff;
-            --card-bg: #ffffff;
-            --text-main: #2b3748;
-            --text-muted: #718096;
-            --border-color: #edf2f7;
-            --sidebar-width: 280px;
-            --header-height: 72px;
-            --transition-speed: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --bg-canvas: #F8F7F4;
+            --bg-surface: #FFFFFF;
+            --bg-subtle: #F3F1EC;
+            --bg-hover: #FAF9F6;
+            --ink-primary: #141413;
+            --ink-secondary: #5C5A54;
+            --ink-muted: #85827A;
+            --border-hairline: #E5E2DA;
+            --border-strong: #CFCBC0;
+            --header-height: 64px;
+            --sidebar-width: 260px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
         }
 
-        * {
+        *, *::before, *::after {
             box-sizing: border-box;
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
             margin: 0;
             padding: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-canvas);
+            color: var(--ink-primary);
             line-height: 1.5;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
-            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        .tabular {
+            font-variant-numeric: tabular-nums;
         }
 
         /* Top Header Bar */
@@ -48,97 +58,89 @@
             left: 0;
             right: 0;
             height: var(--header-height);
-            background-color: var(--header-bg);
-            border-bottom: 1px solid var(--border-color);
+            background-color: var(--bg-surface);
+            border-bottom: 1px solid var(--border-hairline);
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 0 1.75rem;
+            padding: 0 1.5rem;
             z-index: 110;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
         }
 
-        /* Hamburger Toggle Button */
         .sidebar-toggle {
             background: transparent;
-            border: none;
-            color: var(--text-muted);
+            border: 1px solid transparent;
+            color: var(--ink-secondary);
             cursor: pointer;
-            width: 40px;
-            height: 40px;
+            width: 38px;
+            height: 38px;
             display: flex;
             align-items: center;
             justify-content: center;
-            border-radius: 0.5rem;
-            transition: all 0.2s ease;
+            border-radius: var(--radius-md);
         }
 
         .sidebar-toggle:hover {
-            background-color: #f1f5f9;
-            color: var(--primary-color);
+            background-color: var(--bg-subtle);
+            color: var(--ink-primary);
         }
 
         .sidebar-toggle svg {
-            width: 22px;
-            height: 22px;
+            width: 20px;
+            height: 20px;
         }
 
-        /* Centered Brand Header */
         .header-brand {
             position: absolute;
             left: 50%;
             transform: translateX(-50%);
             display: flex;
             align-items: center;
-            gap: 0.75rem;
+            gap: 0.625rem;
             text-decoration: none;
         }
 
-        .brand-logo-img {
-            width: 36px;
-            height: 36px;
+        .brand-logo {
+            width: 28px;
+            height: 28px;
             object-fit: contain;
-            border-radius: 0.375rem;
+            border-radius: 4px;
         }
 
-        .header-brand h1 {
-            font-size: 1.35rem;
-            font-weight: 800;
-            margin: 0;
-            letter-spacing: -0.025em;
-            color: var(--primary-color);
+        .brand-name {
+            font-size: 1.05rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: var(--ink-primary);
         }
 
         .header-right-spacer {
-            width: 40px; /* Balances flex layout for precise center alignment */
+            width: 38px;
         }
 
-        /* Left Slide-out Sidebar Drawer */
+        /* Left Sidebar Drawer */
         aside.sidebar {
             position: fixed;
             top: var(--header-height);
             bottom: 0;
-            left: calc(-1 * var(--sidebar-width));
+            left: 0;
             width: var(--sidebar-width);
-            background-color: var(--sidebar-bg);
-            border-right: 1px solid var(--border-color);
-            display: flex;
+            background-color: var(--bg-surface);
+            border-right: 1px solid var(--border-hairline);
+            display: none;
             flex-direction: column;
             z-index: 100;
-            transition: left var(--transition-speed);
-            box-shadow: 6px 0 25px rgba(0, 0, 0, 0.05);
         }
 
         aside.sidebar.open {
-            left: 0;
+            display: flex;
         }
 
-        /* Sidebar Navigation Links */
         .sidebar-nav {
-            padding: 1.5rem 1rem;
+            padding: 1.25rem 0.875rem;
             display: flex;
             flex-direction: column;
-            gap: 0.5rem;
+            gap: 0.25rem;
             flex: 1;
             overflow-y: auto;
         }
@@ -146,72 +148,68 @@
         .sidebar-nav a {
             display: flex;
             align-items: center;
-            gap: 1rem;
-            color: var(--text-muted);
+            gap: 0.75rem;
+            color: var(--ink-secondary);
             text-decoration: none;
             font-weight: 500;
-            font-size: 0.95rem;
-            padding: 0.85rem 1rem;
-            border-radius: 0.5rem;
-            transition: all 0.2s ease;
+            font-size: 0.875rem;
+            padding: 0.65rem 0.875rem;
+            border-radius: var(--radius-md);
         }
 
         .sidebar-nav a svg {
-            width: 20px;
-            height: 20px;
+            width: 18px;
+            height: 18px;
             flex-shrink: 0;
         }
 
         .sidebar-nav a:hover {
-            background-color: #f8fafc;
-            color: var(--primary-color);
+            background-color: var(--bg-hover);
+            color: var(--ink-primary);
         }
 
         .sidebar-nav a.active {
-            background-color: #f1f5f9;
-            color: var(--primary-color);
+            background-color: var(--bg-subtle);
+            color: var(--ink-primary);
             font-weight: 600;
         }
 
-        /* Sidebar Footer (Admin & Version) */
         .sidebar-footer {
-            padding: 1rem 1.25rem;
-            border-top: 1px solid var(--border-color);
+            padding: 0.875rem;
+            border-top: 1px solid var(--border-hairline);
+            background-color: var(--bg-hover);
             display: flex;
             flex-direction: column;
-            gap: 0.75rem;
-            background-color: #fafbfc;
+            gap: 0.5rem;
         }
 
         .admin-link {
             display: flex;
             align-items: center;
-            gap: 1rem;
-            color: var(--text-muted);
+            gap: 0.75rem;
+            color: var(--ink-secondary);
             text-decoration: none;
             font-weight: 500;
-            font-size: 0.9rem;
-            padding: 0.75rem 1rem;
-            border-radius: 0.5rem;
-            transition: all 0.2s ease;
+            font-size: 0.85rem;
+            padding: 0.6rem 0.875rem;
+            border-radius: var(--radius-md);
         }
 
         .admin-link svg {
-            width: 20px;
-            height: 20px;
+            width: 18px;
+            height: 18px;
             flex-shrink: 0;
         }
 
         .admin-link:hover {
-            background-color: #f1f5f9;
-            color: var(--primary-color);
+            background-color: var(--bg-subtle);
+            color: var(--ink-primary);
         }
 
         .sidebar-version {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            padding-left: 1rem;
-            opacity: 0.7;
+            font-size: 0.725rem;
+            color: var(--ink-muted);
+            padding-left: 0.875rem;
         }
 
         /* Backdrop Overlay */
@@ -221,140 +219,303 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background-color: rgba(0, 0, 0, 0.2);
-            backdrop-filter: blur(2px);
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity var(--transition-speed), visibility var(--transition-speed);
+            background-color: rgba(20, 20, 19, 0.16);
+            display: none;
             z-index: 95;
         }
 
         .sidebar-overlay.active {
-            opacity: 1;
-            visibility: visible;
+            display: block;
         }
 
         /* Main Content Layout */
-        main.main-content {
+        .page-shell {
             margin-top: var(--header-height);
             flex: 1;
             display: flex;
             flex-direction: column;
-            width: 100%;
             min-height: calc(100vh - var(--header-height));
         }
 
-        /* Aesthetic Footer Styling (#483d8b) */
-        footer.site-footer {
-            background-color: #483d8b;
-            color: #e2e8f0;
-            text-align: center;
-            padding: 1.5rem 1rem;
-            font-size: 0.85rem;
-            margin-top: auto;
+        .main-content {
+            flex: 1;
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 3rem;
+        }
+
+        /* Shared Primitives */
+        .page-header {
+            margin-bottom: 1.5rem;
             display: flex;
-            flex-direction: column;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .page-eyebrow {
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ink-muted);
+            margin: 0 0 0.25rem 0;
+        }
+
+        .page-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+            color: var(--ink-primary);
+            margin: 0;
+        }
+
+        .page-subtitle {
+            font-size: 0.875rem;
+            color: var(--ink-secondary);
+            margin: 0.25rem 0 0 0;
+        }
+
+        .card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-lg);
+        }
+
+        .card-header {
+            padding: 0.9rem 1.25rem;
+            background-color: var(--bg-subtle);
+            border-bottom: 1px solid var(--border-hairline);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            border-top-left-radius: var(--radius-lg);
+            border-top-right-radius: var(--radius-lg);
+        }
+
+        .card-header h3 {
+            margin: 0;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--ink-primary);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
             gap: 0.4rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-family: inherit;
+            font-size: 0.8125rem;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+
+        .btn-primary {
+            background-color: var(--ink-primary);
+            color: #FFFFFF;
+        }
+
+        .btn-primary:hover {
+            background-color: #2B2B29;
+        }
+
+        .btn-secondary {
+            background-color: var(--bg-surface);
+            color: var(--ink-primary);
+            border-color: var(--border-strong);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-subtle);
+        }
+
+        /* Status Badges */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.175rem 0.55rem;
+            border-radius: 5px;
+            font-size: 0.725rem;
+            font-weight: 500;
+            border: 1px solid transparent;
+            white-space: nowrap;
+        }
+
+        .badge-success {
+            background-color: #EDF7F2;
+            color: #166534;
+            border-color: #CBEAD9;
+        }
+
+        .badge-warning {
+            background-color: #FEF8E7;
+            color: #854D0E;
+            border-color: #F3E2AE;
+        }
+
+        .badge-neutral {
+            background-color: var(--bg-subtle);
+            color: var(--ink-secondary);
+            border-color: var(--border-hairline);
+        }
+
+        /* Aesthetic Minimal Footer with Tagline */
+        .site-footer {
+            background-color: var(--bg-surface);
+            border-top: 1px solid var(--border-hairline);
+            margin-top: auto;
+        }
+
+        .footer-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.25rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            font-size: 0.775rem;
+            color: var(--ink-muted);
         }
 
         .footer-info {
             display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 0.5rem;
             flex-wrap: wrap;
+            align-items: center;
+            gap: 0.4rem;
         }
 
         .footer-brand-name {
             font-weight: 600;
-            color: #ffffff;
-            letter-spacing: 0.025em;
+            color: var(--ink-primary);
         }
 
         .footer-tagline {
-            opacity: 0.85;
+            color: var(--ink-secondary);
         }
 
         .footer-copyright {
             font-size: 0.75rem;
-            opacity: 0.6;
+            color: var(--ink-muted);
+        }
+
+        @media (max-width: 768px) {
+            header.site-header {
+                padding: 0 1rem;
+            }
+            .main-content {
+                padding: 1.5rem 1rem 2.5rem;
+            }
         }
     </style>
+    {% block extra_css %}{% endblock %}
 </head>
 <body>
 
-    <!-- Top Header Bar with Centered Logo & Name -->
     <header class="site-header">
-        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle Sidebar">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Toggle Sidebar" aria-expanded="false">
+            <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
             </svg>
         </button>
 
         <a href="{% url 'home' %}" class="header-brand">
-            <img src="{% static 'images/logo.png' %}" alt="Proflow Logo" class="brand-logo-img">
-            <h1>Proflow</h1>
+            <img src="{% static 'images/logo.png' %}" alt="Proflow Logo" class="brand-logo">
+            <span class="brand-name">Proflow</span>
         </a>
 
         <div class="header-right-spacer"></div>
     </header>
 
-    <!-- Slide-out Left Sidebar Drawer -->
     <aside class="sidebar" id="appSidebar">
         <nav class="sidebar-nav">
-            <a href="{% url 'home' %}" {% if request.resolver_match.url_name == 'home' %}class="active"{% endif %}>
-                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+            <a href="{% url 'home' %}" {% if request.resolver_match and request.resolver_match.url_name == 'home' %}class="active"{% endif %}>
+                <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                </svg>
                 <span>Home</span>
             </a>
-            <a href="{% url 'employee_list' %}" {% if 'employee' in request.resolver_match.url_name %}class="active"{% endif %}>
-                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+
+            <a href="{% url 'employee_list' %}" {% if request.resolver_match and 'employee' in request.resolver_match.url_name %}class="active"{% endif %}>
+                <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                </svg>
                 <span>Employees</span>
             </a>
-            <a href="{% url 'project_list' %}" {% if 'project' in request.resolver_match.url_name %}class="active"{% endif %}>
-                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+
+            <a href="{% url 'project_list' %}" {% if request.resolver_match and 'project' in request.resolver_match.url_name %}class="active"{% endif %}>
+                <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                </svg>
                 <span>Projects</span>
             </a>
         </nav>
 
         <div class="sidebar-footer">
             <a href="/admin/" class="admin-link">
-                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
                 <span>Admin</span>
             </a>
             <span class="sidebar-version">Proflow v1.0</span>
         </div>
     </aside>
 
-    <!-- Backdrop Overlay -->
     <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
-    <!-- Main Content Area -->
-    <main class="main-content">
-        {% block content %}
-        {% endblock %}
+    <div class="page-shell">
+        <main class="main-content">
+            {% block content %}{% endblock %}
+        </main>
 
         <footer class="site-footer">
-            <div class="footer-info">
-                <span class="footer-brand-name">Proflow</span>
-                <span class="footer-tagline">— Streamlining team workflows, projects, and employee management.</span>
+            <div class="footer-inner">
+                <div class="footer-info">
+                    <span class="footer-brand-name">Proflow </span> <span class="footer-tagline">by Aakarsh Pab.</span>
+                    <span class="footer-tagline">— Streamlining team workflows, projects, and employee management.</span>
+                </div>
+                <span class="footer-copyright">&copy; 2026 Proflow. All rights reserved.</span>
             </div>
-            <div class="footer-copyright">&copy; 2026 Proflow. All rights reserved.</div>
         </footer>
-    </main>
+    </div>
 
     <script>
         const toggleBtn = document.getElementById('sidebarToggle');
         const sidebar = document.getElementById('appSidebar');
         const overlay = document.getElementById('sidebarOverlay');
 
-        function toggleSidebar() {
-            sidebar.classList.toggle('open');
-            overlay.classList.toggle('active');
+        function setSidebar(open) {
+            sidebar.classList.toggle('open', open);
+            overlay.classList.toggle('active', open);
+            toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
         }
 
-        toggleBtn.addEventListener('click', toggleSidebar);
-        overlay.addEventListener('click', toggleSidebar);
+        toggleBtn.addEventListener('click', function () {
+            const isOpen = sidebar.classList.contains('open');
+            setSidebar(!isOpen);
+        });
+
+        overlay.addEventListener('click', function () {
+            setSidebar(false);
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && sidebar.classList.contains('open')) {
+                setSidebar(false);
+            }
+        });
     </script>
 </body>
 </html>

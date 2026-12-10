@@ -2,150 +2,31 @@
 
 {% block title %}{{ project.project_name }} - Details{% endblock %}
 
-{% block content %}
-<div class="detail-container">
-    
-    <div class="page-header">
-        <h2>Project Details: <span class="highlight-title">{{ project.project_name }}</span></h2>
-    </div>
-
-    <!-- Dashboard Grid to Fill Widescreen Space -->
-    <div class="dashboard-grid">
-        
-        <!-- Main Project Info Card -->
-        <div class="detail-card main-card">
-            <h3>Overview Information</h3>
-            <div class="info-grid">
-                <div class="info-item">
-                    <span class="label">Project Name</span>
-                    <span class="value">{{ project.project_name }}</span>
-                </div>
-                <div class="info-item">
-                    <span class="label">Client Name</span>
-                    <span class="value">{{ project.client_name }}</span>
-                </div>
-                <div class="info-item full-width">
-                    <span class="label">Description</span>
-                    <span class="value description-text">{{ project.description }}</span>
-                </div>
-                <div class="info-item">
-                    <span class="label">Start Date</span>
-                    <span class="value">{{ project.start_date }}</span>
-                </div>
-                <div class="info-item">
-                    <span class="label">End Date</span>
-                    <span class="value">{{ project.end_date|default:"Ongoing" }}</span>
-                </div>
-                <div class="info-item">
-                    <span class="label">Status</span>
-                    <span class="value">
-                        {% if project.status == 'Completed' %}
-                            <span class="badge badge-success">{{ project.status }}</span>
-                        {% elif project.status == 'In Progress' %}
-                            <span class="badge badge-warning">{{ project.status }}</span>
-                        {% else %}
-                            <span class="badge badge-secondary">{{ project.status }}</span>
-                        {% endif %}
-                    </span>
-                </div>
-                <div class="info-item">
-                    <span class="label">Project Manager</span>
-                    <span class="value">
-                        {% if project.project_manager %}
-                            <a href="{% url 'employee_detail' project.project_manager.id %}" class="employee-link">{{ project.project_manager.name }}</a>
-                        {% else %}
-                            <span class="text-muted">No Manager Assigned</span>
-                        {% endif %}
-                    </span>
-                </div>
-            </div>
-        </div>
-
-        <!-- Assigned Employees Card -->
-        <div class="detail-card employee-card-container">
-            <h3>Assigned Employees</h3>
-            <ul class="employee-list-detail">
-                {% for employee in project.employees.all %}
-                    <li>
-                        <div class="employee-info">
-                            <a href="{% url 'employee_detail' employee.id %}" class="employee-link">{{ employee.name }}</a>
-                            <span class="employee-designation">{{ employee.designation }}</span>
-                        </div>
-                    </li>
-                {% empty %}
-                    <li class="empty-list">No employees assigned to this project yet.</li>
-                {% endfor %}
-            </ul>
-        </div>
-
-    </div>
-
-    <div class="action-footer">
-        <a href="{% url 'project_list' %}" class="btn btn-secondary">← Back to Project List</a>
-    </div>
-
-</div>
-
+{% block extra_css %}
 <style>
-    /* Container Layout */
-    .detail-container {
-        max-width: 1320px;
-        margin: 0 auto;
-        padding: 2.5rem 2rem;
-        box-sizing: border-box;
-        background-color: var(--bg-color);
-        min-height: calc(100vh - 60px);
-    }
-
-    .page-header h2 {
-        font-size: 1.75rem;
-        font-weight: 700;
-        margin-bottom: 1.5rem;
-        color: var(--text-main);
-        letter-spacing: -0.025em;
-    }
-
-    .highlight-title {
-        color: #483d8b;
-    }
-
-    /* Modern Dashboard Grid Layout */
-    .dashboard-grid {
+    .detail-grid {
         display: grid;
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: 1.7fr 1fr;
         gap: 1.5rem;
-        width: 100%;
         align-items: start;
     }
 
-    @media (max-width: 1024px) {
-        .dashboard-grid {
-            grid-template-columns: 1fr;
-        }
+    .overview-body {
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
     }
 
-    .detail-card {
-        background-color: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 0.75rem;
-        padding: 1.75rem;
-        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
-    }
-
-    .detail-card h3 {
-        font-size: 1.15rem;
-        font-weight: 600;
-        color: var(--text-main);
-        margin-top: 0;
-        margin-bottom: 1.25rem;
-        padding-bottom: 0.75rem;
-        border-bottom: 1px solid var(--border-color);
-    }
-
-    /* Info Grid Layout inside Card */
-    .info-grid {
+    .meta-row-2 {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+    }
+
+    .meta-row-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
         gap: 1.25rem;
     }
 
@@ -155,160 +36,176 @@
         gap: 0.25rem;
     }
 
-    .info-item.full-width {
-        grid-column: 1 / -1;
-    }
-
-    .info-item .label {
+    .info-label {
         font-size: 0.7rem;
-        font-weight: 700;
-        color: var(--text-muted);
+        font-weight: 600;
         text-transform: uppercase;
-        letter-spacing: 0.08em;
+        letter-spacing: 0.06em;
+        color: var(--ink-muted);
     }
 
-    .info-item .value {
-        font-size: 0.95rem;
-        color: var(--text-main);
+    .info-value {
+        font-size: 0.9rem;
         font-weight: 500;
+        color: var(--ink-primary);
     }
 
     .description-text {
+        font-size: 0.875rem;
+        color: var(--ink-secondary);
         line-height: 1.6;
-        color: var(--text-muted);
-    }
-
-    /* Employee List Styling */
-    .employee-list-detail {
-        list-style: none;
-        padding: 0;
         margin: 0;
-        display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-        max-height: 400px;
-        overflow-y: auto;
     }
 
-    .employee-list-detail li {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        background-color: var(--bg-color);
-        padding: 0.875rem 1rem;
-        border-radius: 0.5rem;
-        border: 1px solid var(--border-color);
-        transition: border-color 0.15s ease;
-    }
-
-    .employee-list-detail li:hover {
-        border-color: #94a3b8;
-    }
-
-    .employee-info {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        width: 100%;
-        gap: 1rem;
-    }
-
-    .employee-link {
-        color: #483d8b;
-        font-weight: 600;
+    .inline-link {
         text-decoration: none;
-        font-size: 0.95rem;
-        transition: color 0.15s ease;
+        font-weight: 500;
+        color: var(--ink-primary);
     }
 
-    .employee-link:hover {
+    .inline-link:hover {
         text-decoration: underline;
-        color: #372f6b;
     }
 
-    .employee-designation {
-        font-size: 0.75rem;
-        color: var(--text-muted);
-        background-color: var(--card-bg);
-        padding: 0.2rem 0.6rem;
-        border-radius: 9999px;
-        border: 1px solid var(--border-color);
-        font-weight: 500;
-        white-space: nowrap;
+    .list-group {
+        list-style: none;
+        margin: 0;
+        padding: 0;
     }
 
-    .empty-list {
-        background-color: transparent !important;
-        border: none !important;
-        color: var(--text-muted);
-        font-style: italic;
-        padding: 1rem 0 !important;
-        text-align: center;
+    .list-group li {
+        border-bottom: 1px solid #F0EEE8;
     }
 
-    .text-muted {
-        color: var(--text-muted);
-        font-style: italic;
+    .list-group li:last-child {
+        border-bottom: none;
     }
 
-    /* Badges */
-    .badge {
-        display: inline-flex;
+    .list-row-link {
+        display: flex;
         align-items: center;
-        padding: 0.25rem 0.75rem;
-        border-radius: 9999px;
-        font-size: 0.75rem;
-        font-weight: 600;
-        letter-spacing: 0.025em;
-    }
-
-    .badge-success {
-        background-color: #dcfce7;
-        color: #166534;
-        border: 1px solid #bbf7d0;
-    }
-
-    .badge-warning {
-        background-color: #fef3c7;
-        color: #92400e;
-        border: 1px solid #fde68a;
-    }
-
-    .badge-secondary {
-        background-color: #f1f5f9;
-        color: var(--text-muted);
-        border: 1px solid var(--border-color);
-    }
-
-    /* Action Footer */
-    .action-footer {
-        margin-top: 2rem;
-    }
-
-    .btn {
-        padding: 0.625rem 1.25rem;
-        border-radius: 0.5rem;
-        font-size: 0.9rem;
-        font-weight: 500;
+        justify-content: space-between;
+        gap: 0.75rem;
+        padding: 0.85rem 1.25rem;
         text-decoration: none;
-        cursor: pointer;
-        transition: all 0.15s ease;
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
     }
 
-    .btn-secondary {
-        background-color: var(--card-bg);
-        color: var(--text-muted);
-        border: 1px solid var(--border-color);
-        box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    .list-row-link:hover {
+        background-color: var(--bg-hover);
     }
 
-    .btn-secondary:hover {
-        background-color: #f1f5f9;
-        color: var(--text-main);
-        border-color: #94a3b8;
+    .emp-name {
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--ink-primary);
+    }
+
+    .emp-role {
+        font-size: 0.775rem;
+        color: var(--ink-secondary);
+        text-align: right;
+    }
+
+    .empty-item {
+        padding: 1rem 1.25rem;
+        font-size: 0.8125rem;
+        color: var(--ink-muted);
+    }
+
+    @media (max-width: 1024px) {
+        .detail-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .meta-row-2, .meta-row-3 {
+            grid-template-columns: 1fr;
+        }
     }
 </style>
+{% endblock %}
+
+{% block content %}
+    <div class="page-header">
+        <div>
+            <p class="page-eyebrow">Project Record</p>
+            <h1 class="page-title">{{ project.project_name }}</h1>
+        </div>
+        <a href="{% url 'project_list' %}" class="btn btn-secondary">&larr; Back to Project List</a>
+    </div>
+
+    <div class="detail-grid">
+        <div class="card">
+            <div class="card-header">
+                <h3>Overview Information</h3>
+                {% if project.status == 'Completed' %}
+                    <span class="badge badge-success">{{ project.status }}</span>
+                {% elif project.status == 'In Progress' %}
+                    <span class="badge badge-warning">{{ project.status }}</span>
+                {% else %}
+                    <span class="badge badge-neutral">{{ project.status }}</span>
+                {% endif %}
+            </div>
+
+            <div class="overview-body">
+                <div class="meta-row-2">
+                    <div class="info-item">
+                        <span class="info-label">Project Name</span>
+                        <span class="info-value">{{ project.project_name }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Client Name</span>
+                        <span class="info-value">{{ project.client_name }}</span>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-label">Description</span>
+                    <p class="description-text">{{ project.description|default:"No description provided." }}</p>
+                </div>
+
+                <div class="meta-row-3">
+                    <div class="info-item">
+                        <span class="info-label">Start Date</span>
+                        <span class="info-value tabular">{{ project.start_date }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">End Date</span>
+                        <span class="info-value tabular">{{ project.end_date|default:"Ongoing" }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Project Manager</span>
+                        <span class="info-value">
+                            {% if project.project_manager %}
+                                <a href="{% url 'employee_detail' project.project_manager.id %}" class="inline-link">
+                                    {{ project.project_manager.name }}
+                                </a>
+                            {% else %}
+                                <span style="color: var(--ink-muted);">No Manager Assigned</span>
+                            {% endif %}
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h3>Assigned Employees</h3>
+            </div>
+            <ul class="list-group">
+                {% for employee in project.employees.all %}
+                    <li>
+                        <a href="{% url 'employee_detail' employee.id %}" class="list-row-link">
+                            <span class="emp-name">{{ employee.name }}</span>
+                            <span class="emp-role">{{ employee.designation }}</span>
+                        </a>
+                    </li>
+                {% empty %}
+                    <li class="empty-item">No employees assigned to this project yet.</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
 {% endblock %}

@@ -1,454 +1,292 @@
 {% extends "base.html" %}
 
-{% block title %}
-Home - Dashboard
-{% endblock %}
+{% block title %}Home - Proflow{% endblock %}
 
-{% block content %}
-<div class="proflow-clean-dashboard">
-    
-    <!-- Hero Greeting Banner -->
-    <div class="hero-welcome-banner">
-        <div class="hero-content">
-            <div class="hero-badge">
-                <span class="pulse-dot"></span> Proflow Executive Suite
-            </div>
-            <h1 class="hero-title">Hi, welcome to Proflow <span class="highlight-text">an Employee And Project Management System</span></h1>
-            <p class="hero-subtitle">Streamline your workforce and project workflows in real time.</p>
-        </div>
-        <div class="hero-live-pill">
-            <span class="live-pulse"></span>
-            Live Systems Active
-        </div>
-    </div>
-
-    <!-- Section Header -->
-    <div class="section-header-wrapper">
-        <div class="header-titles">
-            <h2>Performance Overview</h2>
-            <p class="header-desc">Real-time metrics tracking your organizational capacity and deliverables.</p>
-        </div>
-    </div>
-
-    <!-- Stat Cards Grid -->
-    <div class="proflow-stats-grid">
-        <!-- Total Employees -->
-        <div class="proflow-stat-card">
-            <div class="stat-header">
-                <span class="stat-label">Total Employees</span>
-                <div class="stat-icon-wrap employees-theme">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
-                </div>
-            </div>
-            <div class="stat-body">
-                <span class="stat-value">{{ employee_count|default:"25" }}</span>
-                <span class="stat-trend">Registered workforce directory</span>
-            </div>
-        </div>
-
-        <!-- Active Employees -->
-        <div class="proflow-stat-card">
-            <div class="stat-header">
-                <span class="stat-label">Active Employees</span>
-                <div class="stat-icon-wrap active-theme">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                </div>
-            </div>
-            <div class="stat-body">
-                <span class="stat-value">{{ active_employee_count|default:"25" }}</span>
-                <span class="stat-trend">Currently deployed resources</span>
-            </div>
-        </div>
-
-        <!-- Total Projects -->
-        <div class="proflow-stat-card">
-            <div class="stat-header">
-                <span class="stat-label">Total Projects</span>
-                <div class="stat-icon-wrap projects-theme">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
-                </div>
-            </div>
-            <div class="stat-body">
-                <span class="stat-value">{{ project_count|default:"2" }}</span>
-                <span class="stat-trend">Managed portfolios & tasks</span>
-            </div>
-        </div>
-
-        <!-- Completed Projects -->
-        <div class="proflow-stat-card">
-            <div class="stat-header">
-                <span class="stat-label">Completed Projects</span>
-                <div class="stat-icon-wrap completed-theme">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                </div>
-            </div>
-            <div class="stat-body">
-                <span class="stat-value">{{ completed_project_count|default:"0" }}</span>
-                <span class="stat-trend">Successfully delivered milestones</span>
-            </div>
-        </div>
-    </div>
-
-    <!-- Quick Management Hub -->
-    <div class="management-hub-section">
-        <div class="hub-title-area">
-            <h3>Quick Management Hub</h3>
-            <span class="hub-tag">Shortcuts</span>
-        </div>
-        <p class="hub-subtitle">Jump directly into core management modules with one click.</p>
-
-        <div class="hub-grid">
-            <a href="/projects/" class="hub-card">
-                <div class="hub-icon-box project-card-icon">
-                    <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
-                </div>
-                <div class="hub-info">
-                    <h4>View All Projects</h4>
-                    <p>Track active timelines, status reports, and assignments</p>
-                </div>
-                <div class="hub-arrow">
-                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-                </div>
-            </a>
-
-            <a href="/employees/" class="hub-card">
-                <div class="hub-icon-box employee-card-icon">
-                    <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
-                </div>
-                <div class="hub-info">
-                    <h4>Manage Employees</h4>
-                    <p>Inspect workforce roster, roles, and deployment statuses</p>
-                </div>
-                <div class="hub-arrow">
-                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-                </div>
-            </a>
-        </div>
-    </div>
-
-</div>
-
+{% block extra_css %}
 <style>
-    /* White Background with 15-20% Logo Color Concentration Theme */
-    :root {
-        --proflow-logo: #4b4096; /* Base logo color[cite: 2] */
-        --logo-tint-18: rgba(75, 64, 150, 0.18); /* ~18% concentration accent */
-        --logo-tint-10: rgba(75, 64, 150, 0.10); /* ~10% soft fill concentration */
-        --bg-white: #ffffff;
-        --card-surface: #ffffff;
-        --border-subtle: #eae7f2;
-        --text-main: #1e1b2e;
-        --text-muted: #6b667a;
-    }
-
-    .proflow-clean-dashboard {
-        width: 100%;
-        max-width: 1400px;
-        margin: 0 auto;
-        padding: 2.5rem;
-        box-sizing: border-box;
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        background-color: var(--bg-white);
-        min-height: 100vh;
-        color: var(--text-main);
-    }
-
-    /* Hero Welcome Banner */
-    .hero-welcome-banner {
-        background: linear-gradient(135deg, #4b4096 0%, #362e6d 100%);
-        border-radius: 1rem;
-        padding: 2.75rem;
-        margin-bottom: 2.5rem;
-        display: flex;
-        justify-content: space-between;
+    .overview-band {
+        background-color: var(--bg-subtle);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-lg);
+        padding: 2rem;
+        display: grid;
+        grid-template-columns: 1.7fr 1fr;
+        gap: 2rem;
         align-items: center;
-        box-shadow: 0 10px 25px -8px rgba(75, 64, 150, 0.2);
-        color: #ffffff;
+        margin-bottom: 2rem;
     }
 
-    .hero-badge {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
-        background: rgba(255, 255, 255, 0.15);
-        color: #f3f0ff;
-        padding: 0.4rem 1rem;
-        border-radius: 9999px;
-        font-size: 0.75rem;
+    .tagline-eyebrow {
+        display: inline-block;
+        font-size: 0.7rem;
         font-weight: 600;
         text-transform: uppercase;
         letter-spacing: 0.08em;
-        margin-bottom: 1.25rem;
-        border: 1px solid rgba(255, 255, 255, 0.25);
+        color: var(--ink-secondary);
+        padding-bottom: 0.35rem;
+        border-bottom: 1px solid var(--border-strong);
+        margin-bottom: 0.75rem;
     }
 
-    .pulse-dot {
-        width: 6px;
-        height: 6px;
-        background-color: #d8b4fe;
-        border-radius: 50%;
-        box-shadow: 0 0 8px #d8b4fe;
-        animation: pulse-glow 2s infinite;
+    .overview-band h1 {
+        font-size: 1.65rem;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        margin: 0 0 0.45rem 0;
+        color: var(--ink-primary);
+        line-height: 1.25;
     }
 
-    @keyframes pulse-glow {
-        0% { transform: scale(0.95); opacity: 0.7; }
-        50% { transform: scale(1.3); opacity: 1; box-shadow: 0 0 12px #d8b4fe; }
-        100% { transform: scale(0.95); opacity: 0.7; }
+    .overview-band h1 .subtitle-inline {
+        font-weight: 400;
+        color: var(--ink-secondary);
     }
 
-    .hero-title {
-        font-size: 1.85rem;
-        font-weight: 700;
-        color: #ffffff;
-        margin: 0 0 0.5rem 0;
-        line-height: 1.35;
+    .overview-band p.tagline-lead {
+        font-size: 0.925rem;
+        color: var(--ink-secondary);
+        margin: 0 0 1.35rem 0;
+        max-width: 560px;
     }
 
-    .highlight-text {
-        color: #e9d5ff;
-        font-weight: 500;
+    .overview-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
     }
 
-    .hero-subtitle {
-        margin: 0;
-        font-size: 1.05rem;
-        color: #e8e2fc;
+    .summary-panel {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        padding: 1.15rem 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
     }
 
-    .hero-live-pill {
+    .summary-row {
         display: flex;
         align-items: center;
-        gap: 0.6rem;
-        background: rgba(16, 185, 129, 0.15);
-        color: #34d399;
-        border: 1px solid rgba(16, 185, 129, 0.3);
-        padding: 0.6rem 1.15rem;
-        border-radius: 0.75rem;
-        font-size: 0.8rem;
+        justify-content: space-between;
+        font-size: 0.8125rem;
+    }
+
+    .summary-row.header-row {
+        padding-bottom: 0.65rem;
+        border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .summary-label {
+        color: var(--ink-secondary);
+    }
+
+    .summary-value {
         font-weight: 600;
+        color: var(--ink-primary);
     }
 
-    .live-pulse {
-        width: 8px;
-        height: 8px;
-        background-color: #34d399;
-        border-radius: 50%;
-        box-shadow: 0 0 8px #34d399;
-        animation: pulse-glow 2s infinite;
+    .section-header-row {
+        margin-bottom: 0.875rem;
     }
 
-    /* Section Header */
-    .section-header-wrapper {
-        margin-bottom: 1.5rem;
-    }
-
-    .section-header-wrapper h2 {
-        font-size: 1.35rem;
+    .section-title {
+        font-size: 0.875rem;
         font-weight: 600;
-        color: var(--text-main);
-        margin: 0 0 0.25rem 0;
-    }
-
-    .header-desc {
+        color: var(--ink-primary);
         margin: 0;
-        font-size: 0.9rem;
-        color: var(--text-muted);
     }
 
-    /* Stat Cards Grid */
-    .proflow-stats-grid {
+    .section-desc {
+        font-size: 0.8rem;
+        color: var(--ink-muted);
+        margin: 0.15rem 0 0 0;
+    }
+
+    .metrics-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 1.5rem;
-        margin-bottom: 2.5rem;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+        margin-bottom: 2rem;
     }
 
-    .proflow-stat-card {
-        background: var(--card-surface);
-        border: 1px solid var(--border-subtle);
-        border-radius: 1rem;
-        padding: 1.75rem;
-        transition: all 0.3s ease;
-        box-shadow: 0 2px 8px rgba(75, 64, 150, 0.03);
-        position: relative;
-        overflow: hidden;
+    .metric-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-lg);
+        padding: 1.25rem 1.35rem;
     }
 
-    .proflow-stat-card::after {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 4px;
-        height: 100%;
-        background-color: var(--proflow-logo);
-        opacity: 0.7;
-    }
-
-    .proflow-stat-card:hover {
-        transform: translateY(-3px);
-        border-color: var(--logo-tint-18);
-        box-shadow: 0 8px 20px -6px rgba(75, 64, 150, 0.1);
-    }
-
-    .stat-header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 1.25rem;
-    }
-
-    .stat-label {
-        font-size: 0.8rem;
-        font-weight: 600;
-        text-transform: uppercase;
-        letter-spacing: 0.05em;
-        color: var(--text-muted);
-    }
-
-    .stat-icon-wrap {
-        width: 38px;
-        height: 38px;
-        border-radius: 0.6rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-
-    .employees-theme { background: var(--logo-tint-10); color: var(--proflow-logo); border: 1px solid var(--logo-tint-18); }
-    .active-theme { background: rgba(16, 185, 129, 0.08); color: #059669; border: 1px solid rgba(16, 185, 129, 0.2); }
-    .projects-theme { background: var(--logo-tint-10); color: var(--proflow-logo); border: 1px solid var(--logo-tint-18); }
-    .completed-theme { background: rgba(245, 158, 11, 0.08); color: #d97706; border: 1px solid rgba(245, 158, 11, 0.2); }
-
-    .stat-body .stat-value {
-        font-size: 2.35rem;
-        font-weight: 700;
-        color: var(--text-main);
-        line-height: 1.1;
-        display: block;
-        margin-bottom: 0.35rem;
-    }
-
-    .stat-trend {
-        font-size: 0.775rem;
-        color: #9a94ab;
-    }
-
-    /* Management Hub Section */
-    .management-hub-section {
-        background: var(--card-surface);
-        border: 1px solid var(--border-subtle);
-        border-radius: 1rem;
-        padding: 2.25rem;
-        box-shadow: 0 2px 8px rgba(75, 64, 150, 0.03);
-    }
-
-    .hub-title-area {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 0.3rem;
-    }
-
-    .management-hub-section h3 {
-        margin: 0;
-        font-size: 1.25rem;
-        font-weight: 600;
-        color: var(--text-main);
-    }
-
-    .hub-tag {
+    .metric-label {
         font-size: 0.7rem;
         font-weight: 600;
-        color: var(--proflow-logo);
-        background: var(--logo-tint-10);
-        padding: 0.25rem 0.75rem;
-        border-radius: 9999px;
         text-transform: uppercase;
-        border: 1px solid var(--logo-tint-18);
+        letter-spacing: 0.06em;
+        color: var(--ink-muted);
     }
 
-    .hub-subtitle {
-        margin: 0 0 1.5rem 0;
-        font-size: 0.9rem;
-        color: var(--text-muted);
-    }
-
-    .hub-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 1.25rem;
-    }
-
-    .hub-card {
-        display: flex;
-        align-items: center;
-        gap: 1.25rem;
-        padding: 1.25rem 1.5rem;
-        background: #faf9fd;
-        border: 1px solid var(--border-subtle);
-        border-radius: 0.85rem;
-        text-decoration: none;
-        transition: all 0.2s ease;
-    }
-
-    .hub-card:hover {
-        background: #ffffff;
-        border-color: var(--proflow-logo);
-        transform: translateY(-2px);
-        box-shadow: 0 6px 18px -4px rgba(75, 64, 150, 0.1);
-    }
-
-    .hub-icon-box {
-        width: 46px;
-        height: 46px;
-        border-radius: 0.75rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-    }
-
-    .project-card-icon { background: var(--logo-tint-10); color: var(--proflow-logo); border: 1px solid var(--logo-tint-18); }
-    .employee-card-icon { background: var(--logo-tint-10); color: var(--proflow-logo); border: 1px solid var(--logo-tint-18); }
-
-    .hub-info {
-        flex: 1;
-    }
-
-    .hub-info h4 {
-        margin: 0 0 0.2rem 0;
-        font-size: 1rem;
+    .metric-value {
+        display: block;
+        font-size: 2rem;
         font-weight: 600;
-        color: var(--text-main);
+        letter-spacing: -0.03em;
+        color: var(--ink-primary);
+        margin: 0.5rem 0 0.25rem 0;
+        line-height: 1.1;
     }
 
-    .hub-info p {
+    .metric-note {
+        font-size: 0.775rem;
+        color: var(--ink-muted);
+    }
+
+    .modules-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .module-link {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-lg);
+        padding: 1.35rem 1.5rem;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .module-link:hover {
+        border-color: var(--border-strong);
+        background-color: var(--bg-hover);
+    }
+
+    .module-link h4 {
+        margin: 0 0 0.25rem 0;
+        font-size: 0.925rem;
+        font-weight: 600;
+        color: var(--ink-primary);
+    }
+
+    .module-link p {
         margin: 0;
-        font-size: 0.8rem;
-        color: var(--text-muted);
+        font-size: 0.8125rem;
+        color: var(--ink-secondary);
     }
 
-    .hub-arrow {
-        color: #b5b0c2;
-        transition: transform 0.2s ease, color 0.2s ease;
+    .module-arrow {
+        font-size: 0.95rem;
+        color: var(--ink-muted);
     }
 
-    .hub-card:hover .hub-arrow {
-        transform: translateX(4px);
-        color: var(--proflow-logo);
-    }
-
-    @media (max-width: 768px) {
-        .hero-welcome-banner {
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 1.25rem;
+    @media (max-width: 1024px) {
+        .overview-band {
+            grid-template-columns: 1fr;
         }
-        .proflow-clean-dashboard {
-            padding: 1rem;
+        .metrics-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 640px) {
+        .overview-band {
+            padding: 1.35rem;
+        }
+        .metrics-grid, .modules-grid {
+            grid-template-columns: 1fr;
         }
     }
 </style>
+{% endblock %}
+
+{% block content %}
+    <section class="overview-band">
+        <div>
+            <span class="tagline-eyebrow">Employee &amp; Project Management System</span>
+            <h1>
+                Hi, welcome to Proflow
+                <span class="subtitle-inline">— built for clarity.</span>
+            </h1>
+            <p class="tagline-lead">
+                Streamline your workforce and project workflows in real time.
+            </p>
+            <div class="overview-actions">
+                <a href="{% url 'employee_list' %}" class="btn btn-primary">Manage Employees</a>
+                <a href="{% url 'project_list' %}" class="btn btn-secondary">View All Projects</a>
+            </div>
+        </div>
+
+        <div class="summary-panel">
+            <div class="summary-row header-row">
+                <span class="summary-label">System Status</span>
+                <span class="badge badge-success">Operational</span>
+            </div>
+            <div class="summary-row">
+                <span class="summary-label">Active Workforce</span>
+                <span class="summary-value tabular">{{ active_employee_count|default:"0" }} / {{ employee_count|default:"0" }}</span>
+            </div>
+            <div class="summary-row">
+                <span class="summary-label">Completed Projects</span>
+                <span class="summary-value tabular">{{ completed_project_count|default:"0" }} / {{ project_count|default:"0" }}</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-header-row">
+            <h2 class="section-title">Performance Overview</h2>
+            <p class="section-desc">Real-time metrics tracking your organizational capacity and deliverables.</p>
+        </div>
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <span class="metric-label">Total Employees</span>
+                <span class="metric-value tabular">{{ employee_count|default:"0" }}</span>
+                <span class="metric-note">Registered workforce directory</span>
+            </div>
+
+            <div class="metric-card">
+                <span class="metric-label">Active Employees</span>
+                <span class="metric-value tabular">{{ active_employee_count|default:"0" }}</span>
+                <span class="metric-note">Currently deployed resources</span>
+            </div>
+
+            <div class="metric-card">
+                <span class="metric-label">Total Projects</span>
+                <span class="metric-value tabular">{{ project_count|default:"0" }}</span>
+                <span class="metric-note">Managed portfolios &amp; tasks</span>
+            </div>
+
+            <div class="metric-card">
+                <span class="metric-label">Completed Projects</span>
+                <span class="metric-value tabular">{{ completed_project_count|default:"0" }}</span>
+                <span class="metric-note">Successfully delivered milestones</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-header-row">
+            <h2 class="section-title">Quick Management Hub</h2>
+            <p class="section-desc">Jump directly into core management modules.</p>
+        </div>
+        <div class="modules-grid">
+            <a href="{% url 'project_list' %}" class="module-link">
+                <div>
+                    <h4>View All Projects</h4>
+                    <p>Track active timelines, status reports, and assignments.</p>
+                </div>
+                <span class="module-arrow">&rarr;</span>
+            </a>
+
+            <a href="{% url 'employee_list' %}" class="module-link">
+                <div>
+                    <h4>Manage Employees</h4>
+                    <p>Inspect workforce roster, roles, and deployment statuses.</p>
+                </div>
+                <span class="module-arrow">&rarr;</span>
+            </a>
+        </div>
+    </section>
 {% endblock %}
