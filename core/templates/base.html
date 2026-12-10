@@ -183,6 +183,16 @@
             gap: 0.5rem;
         }
 
+        .user-chip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.25rem 0.875rem 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--ink-primary);
+        }
+
         .admin-link {
             display: flex;
             align-items: center;
@@ -204,6 +214,15 @@
         .admin-link:hover {
             background-color: var(--bg-subtle);
             color: var(--ink-primary);
+        }
+
+        button.admin-link {
+            width: 100%;
+            background: none;
+            border: none;
+            font-family: inherit;
+            cursor: pointer;
+            text-align: left;
         }
 
         .sidebar-version {
@@ -423,11 +442,15 @@
 <body>
 
     <header class="site-header">
+        {% if user.is_authenticated %}
         <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Toggle Sidebar" aria-expanded="false">
             <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
             </svg>
         </button>
+        {% else %}
+        <div class="header-right-spacer"></div>
+        {% endif %}
 
         <a href="{% url 'home' %}" class="header-brand">
             <img src="{% static 'images/logo.png' %}" alt="Proflow Logo" class="brand-logo">
@@ -437,6 +460,7 @@
         <div class="header-right-spacer"></div>
     </header>
 
+    {% if user.is_authenticated %}
     <aside class="sidebar" id="appSidebar">
         <nav class="sidebar-nav">
             <a href="{% url 'home' %}" {% if request.resolver_match and request.resolver_match.url_name == 'home' %}class="active"{% endif %}>
@@ -462,18 +486,41 @@
         </nav>
 
         <div class="sidebar-footer">
-            <a href="/admin/" class="admin-link">
+            <div class="user-chip">
+                <span>{{ user.get_username }}</span>
+                {% if user.is_staff %}
+                    <span class="badge badge-success">Admin</span>
+                {% else %}
+                    <span class="badge badge-neutral">User</span>
+                {% endif %}
+            </div>
+
+            {% if user.is_staff %}
+            <a href="{% url 'admin:index' %}" class="admin-link">
                 <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
                 </svg>
                 <span>Admin</span>
             </a>
+            {% endif %}
+
+            <form method="post" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit" class="admin-link">
+                    <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path>
+                    </svg>
+                    <span>Log out</span>
+                </button>
+            </form>
+
             <span class="sidebar-version">Proflow v1.0</span>
         </div>
     </aside>
 
     <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    {% endif %}
 
     <div class="page-shell">
         <main class="main-content">
@@ -491,6 +538,7 @@
         </footer>
     </div>
 
+    {% if user.is_authenticated %}
     <script>
         const toggleBtn = document.getElementById('sidebarToggle');
         const sidebar = document.getElementById('appSidebar');
@@ -517,5 +565,6 @@
             }
         });
     </script>
+    {% endif %}
 </body>
 </html>

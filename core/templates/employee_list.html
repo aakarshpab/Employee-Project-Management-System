@@ -191,7 +191,7 @@
                     type="text"
                     name="q"
                     id="search"
-                    value="{{ request.GET.q|default:'' }}"
+                    value="{{ search_query }}"
                     placeholder="Search by ID or Name..."
                     class="form-control">
             </div>
@@ -227,7 +227,7 @@
                         <th>Department</th>
                         <th>Designation</th>
                         <th>Joining Date</th>
-                        <th>Salary</th>
+                        {% if user.is_staff %}<th>Salary</th>{% endif %}
                         <th>Status</th>
                     </tr>
                 </thead>
@@ -245,7 +245,9 @@
                         <td>{{ employee.department }}</td>
                         <td class="text-secondary">{{ employee.designation }}</td>
                         <td class="text-secondary tabular">{{ employee.date_of_joining }}</td>
+                        {% if user.is_staff %}
                         <td class="tabular" style="font-weight: 500;">${{ employee.salary }}</td>
+                        {% endif %}
                         <td>
                             {% if employee.is_active %}
                                 <span class="badge badge-success">Active</span>
@@ -256,7 +258,7 @@
                     </tr>
                     {% empty %}
                     <tr>
-                        <td colspan="9" class="empty-cell">
+                        <td colspan="{% if user.is_staff %}9{% else %}8{% endif %}" class="empty-cell">
                             No employees found matching your criteria.
                         </td>
                     </tr>
@@ -272,15 +274,15 @@
             </span>
             <div class="pagination-controls">
                 {% if page_obj.has_previous %}
-                    <a href="?page=1{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if selected_department %}&department={{ selected_department }}{% endif %}" class="page-btn">First</a>
-                    <a href="?page={{ page_obj.previous_page_number }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if selected_department %}&department={{ selected_department }}{% endif %}" class="page-btn">Previous</a>
+                    <a href="?page=1&q={{ search_query|urlencode }}&department={{ selected_department|urlencode }}" class="page-btn">First</a>
+                    <a href="?page={{ page_obj.previous_page_number }}&q={{ search_query|urlencode }}&department={{ selected_department|urlencode }}" class="page-btn">Previous</a>
                 {% endif %}
 
                 <span class="page-current tabular">{{ page_obj.number }}</span>
 
                 {% if page_obj.has_next %}
-                    <a href="?page={{ page_obj.next_page_number }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if selected_department %}&department={{ selected_department }}{% endif %}" class="page-btn">Next</a>
-                    <a href="?page={{ page_obj.paginator.num_pages }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if selected_department %}&department={{ selected_department }}{% endif %}" class="page-btn">Last</a>
+                    <a href="?page={{ page_obj.next_page_number }}&q={{ search_query|urlencode }}&department={{ selected_department|urlencode }}" class="page-btn">Next</a>
+                    <a href="?page={{ page_obj.paginator.num_pages }}&q={{ search_query|urlencode }}&department={{ selected_department|urlencode }}" class="page-btn">Last</a>
                 {% endif %}
             </div>
         </div>

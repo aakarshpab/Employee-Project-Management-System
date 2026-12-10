@@ -1,0 +1,7592 @@
+[
+{
+  "model": "core.employee",
+  "pk": 2,
+  "fields": {
+    "employee_id": "EMP001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "phone": "9876501001",
+    "department": "IT",
+    "designation": "Software Engineer",
+    "date_of_joining": "2024-01-15",
+    "salary": "65000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 3,
+  "fields": {
+    "employee_id": "EMP002",
+    "name": "Priya Singh",
+    "email": "priya.singh@example.com",
+    "phone": "9876501002",
+    "department": "HR",
+    "designation": "HR Executive",
+    "date_of_joining": "2024-02-12",
+    "salary": "48000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 4,
+  "fields": {
+    "employee_id": "EMP003",
+    "name": "Rohan Verma",
+    "email": "rohan.verma@example.com",
+    "phone": "9876501003",
+    "department": "Finance",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2023-11-20",
+    "salary": "58000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 5,
+  "fields": {
+    "employee_id": "EMP004",
+    "name": "Ananya Gupta",
+    "email": "ananya.gupta@example.com",
+    "phone": "9876501004",
+    "department": "Marketing",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2024-03-18",
+    "salary": "52000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 6,
+  "fields": {
+    "employee_id": "EMP005",
+    "name": "Vikram Mehta",
+    "email": "vikram.mehta@example.com",
+    "phone": "9876501005",
+    "department": "IT",
+    "designation": "Backend Developer",
+    "date_of_joining": "2023-08-10",
+    "salary": "72000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 7,
+  "fields": {
+    "employee_id": "EMP006",
+    "name": "Neha Kapoor",
+    "email": "neha.kapoor@example.com",
+    "phone": "9876501006",
+    "department": "Sales",
+    "designation": "Sales Executive",
+    "date_of_joining": "2024-04-05",
+    "salary": "45000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 8,
+  "fields": {
+    "employee_id": "EMP007",
+    "name": "Aditya Malhotra",
+    "email": "aditya.malhotra@example.com",
+    "phone": "9876501007",
+    "department": "IT",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2024-05-22",
+    "salary": "62000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 9,
+  "fields": {
+    "employee_id": "EMP008",
+    "name": "Kavya Joshi",
+    "email": "kavya.joshi@example.com",
+    "phone": "9876501008",
+    "department": "HR",
+    "designation": "Recruiter",
+    "date_of_joining": "2023-09-14",
+    "salary": "47000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 10,
+  "fields": {
+    "employee_id": "EMP009",
+    "name": "Arjun Rao",
+    "email": "arjun.rao@example.com",
+    "phone": "9876501009",
+    "department": "Operations",
+    "designation": "Operations Manager",
+    "date_of_joining": "2022-07-11",
+    "salary": "78000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 11,
+  "fields": {
+    "employee_id": "EMP010",
+    "name": "Sneha Agarwal",
+    "email": "sneha.agarwal@example.com",
+    "phone": "9876501010",
+    "department": "Finance",
+    "designation": "Accountant",
+    "date_of_joining": "2024-06-17",
+    "salary": "50000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 12,
+  "fields": {
+    "employee_id": "EMP011",
+    "name": "Karan Bhatia",
+    "email": "karan.bhatia@example.com",
+    "phone": "9876501011",
+    "department": "IT",
+    "designation": "Data Analyst",
+    "date_of_joining": "2023-10-02",
+    "salary": "68000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 13,
+  "fields": {
+    "employee_id": "EMP012",
+    "name": "Meera Nair",
+    "email": "meera.nair@example.com",
+    "phone": "9876501012",
+    "department": "Marketing",
+    "designation": "Content Strategist",
+    "date_of_joining": "2024-01-29",
+    "salary": "54000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 14,
+  "fields": {
+    "employee_id": "EMP013",
+    "name": "Rahul Khanna",
+    "email": "rahul.khanna@example.com",
+    "phone": "9876501013",
+    "department": "Sales",
+    "designation": "Sales Manager",
+    "date_of_joining": "2022-12-05",
+    "salary": "75000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 15,
+  "fields": {
+    "employee_id": "EMP014",
+    "name": "Ishita Sethi",
+    "email": "ishita.sethi@example.com",
+    "phone": "9876501014",
+    "department": "IT",
+    "designation": "QA Engineer",
+    "date_of_joining": "2024-07-08",
+    "salary": "57000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 16,
+  "fields": {
+    "employee_id": "EMP015",
+    "name": "Manish Yadav",
+    "email": "manish.yadav@example.com",
+    "phone": "9876501015",
+    "department": "Operations",
+    "designation": "Operations Executive",
+    "date_of_joining": "2023-04-19",
+    "salary": "49000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 17,
+  "fields": {
+    "employee_id": "EMP016",
+    "name": "Simran Kaur",
+    "email": "simran.kaur@example.com",
+    "phone": "9876501016",
+    "department": "HR",
+    "designation": "HR Manager",
+    "date_of_joining": "2021-11-15",
+    "salary": "72000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 18,
+  "fields": {
+    "employee_id": "EMP017",
+    "name": "Dev Patel",
+    "email": "dev.patel@example.com",
+    "phone": "9876501017",
+    "department": "IT",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2023-06-26",
+    "salary": "76000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 19,
+  "fields": {
+    "employee_id": "EMP018",
+    "name": "Pooja Arora",
+    "email": "pooja.arora@example.com",
+    "phone": "9876501018",
+    "department": "Finance",
+    "designation": "Finance Executive",
+    "date_of_joining": "2024-08-12",
+    "salary": "51000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 20,
+  "fields": {
+    "employee_id": "EMP019",
+    "name": "Nitin Saxena",
+    "email": "nitin.saxena@example.com",
+    "phone": "9876501019",
+    "department": "Marketing",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2023-02-13",
+    "salary": "55000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 21,
+  "fields": {
+    "employee_id": "EMP020",
+    "name": "Tanya Mehra",
+    "email": "tanya.mehra@example.com",
+    "phone": "9876501020",
+    "department": "Sales",
+    "designation": "Business Development Executive",
+    "date_of_joining": "2024-09-09",
+    "salary": "46000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 22,
+  "fields": {
+    "employee_id": "EMP021",
+    "name": "Siddharth Jain",
+    "email": "siddharth.jain@example.com",
+    "phone": "9876501021",
+    "department": "IT",
+    "designation": "Software Developer",
+    "date_of_joining": "2022-05-16",
+    "salary": "70000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 23,
+  "fields": {
+    "employee_id": "EMP022",
+    "name": "Riya Chawla",
+    "email": "riya.chawla@example.com",
+    "phone": "9876501022",
+    "department": "Operations",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2024-10-21",
+    "salary": "53000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 24,
+  "fields": {
+    "employee_id": "EMP023",
+    "name": "Akash Tiwari",
+    "email": "akash.tiwari@example.com",
+    "phone": "9876501023",
+    "department": "Finance",
+    "designation": "Senior Accountant",
+    "date_of_joining": "2021-09-06",
+    "salary": "65000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 25,
+  "fields": {
+    "employee_id": "EMP024",
+    "name": "Divya Menon",
+    "email": "divya.menon@example.com",
+    "phone": "9876501024",
+    "department": "HR",
+    "designation": "Training Specialist",
+    "date_of_joining": "2023-12-11",
+    "salary": "56000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 26,
+  "fields": {
+    "employee_id": "EMP025",
+    "name": "Yash Thakur",
+    "email": "yash.thakur@example.com",
+    "phone": "9876501025",
+    "department": "IT",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2022-10-24",
+    "salary": "82000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 27,
+  "fields": {
+    "employee_id": "EMP026",
+    "name": "Sakshi Chawla",
+    "email": "employee26@example.com",
+    "phone": "9876510026",
+    "department": "Sales",
+    "designation": "QA Engineer",
+    "date_of_joining": "2022-09-29",
+    "salary": "114137.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 28,
+  "fields": {
+    "employee_id": "EMP027",
+    "name": "Abhishek Mishra",
+    "email": "employee27@example.com",
+    "phone": "9876510027",
+    "department": "Customer Support",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2024-05-24",
+    "salary": "85647.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 29,
+  "fields": {
+    "employee_id": "EMP028",
+    "name": "Vivek Singh",
+    "email": "employee28@example.com",
+    "phone": "9876510028",
+    "department": "Sales",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2019-04-23",
+    "salary": "109516.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 30,
+  "fields": {
+    "employee_id": "EMP029",
+    "name": "Riya Nair",
+    "email": "employee29@example.com",
+    "phone": "9876510029",
+    "department": "Finance",
+    "designation": "HR Executive",
+    "date_of_joining": "2022-06-23",
+    "salary": "125259.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 31,
+  "fields": {
+    "employee_id": "EMP030",
+    "name": "Deepak Khanna",
+    "email": "employee30@example.com",
+    "phone": "9876510030",
+    "department": "Finance",
+    "designation": "Recruiter",
+    "date_of_joining": "2025-01-31",
+    "salary": "78468.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 32,
+  "fields": {
+    "employee_id": "EMP031",
+    "name": "Kavya Chawla",
+    "email": "employee31@example.com",
+    "phone": "9876510031",
+    "department": "Engineering",
+    "designation": "Sales Manager",
+    "date_of_joining": "2019-12-17",
+    "salary": "137759.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 33,
+  "fields": {
+    "employee_id": "EMP032",
+    "name": "Amit Jain",
+    "email": "employee32@example.com",
+    "phone": "9876510032",
+    "department": "HR",
+    "designation": "Data Scientist",
+    "date_of_joining": "2020-02-24",
+    "salary": "94341.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 34,
+  "fields": {
+    "employee_id": "EMP033",
+    "name": "Ayush Nair",
+    "email": "employee33@example.com",
+    "phone": "9876510033",
+    "department": "Data Science",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2023-05-25",
+    "salary": "70670.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 35,
+  "fields": {
+    "employee_id": "EMP034",
+    "name": "Naman Jain",
+    "email": "employee34@example.com",
+    "phone": "9876510034",
+    "department": "Customer Support",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2020-03-03",
+    "salary": "126816.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 36,
+  "fields": {
+    "employee_id": "EMP035",
+    "name": "Arjun Chawla",
+    "email": "employee35@example.com",
+    "phone": "9876510035",
+    "department": "Engineering",
+    "designation": "Data Analyst",
+    "date_of_joining": "2021-06-20",
+    "salary": "104872.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 37,
+  "fields": {
+    "employee_id": "EMP036",
+    "name": "Ayush Singh",
+    "email": "employee36@example.com",
+    "phone": "9876510036",
+    "department": "Engineering",
+    "designation": "Backend Developer",
+    "date_of_joining": "2025-05-11",
+    "salary": "140363.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 38,
+  "fields": {
+    "employee_id": "EMP037",
+    "name": "Ayush Bhatia",
+    "email": "employee37@example.com",
+    "phone": "9876510037",
+    "department": "IT",
+    "designation": "Content Strategist",
+    "date_of_joining": "2021-05-05",
+    "salary": "124266.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 39,
+  "fields": {
+    "employee_id": "EMP038",
+    "name": "Harsh Agarwal",
+    "email": "employee38@example.com",
+    "phone": "9876510038",
+    "department": "Engineering",
+    "designation": "Sales Executive",
+    "date_of_joining": "2023-02-19",
+    "salary": "119181.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 40,
+  "fields": {
+    "employee_id": "EMP039",
+    "name": "Kunal Bansal",
+    "email": "employee39@example.com",
+    "phone": "9876510039",
+    "department": "Operations",
+    "designation": "Software Engineer",
+    "date_of_joining": "2021-12-10",
+    "salary": "119659.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 41,
+  "fields": {
+    "employee_id": "EMP040",
+    "name": "Tanvi Kumar",
+    "email": "employee40@example.com",
+    "phone": "9876510040",
+    "department": "HR",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2020-08-25",
+    "salary": "46814.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 42,
+  "fields": {
+    "employee_id": "EMP041",
+    "name": "Dhruv Verma",
+    "email": "employee41@example.com",
+    "phone": "9876510041",
+    "department": "Data Science",
+    "designation": "Sales Manager",
+    "date_of_joining": "2020-06-01",
+    "salary": "79874.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 43,
+  "fields": {
+    "employee_id": "EMP042",
+    "name": "Ishita Khanna",
+    "email": "employee42@example.com",
+    "phone": "9876510042",
+    "department": "Customer Support",
+    "designation": "Software Engineer",
+    "date_of_joining": "2020-11-16",
+    "salary": "66741.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 44,
+  "fields": {
+    "employee_id": "EMP043",
+    "name": "Bhavya Tiwari",
+    "email": "employee43@example.com",
+    "phone": "9876510043",
+    "department": "IT",
+    "designation": "Software Engineer",
+    "date_of_joining": "2021-01-20",
+    "salary": "126005.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 45,
+  "fields": {
+    "employee_id": "EMP044",
+    "name": "Manish Sinha",
+    "email": "employee44@example.com",
+    "phone": "9876510044",
+    "department": "IT",
+    "designation": "Operations Executive",
+    "date_of_joining": "2021-11-25",
+    "salary": "131157.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 46,
+  "fields": {
+    "employee_id": "EMP045",
+    "name": "Kunal Malhotra",
+    "email": "employee45@example.com",
+    "phone": "9876510045",
+    "department": "Marketing",
+    "designation": "Team Lead",
+    "date_of_joining": "2022-12-24",
+    "salary": "57349.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 47,
+  "fields": {
+    "employee_id": "EMP046",
+    "name": "Varun Tiwari",
+    "email": "employee46@example.com",
+    "phone": "9876510046",
+    "department": "HR",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2021-07-09",
+    "salary": "87258.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 48,
+  "fields": {
+    "employee_id": "EMP047",
+    "name": "Aryan Kapoor",
+    "email": "employee47@example.com",
+    "phone": "9876510047",
+    "department": "IT",
+    "designation": "Software Engineer",
+    "date_of_joining": "2021-02-18",
+    "salary": "68581.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 49,
+  "fields": {
+    "employee_id": "EMP048",
+    "name": "Arjun Saxena",
+    "email": "employee48@example.com",
+    "phone": "9876510048",
+    "department": "Finance",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2021-10-04",
+    "salary": "95229.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 50,
+  "fields": {
+    "employee_id": "EMP049",
+    "name": "Meera Malhotra",
+    "email": "employee49@example.com",
+    "phone": "9876510049",
+    "department": "Sales",
+    "designation": "System Administrator",
+    "date_of_joining": "2020-05-31",
+    "salary": "97312.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 51,
+  "fields": {
+    "employee_id": "EMP050",
+    "name": "Kunal Tiwari",
+    "email": "employee50@example.com",
+    "phone": "9876510050",
+    "department": "Sales",
+    "designation": "System Administrator",
+    "date_of_joining": "2025-08-17",
+    "salary": "87088.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 52,
+  "fields": {
+    "employee_id": "EMP051",
+    "name": "Shivam Tiwari",
+    "email": "employee51@example.com",
+    "phone": "9876510051",
+    "department": "Data Science",
+    "designation": "HR Manager",
+    "date_of_joining": "2025-11-04",
+    "salary": "97432.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 53,
+  "fields": {
+    "employee_id": "EMP052",
+    "name": "Zoya Mehta",
+    "email": "employee52@example.com",
+    "phone": "9876510052",
+    "department": "Marketing",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2021-05-28",
+    "salary": "97917.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 54,
+  "fields": {
+    "employee_id": "EMP053",
+    "name": "Shreya Mishra",
+    "email": "employee53@example.com",
+    "phone": "9876510053",
+    "department": "Finance",
+    "designation": "QA Engineer",
+    "date_of_joining": "2025-05-25",
+    "salary": "44236.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 55,
+  "fields": {
+    "employee_id": "EMP054",
+    "name": "Ishita Patel",
+    "email": "employee54@example.com",
+    "phone": "9876510054",
+    "department": "Customer Support",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2020-10-11",
+    "salary": "51589.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 56,
+  "fields": {
+    "employee_id": "EMP055",
+    "name": "Shreya Agarwal",
+    "email": "employee55@example.com",
+    "phone": "9876510055",
+    "department": "IT",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2025-02-25",
+    "salary": "111996.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 57,
+  "fields": {
+    "employee_id": "EMP056",
+    "name": "Shreya Kumar",
+    "email": "employee56@example.com",
+    "phone": "9876510056",
+    "department": "Data Science",
+    "designation": "Data Scientist",
+    "date_of_joining": "2019-11-27",
+    "salary": "114353.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 58,
+  "fields": {
+    "employee_id": "EMP057",
+    "name": "Raj Shah",
+    "email": "employee57@example.com",
+    "phone": "9876510057",
+    "department": "Operations",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2025-01-31",
+    "salary": "108964.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 59,
+  "fields": {
+    "employee_id": "EMP058",
+    "name": "Siddharth Yadav",
+    "email": "employee58@example.com",
+    "phone": "9876510058",
+    "department": "Sales",
+    "designation": "HR Manager",
+    "date_of_joining": "2019-07-04",
+    "salary": "51388.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 60,
+  "fields": {
+    "employee_id": "EMP059",
+    "name": "Raj Sinha",
+    "email": "employee59@example.com",
+    "phone": "9876510059",
+    "department": "Finance",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-03-22",
+    "salary": "113242.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 61,
+  "fields": {
+    "employee_id": "EMP060",
+    "name": "Manish Das",
+    "email": "employee60@example.com",
+    "phone": "9876510060",
+    "department": "Customer Support",
+    "designation": "Content Strategist",
+    "date_of_joining": "2024-04-27",
+    "salary": "77297.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 62,
+  "fields": {
+    "employee_id": "EMP061",
+    "name": "Ishaan Saxena",
+    "email": "employee61@example.com",
+    "phone": "9876510061",
+    "department": "HR",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2025-06-19",
+    "salary": "138639.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 63,
+  "fields": {
+    "employee_id": "EMP062",
+    "name": "Nitin Agarwal",
+    "email": "employee62@example.com",
+    "phone": "9876510062",
+    "department": "Marketing",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2024-03-03",
+    "salary": "99795.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 64,
+  "fields": {
+    "employee_id": "EMP063",
+    "name": "Riya Bhatia",
+    "email": "employee63@example.com",
+    "phone": "9876510063",
+    "department": "Sales",
+    "designation": "Sales Executive",
+    "date_of_joining": "2022-07-15",
+    "salary": "41489.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 65,
+  "fields": {
+    "employee_id": "EMP064",
+    "name": "Nitin Sinha",
+    "email": "employee64@example.com",
+    "phone": "9876510064",
+    "department": "Sales",
+    "designation": "HR Manager",
+    "date_of_joining": "2021-05-20",
+    "salary": "142570.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 66,
+  "fields": {
+    "employee_id": "EMP065",
+    "name": "Chetan Singh",
+    "email": "employee65@example.com",
+    "phone": "9876510065",
+    "department": "Finance",
+    "designation": "Project Manager",
+    "date_of_joining": "2024-11-13",
+    "salary": "49835.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 67,
+  "fields": {
+    "employee_id": "EMP066",
+    "name": "Tanya Singh",
+    "email": "employee66@example.com",
+    "phone": "9876510066",
+    "department": "HR",
+    "designation": "Data Scientist",
+    "date_of_joining": "2021-10-17",
+    "salary": "82443.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 68,
+  "fields": {
+    "employee_id": "EMP067",
+    "name": "Divya Kaur",
+    "email": "employee67@example.com",
+    "phone": "9876510067",
+    "department": "IT",
+    "designation": "HR Executive",
+    "date_of_joining": "2020-11-30",
+    "salary": "85532.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 69,
+  "fields": {
+    "employee_id": "EMP068",
+    "name": "Nitin Bansal",
+    "email": "employee68@example.com",
+    "phone": "9876510068",
+    "department": "Administration",
+    "designation": "Operations Executive",
+    "date_of_joining": "2021-01-22",
+    "salary": "94233.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 70,
+  "fields": {
+    "employee_id": "EMP069",
+    "name": "Aditya Agarwal",
+    "email": "employee69@example.com",
+    "phone": "9876510069",
+    "department": "Finance",
+    "designation": "Business Analyst",
+    "date_of_joining": "2023-05-15",
+    "salary": "127507.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 71,
+  "fields": {
+    "employee_id": "EMP070",
+    "name": "Nitin Verma",
+    "email": "employee70@example.com",
+    "phone": "9876510070",
+    "department": "Marketing",
+    "designation": "HR Manager",
+    "date_of_joining": "2022-06-25",
+    "salary": "65756.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 72,
+  "fields": {
+    "employee_id": "EMP071",
+    "name": "Rahul Nair",
+    "email": "employee71@example.com",
+    "phone": "9876510071",
+    "department": "Operations",
+    "designation": "Team Lead",
+    "date_of_joining": "2020-07-14",
+    "salary": "47292.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 73,
+  "fields": {
+    "employee_id": "EMP072",
+    "name": "Kunal Menon",
+    "email": "employee72@example.com",
+    "phone": "9876510072",
+    "department": "Marketing",
+    "designation": "Content Strategist",
+    "date_of_joining": "2020-07-04",
+    "salary": "46788.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 74,
+  "fields": {
+    "employee_id": "EMP073",
+    "name": "Kartik Verma",
+    "email": "employee73@example.com",
+    "phone": "9876510073",
+    "department": "IT",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2023-08-27",
+    "salary": "43191.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 75,
+  "fields": {
+    "employee_id": "EMP074",
+    "name": "Kartik Yadav",
+    "email": "employee74@example.com",
+    "phone": "9876510074",
+    "department": "Engineering",
+    "designation": "QA Engineer",
+    "date_of_joining": "2024-08-27",
+    "salary": "125378.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 76,
+  "fields": {
+    "employee_id": "EMP075",
+    "name": "Karan Kapoor",
+    "email": "employee75@example.com",
+    "phone": "9876510075",
+    "department": "Administration",
+    "designation": "System Administrator",
+    "date_of_joining": "2019-05-15",
+    "salary": "120725.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 77,
+  "fields": {
+    "employee_id": "EMP076",
+    "name": "Kavya Jain",
+    "email": "employee76@example.com",
+    "phone": "9876510076",
+    "department": "Sales",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2020-02-09",
+    "salary": "141080.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 78,
+  "fields": {
+    "employee_id": "EMP077",
+    "name": "Komal Sharma",
+    "email": "employee77@example.com",
+    "phone": "9876510077",
+    "department": "Operations",
+    "designation": "Data Scientist",
+    "date_of_joining": "2021-02-07",
+    "salary": "52832.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 79,
+  "fields": {
+    "employee_id": "EMP078",
+    "name": "Nikhil Desai",
+    "email": "employee78@example.com",
+    "phone": "9876510078",
+    "department": "Marketing",
+    "designation": "Operations Manager",
+    "date_of_joining": "2019-08-23",
+    "salary": "45438.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 80,
+  "fields": {
+    "employee_id": "EMP079",
+    "name": "Zoya Verma",
+    "email": "employee79@example.com",
+    "phone": "9876510079",
+    "department": "Administration",
+    "designation": "Data Scientist",
+    "date_of_joining": "2024-01-02",
+    "salary": "49661.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 81,
+  "fields": {
+    "employee_id": "EMP080",
+    "name": "Tanya Bhatia",
+    "email": "employee80@example.com",
+    "phone": "9876510080",
+    "department": "HR",
+    "designation": "Data Scientist",
+    "date_of_joining": "2021-05-14",
+    "salary": "140189.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 82,
+  "fields": {
+    "employee_id": "EMP081",
+    "name": "Nikhil Menon",
+    "email": "employee81@example.com",
+    "phone": "9876510081",
+    "department": "Operations",
+    "designation": "HR Manager",
+    "date_of_joining": "2025-06-24",
+    "salary": "135996.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 83,
+  "fields": {
+    "employee_id": "EMP082",
+    "name": "Bhavya Sharma",
+    "email": "employee82@example.com",
+    "phone": "9876510082",
+    "department": "Administration",
+    "designation": "Software Engineer",
+    "date_of_joining": "2022-12-27",
+    "salary": "53751.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 84,
+  "fields": {
+    "employee_id": "EMP083",
+    "name": "Bhavya Khanna",
+    "email": "employee83@example.com",
+    "phone": "9876510083",
+    "department": "Administration",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2023-05-23",
+    "salary": "61181.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 85,
+  "fields": {
+    "employee_id": "EMP084",
+    "name": "Manish Chawla",
+    "email": "employee84@example.com",
+    "phone": "9876510084",
+    "department": "Administration",
+    "designation": "Data Analyst",
+    "date_of_joining": "2023-09-22",
+    "salary": "107412.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 86,
+  "fields": {
+    "employee_id": "EMP085",
+    "name": "Bhavya Rao",
+    "email": "employee85@example.com",
+    "phone": "9876510085",
+    "department": "Data Science",
+    "designation": "Software Developer",
+    "date_of_joining": "2024-12-02",
+    "salary": "75813.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 87,
+  "fields": {
+    "employee_id": "EMP086",
+    "name": "Vikas Bansal",
+    "email": "employee86@example.com",
+    "phone": "9876510086",
+    "department": "HR",
+    "designation": "HR Executive",
+    "date_of_joining": "2021-07-11",
+    "salary": "126108.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 88,
+  "fields": {
+    "employee_id": "EMP087",
+    "name": "Nitin Bhatia",
+    "email": "employee87@example.com",
+    "phone": "9876510087",
+    "department": "Engineering",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2022-01-25",
+    "salary": "114922.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 89,
+  "fields": {
+    "employee_id": "EMP088",
+    "name": "Siddharth Nair",
+    "email": "employee88@example.com",
+    "phone": "9876510088",
+    "department": "Customer Support",
+    "designation": "Software Developer",
+    "date_of_joining": "2022-05-30",
+    "salary": "135525.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 90,
+  "fields": {
+    "employee_id": "EMP089",
+    "name": "Dhruv Patel",
+    "email": "employee89@example.com",
+    "phone": "9876510089",
+    "department": "Operations",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2020-06-04",
+    "salary": "78096.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 91,
+  "fields": {
+    "employee_id": "EMP090",
+    "name": "Shivam Kaur",
+    "email": "employee90@example.com",
+    "phone": "9876510090",
+    "department": "Sales",
+    "designation": "Data Analyst",
+    "date_of_joining": "2020-09-26",
+    "salary": "52044.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 92,
+  "fields": {
+    "employee_id": "EMP091",
+    "name": "Aditya Kumar",
+    "email": "employee91@example.com",
+    "phone": "9876510091",
+    "department": "Finance",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2019-11-02",
+    "salary": "112188.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 93,
+  "fields": {
+    "employee_id": "EMP092",
+    "name": "Neha Shah",
+    "email": "employee92@example.com",
+    "phone": "9876510092",
+    "department": "Administration",
+    "designation": "Software Engineer",
+    "date_of_joining": "2020-05-22",
+    "salary": "87221.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 94,
+  "fields": {
+    "employee_id": "EMP093",
+    "name": "Tanya Joshi",
+    "email": "employee93@example.com",
+    "phone": "9876510093",
+    "department": "HR",
+    "designation": "System Administrator",
+    "date_of_joining": "2019-08-26",
+    "salary": "143263.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 95,
+  "fields": {
+    "employee_id": "EMP094",
+    "name": "Sneha Bansal",
+    "email": "employee94@example.com",
+    "phone": "9876510094",
+    "department": "Sales",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2021-06-27",
+    "salary": "82489.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 96,
+  "fields": {
+    "employee_id": "EMP095",
+    "name": "Mohit Sharma",
+    "email": "employee95@example.com",
+    "phone": "9876510095",
+    "department": "Sales",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2021-01-26",
+    "salary": "102186.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 97,
+  "fields": {
+    "employee_id": "EMP096",
+    "name": "Sakshi Desai",
+    "email": "employee96@example.com",
+    "phone": "9876510096",
+    "department": "IT",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2019-01-05",
+    "salary": "45102.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 98,
+  "fields": {
+    "employee_id": "EMP097",
+    "name": "Rohan Singh",
+    "email": "employee97@example.com",
+    "phone": "9876510097",
+    "department": "Operations",
+    "designation": "QA Engineer",
+    "date_of_joining": "2019-04-04",
+    "salary": "91818.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 99,
+  "fields": {
+    "employee_id": "EMP098",
+    "name": "Naman Singh",
+    "email": "employee98@example.com",
+    "phone": "9876510098",
+    "department": "Engineering",
+    "designation": "HR Manager",
+    "date_of_joining": "2022-10-24",
+    "salary": "103371.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 100,
+  "fields": {
+    "employee_id": "EMP099",
+    "name": "Rohit Singh",
+    "email": "employee99@example.com",
+    "phone": "9876510099",
+    "department": "Administration",
+    "designation": "Sales Executive",
+    "date_of_joining": "2019-02-11",
+    "salary": "142766.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 101,
+  "fields": {
+    "employee_id": "EMP100",
+    "name": "Amit Desai",
+    "email": "employee100@example.com",
+    "phone": "9876510100",
+    "department": "HR",
+    "designation": "Data Scientist",
+    "date_of_joining": "2024-12-18",
+    "salary": "97574.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 102,
+  "fields": {
+    "employee_id": "EMP101",
+    "name": "Kunal Das",
+    "email": "employee101@example.com",
+    "phone": "9876510101",
+    "department": "HR",
+    "designation": "Software Engineer",
+    "date_of_joining": "2023-02-03",
+    "salary": "35925.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 103,
+  "fields": {
+    "employee_id": "EMP102",
+    "name": "Ayush Joshi",
+    "email": "employee102@example.com",
+    "phone": "9876510102",
+    "department": "HR",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2025-04-01",
+    "salary": "140979.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 104,
+  "fields": {
+    "employee_id": "EMP103",
+    "name": "Rohit Verma",
+    "email": "employee103@example.com",
+    "phone": "9876510103",
+    "department": "Data Science",
+    "designation": "Backend Developer",
+    "date_of_joining": "2019-12-01",
+    "salary": "51899.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 105,
+  "fields": {
+    "employee_id": "EMP104",
+    "name": "Abhishek Kaur",
+    "email": "employee104@example.com",
+    "phone": "9876510104",
+    "department": "IT",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2021-12-29",
+    "salary": "45813.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 106,
+  "fields": {
+    "employee_id": "EMP105",
+    "name": "Deepak Das",
+    "email": "employee105@example.com",
+    "phone": "9876510105",
+    "department": "Data Science",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2025-09-26",
+    "salary": "137344.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 107,
+  "fields": {
+    "employee_id": "EMP106",
+    "name": "Vivek Kapoor",
+    "email": "employee106@example.com",
+    "phone": "9876510106",
+    "department": "Administration",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2025-05-29",
+    "salary": "56096.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 108,
+  "fields": {
+    "employee_id": "EMP107",
+    "name": "Tanvi Agarwal",
+    "email": "employee107@example.com",
+    "phone": "9876510107",
+    "department": "HR",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2022-12-09",
+    "salary": "75754.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 109,
+  "fields": {
+    "employee_id": "EMP108",
+    "name": "Deepak Kapoor",
+    "email": "employee108@example.com",
+    "phone": "9876510108",
+    "department": "Administration",
+    "designation": "Data Analyst",
+    "date_of_joining": "2021-07-31",
+    "salary": "60608.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 110,
+  "fields": {
+    "employee_id": "EMP109",
+    "name": "Vikas Yadav",
+    "email": "employee109@example.com",
+    "phone": "9876510109",
+    "department": "Marketing",
+    "designation": "Sales Manager",
+    "date_of_joining": "2022-02-11",
+    "salary": "120004.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 111,
+  "fields": {
+    "employee_id": "EMP110",
+    "name": "Nitin Desai",
+    "email": "employee110@example.com",
+    "phone": "9876510110",
+    "department": "Operations",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2025-09-02",
+    "salary": "135424.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 112,
+  "fields": {
+    "employee_id": "EMP111",
+    "name": "Deepak Agarwal",
+    "email": "employee111@example.com",
+    "phone": "9876510111",
+    "department": "Finance",
+    "designation": "System Administrator",
+    "date_of_joining": "2023-06-06",
+    "salary": "136611.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 113,
+  "fields": {
+    "employee_id": "EMP112",
+    "name": "Divya Malhotra",
+    "email": "employee112@example.com",
+    "phone": "9876510112",
+    "department": "Operations",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2024-06-13",
+    "salary": "135081.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 114,
+  "fields": {
+    "employee_id": "EMP113",
+    "name": "Raj Chopra",
+    "email": "employee113@example.com",
+    "phone": "9876510113",
+    "department": "Finance",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2019-06-21",
+    "salary": "121173.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 115,
+  "fields": {
+    "employee_id": "EMP114",
+    "name": "Siddharth Menon",
+    "email": "employee114@example.com",
+    "phone": "9876510114",
+    "department": "Finance",
+    "designation": "Accountant",
+    "date_of_joining": "2021-03-26",
+    "salary": "99624.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 116,
+  "fields": {
+    "employee_id": "EMP115",
+    "name": "Simran Chawla",
+    "email": "employee115@example.com",
+    "phone": "9876510115",
+    "department": "Marketing",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2023-11-20",
+    "salary": "98876.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 117,
+  "fields": {
+    "employee_id": "EMP116",
+    "name": "Amit Shah",
+    "email": "employee116@example.com",
+    "phone": "9876510116",
+    "department": "Finance",
+    "designation": "HR Executive",
+    "date_of_joining": "2024-10-12",
+    "salary": "81493.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 118,
+  "fields": {
+    "employee_id": "EMP117",
+    "name": "Rahul Kumar",
+    "email": "employee117@example.com",
+    "phone": "9876510117",
+    "department": "IT",
+    "designation": "Sales Executive",
+    "date_of_joining": "2024-02-28",
+    "salary": "87775.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 119,
+  "fields": {
+    "employee_id": "EMP118",
+    "name": "Vikas Joshi",
+    "email": "employee118@example.com",
+    "phone": "9876510118",
+    "department": "Marketing",
+    "designation": "Backend Developer",
+    "date_of_joining": "2022-08-28",
+    "salary": "58384.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 120,
+  "fields": {
+    "employee_id": "EMP119",
+    "name": "Ayush Bansal",
+    "email": "employee119@example.com",
+    "phone": "9876510119",
+    "department": "Data Science",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2020-12-25",
+    "salary": "120073.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 121,
+  "fields": {
+    "employee_id": "EMP120",
+    "name": "Shivam Malhotra",
+    "email": "employee120@example.com",
+    "phone": "9876510120",
+    "department": "Sales",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2024-02-11",
+    "salary": "86252.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 122,
+  "fields": {
+    "employee_id": "EMP121",
+    "name": "Rohan Saxena",
+    "email": "employee121@example.com",
+    "phone": "9876510121",
+    "department": "HR",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2021-06-05",
+    "salary": "88235.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 123,
+  "fields": {
+    "employee_id": "EMP122",
+    "name": "Kunal Thakur",
+    "email": "employee122@example.com",
+    "phone": "9876510122",
+    "department": "IT",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2019-07-09",
+    "salary": "118441.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 124,
+  "fields": {
+    "employee_id": "EMP123",
+    "name": "Kavya Chopra",
+    "email": "employee123@example.com",
+    "phone": "9876510123",
+    "department": "Administration",
+    "designation": "Sales Executive",
+    "date_of_joining": "2024-04-18",
+    "salary": "78163.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 125,
+  "fields": {
+    "employee_id": "EMP124",
+    "name": "Bhavya Khanna",
+    "email": "employee124@example.com",
+    "phone": "9876510124",
+    "department": "Finance",
+    "designation": "Operations Executive",
+    "date_of_joining": "2021-08-15",
+    "salary": "82738.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 126,
+  "fields": {
+    "employee_id": "EMP125",
+    "name": "Zoya Joshi",
+    "email": "employee125@example.com",
+    "phone": "9876510125",
+    "department": "Data Science",
+    "designation": "Operations Executive",
+    "date_of_joining": "2022-03-28",
+    "salary": "40320.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 127,
+  "fields": {
+    "employee_id": "EMP126",
+    "name": "Manish Jain",
+    "email": "employee126@example.com",
+    "phone": "9876510126",
+    "department": "Marketing",
+    "designation": "HR Executive",
+    "date_of_joining": "2023-07-13",
+    "salary": "66078.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 128,
+  "fields": {
+    "employee_id": "EMP127",
+    "name": "Siddharth Thakur",
+    "email": "employee127@example.com",
+    "phone": "9876510127",
+    "department": "Administration",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2020-09-14",
+    "salary": "139947.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 129,
+  "fields": {
+    "employee_id": "EMP128",
+    "name": "Siddharth Mehta",
+    "email": "employee128@example.com",
+    "phone": "9876510128",
+    "department": "Finance",
+    "designation": "System Administrator",
+    "date_of_joining": "2023-12-11",
+    "salary": "96390.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 130,
+  "fields": {
+    "employee_id": "EMP129",
+    "name": "Zoya Kaur",
+    "email": "employee129@example.com",
+    "phone": "9876510129",
+    "department": "Administration",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-12-01",
+    "salary": "80907.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 131,
+  "fields": {
+    "employee_id": "EMP130",
+    "name": "Ayush Kumar",
+    "email": "employee130@example.com",
+    "phone": "9876510130",
+    "department": "Customer Support",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2022-08-11",
+    "salary": "105771.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 132,
+  "fields": {
+    "employee_id": "EMP131",
+    "name": "Tanvi Rao",
+    "email": "employee131@example.com",
+    "phone": "9876510131",
+    "department": "Customer Support",
+    "designation": "Team Lead",
+    "date_of_joining": "2022-04-30",
+    "salary": "108427.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 133,
+  "fields": {
+    "employee_id": "EMP132",
+    "name": "Siddharth Joshi",
+    "email": "employee132@example.com",
+    "phone": "9876510132",
+    "department": "Customer Support",
+    "designation": "Operations Manager",
+    "date_of_joining": "2020-07-01",
+    "salary": "36710.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 134,
+  "fields": {
+    "employee_id": "EMP133",
+    "name": "Tanya Sharma",
+    "email": "employee133@example.com",
+    "phone": "9876510133",
+    "department": "HR",
+    "designation": "Software Engineer",
+    "date_of_joining": "2022-08-09",
+    "salary": "53538.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 135,
+  "fields": {
+    "employee_id": "EMP134",
+    "name": "Harsh Joshi",
+    "email": "employee134@example.com",
+    "phone": "9876510134",
+    "department": "Operations",
+    "designation": "Data Analyst",
+    "date_of_joining": "2025-02-27",
+    "salary": "81708.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 136,
+  "fields": {
+    "employee_id": "EMP135",
+    "name": "Kartik Thakur",
+    "email": "employee135@example.com",
+    "phone": "9876510135",
+    "department": "Sales",
+    "designation": "QA Engineer",
+    "date_of_joining": "2025-05-05",
+    "salary": "50422.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 137,
+  "fields": {
+    "employee_id": "EMP136",
+    "name": "Shreya Bhatia",
+    "email": "employee136@example.com",
+    "phone": "9876510136",
+    "department": "HR",
+    "designation": "System Administrator",
+    "date_of_joining": "2025-04-20",
+    "salary": "124758.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 138,
+  "fields": {
+    "employee_id": "EMP137",
+    "name": "Ishaan Menon",
+    "email": "employee137@example.com",
+    "phone": "9876510137",
+    "department": "Marketing",
+    "designation": "Data Analyst",
+    "date_of_joining": "2023-04-11",
+    "salary": "40760.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 139,
+  "fields": {
+    "employee_id": "EMP138",
+    "name": "Harsh Malhotra",
+    "email": "employee138@example.com",
+    "phone": "9876510138",
+    "department": "Operations",
+    "designation": "Project Manager",
+    "date_of_joining": "2019-06-03",
+    "salary": "93476.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 140,
+  "fields": {
+    "employee_id": "EMP139",
+    "name": "Rohit Desai",
+    "email": "employee139@example.com",
+    "phone": "9876510139",
+    "department": "Finance",
+    "designation": "Software Engineer",
+    "date_of_joining": "2020-02-26",
+    "salary": "135474.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 141,
+  "fields": {
+    "employee_id": "EMP140",
+    "name": "Tanya Chopra",
+    "email": "employee140@example.com",
+    "phone": "9876510140",
+    "department": "Sales",
+    "designation": "Operations Manager",
+    "date_of_joining": "2024-11-25",
+    "salary": "113977.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 142,
+  "fields": {
+    "employee_id": "EMP141",
+    "name": "Ayush Patel",
+    "email": "employee141@example.com",
+    "phone": "9876510141",
+    "department": "Finance",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2021-07-11",
+    "salary": "75104.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 143,
+  "fields": {
+    "employee_id": "EMP142",
+    "name": "Vivek Sharma",
+    "email": "employee142@example.com",
+    "phone": "9876510142",
+    "department": "Operations",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-06-07",
+    "salary": "56965.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 144,
+  "fields": {
+    "employee_id": "EMP143",
+    "name": "Komal Chopra",
+    "email": "employee143@example.com",
+    "phone": "9876510143",
+    "department": "Finance",
+    "designation": "QA Engineer",
+    "date_of_joining": "2021-02-13",
+    "salary": "107958.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 145,
+  "fields": {
+    "employee_id": "EMP144",
+    "name": "Ayush Shah",
+    "email": "employee144@example.com",
+    "phone": "9876510144",
+    "department": "Sales",
+    "designation": "Data Analyst",
+    "date_of_joining": "2019-06-02",
+    "salary": "113924.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 146,
+  "fields": {
+    "employee_id": "EMP145",
+    "name": "Rohan Desai",
+    "email": "employee145@example.com",
+    "phone": "9876510145",
+    "department": "HR",
+    "designation": "HR Executive",
+    "date_of_joining": "2020-07-27",
+    "salary": "133555.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 147,
+  "fields": {
+    "employee_id": "EMP146",
+    "name": "Naman Gupta",
+    "email": "employee146@example.com",
+    "phone": "9876510146",
+    "department": "Data Science",
+    "designation": "Backend Developer",
+    "date_of_joining": "2022-02-12",
+    "salary": "84775.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 148,
+  "fields": {
+    "employee_id": "EMP147",
+    "name": "Tanya Yadav",
+    "email": "employee147@example.com",
+    "phone": "9876510147",
+    "department": "Sales",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2021-06-05",
+    "salary": "83377.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 149,
+  "fields": {
+    "employee_id": "EMP148",
+    "name": "Vivek Saxena",
+    "email": "employee148@example.com",
+    "phone": "9876510148",
+    "department": "Engineering",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2020-05-20",
+    "salary": "39095.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 150,
+  "fields": {
+    "employee_id": "EMP149",
+    "name": "Ayush Tiwari",
+    "email": "employee149@example.com",
+    "phone": "9876510149",
+    "department": "Data Science",
+    "designation": "Software Developer",
+    "date_of_joining": "2020-03-15",
+    "salary": "67079.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 151,
+  "fields": {
+    "employee_id": "EMP150",
+    "name": "Ayush Das",
+    "email": "employee150@example.com",
+    "phone": "9876510150",
+    "department": "Customer Support",
+    "designation": "HR Executive",
+    "date_of_joining": "2025-05-30",
+    "salary": "142927.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 152,
+  "fields": {
+    "employee_id": "EMP151",
+    "name": "Vikas Sinha",
+    "email": "employee151@example.com",
+    "phone": "9876510151",
+    "department": "HR",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2024-04-07",
+    "salary": "149183.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 153,
+  "fields": {
+    "employee_id": "EMP152",
+    "name": "Ishita Kumar",
+    "email": "employee152@example.com",
+    "phone": "9876510152",
+    "department": "Engineering",
+    "designation": "Operations Executive",
+    "date_of_joining": "2019-12-17",
+    "salary": "114005.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 154,
+  "fields": {
+    "employee_id": "EMP153",
+    "name": "Chetan Rao",
+    "email": "employee153@example.com",
+    "phone": "9876510153",
+    "department": "Engineering",
+    "designation": "Operations Executive",
+    "date_of_joining": "2020-12-12",
+    "salary": "122889.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 155,
+  "fields": {
+    "employee_id": "EMP154",
+    "name": "Tanya Agarwal",
+    "email": "employee154@example.com",
+    "phone": "9876510154",
+    "department": "Marketing",
+    "designation": "Operations Manager",
+    "date_of_joining": "2023-01-22",
+    "salary": "80905.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 156,
+  "fields": {
+    "employee_id": "EMP155",
+    "name": "Sneha Chopra",
+    "email": "employee155@example.com",
+    "phone": "9876510155",
+    "department": "Sales",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2023-08-22",
+    "salary": "120497.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 157,
+  "fields": {
+    "employee_id": "EMP156",
+    "name": "Amit Thakur",
+    "email": "employee156@example.com",
+    "phone": "9876510156",
+    "department": "Engineering",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-03-20",
+    "salary": "64840.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 158,
+  "fields": {
+    "employee_id": "EMP157",
+    "name": "Dhruv Saxena",
+    "email": "employee157@example.com",
+    "phone": "9876510157",
+    "department": "Operations",
+    "designation": "System Administrator",
+    "date_of_joining": "2025-10-25",
+    "salary": "124101.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 159,
+  "fields": {
+    "employee_id": "EMP158",
+    "name": "Riya Mishra",
+    "email": "employee158@example.com",
+    "phone": "9876510158",
+    "department": "Data Science",
+    "designation": "Operations Executive",
+    "date_of_joining": "2019-11-02",
+    "salary": "88958.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 160,
+  "fields": {
+    "employee_id": "EMP159",
+    "name": "Shreya Sharma",
+    "email": "employee159@example.com",
+    "phone": "9876510159",
+    "department": "Finance",
+    "designation": "Business Analyst",
+    "date_of_joining": "2019-02-12",
+    "salary": "100093.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 161,
+  "fields": {
+    "employee_id": "EMP160",
+    "name": "Pooja Kaur",
+    "email": "employee160@example.com",
+    "phone": "9876510160",
+    "department": "Finance",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2022-07-18",
+    "salary": "86303.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 162,
+  "fields": {
+    "employee_id": "EMP161",
+    "name": "Naman Yadav",
+    "email": "employee161@example.com",
+    "phone": "9876510161",
+    "department": "Data Science",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-11-26",
+    "salary": "47223.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 163,
+  "fields": {
+    "employee_id": "EMP162",
+    "name": "Deepak Desai",
+    "email": "employee162@example.com",
+    "phone": "9876510162",
+    "department": "Finance",
+    "designation": "QA Engineer",
+    "date_of_joining": "2019-07-19",
+    "salary": "71105.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 164,
+  "fields": {
+    "employee_id": "EMP163",
+    "name": "Sneha Chawla",
+    "email": "employee163@example.com",
+    "phone": "9876510163",
+    "department": "Customer Support",
+    "designation": "Accountant",
+    "date_of_joining": "2022-01-10",
+    "salary": "88660.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 165,
+  "fields": {
+    "employee_id": "EMP164",
+    "name": "Abhishek Menon",
+    "email": "employee164@example.com",
+    "phone": "9876510164",
+    "department": "Marketing",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2022-05-12",
+    "salary": "64322.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 166,
+  "fields": {
+    "employee_id": "EMP165",
+    "name": "Ayush Bansal",
+    "email": "employee165@example.com",
+    "phone": "9876510165",
+    "department": "IT",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2022-11-07",
+    "salary": "47042.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 167,
+  "fields": {
+    "employee_id": "EMP166",
+    "name": "Neha Saxena",
+    "email": "employee166@example.com",
+    "phone": "9876510166",
+    "department": "HR",
+    "designation": "Project Manager",
+    "date_of_joining": "2025-09-12",
+    "salary": "102652.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 168,
+  "fields": {
+    "employee_id": "EMP167",
+    "name": "Riya Bhatia",
+    "email": "employee167@example.com",
+    "phone": "9876510167",
+    "department": "Finance",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2025-07-31",
+    "salary": "78075.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 169,
+  "fields": {
+    "employee_id": "EMP168",
+    "name": "Bhavya Patel",
+    "email": "employee168@example.com",
+    "phone": "9876510168",
+    "department": "Data Science",
+    "designation": "System Administrator",
+    "date_of_joining": "2024-01-07",
+    "salary": "143561.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 170,
+  "fields": {
+    "employee_id": "EMP169",
+    "name": "Vivek Tiwari",
+    "email": "employee169@example.com",
+    "phone": "9876510169",
+    "department": "Marketing",
+    "designation": "Operations Manager",
+    "date_of_joining": "2023-06-30",
+    "salary": "142631.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 171,
+  "fields": {
+    "employee_id": "EMP170",
+    "name": "Anjali Patel",
+    "email": "employee170@example.com",
+    "phone": "9876510170",
+    "department": "Data Science",
+    "designation": "Sales Manager",
+    "date_of_joining": "2023-09-18",
+    "salary": "94639.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 172,
+  "fields": {
+    "employee_id": "EMP171",
+    "name": "Priya Thakur",
+    "email": "employee171@example.com",
+    "phone": "9876510171",
+    "department": "Data Science",
+    "designation": "Operations Executive",
+    "date_of_joining": "2019-03-28",
+    "salary": "49574.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 173,
+  "fields": {
+    "employee_id": "EMP172",
+    "name": "Kartik Mishra",
+    "email": "employee172@example.com",
+    "phone": "9876510172",
+    "department": "Customer Support",
+    "designation": "HR Manager",
+    "date_of_joining": "2023-01-01",
+    "salary": "136029.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 174,
+  "fields": {
+    "employee_id": "EMP173",
+    "name": "Komal Nair",
+    "email": "employee173@example.com",
+    "phone": "9876510173",
+    "department": "IT",
+    "designation": "Project Manager",
+    "date_of_joining": "2019-03-29",
+    "salary": "143815.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 175,
+  "fields": {
+    "employee_id": "EMP174",
+    "name": "Tanya Singh",
+    "email": "employee174@example.com",
+    "phone": "9876510174",
+    "department": "Engineering",
+    "designation": "Sales Executive",
+    "date_of_joining": "2020-01-06",
+    "salary": "52345.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 176,
+  "fields": {
+    "employee_id": "EMP175",
+    "name": "Rahul Patel",
+    "email": "employee175@example.com",
+    "phone": "9876510175",
+    "department": "Engineering",
+    "designation": "Operations Executive",
+    "date_of_joining": "2024-12-02",
+    "salary": "108317.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 177,
+  "fields": {
+    "employee_id": "EMP176",
+    "name": "Nitin Shah",
+    "email": "employee176@example.com",
+    "phone": "9876510176",
+    "department": "Finance",
+    "designation": "Team Lead",
+    "date_of_joining": "2021-06-12",
+    "salary": "38168.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 178,
+  "fields": {
+    "employee_id": "EMP177",
+    "name": "Abhishek Shah",
+    "email": "employee177@example.com",
+    "phone": "9876510177",
+    "department": "Finance",
+    "designation": "Team Lead",
+    "date_of_joining": "2021-11-06",
+    "salary": "114078.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 179,
+  "fields": {
+    "employee_id": "EMP178",
+    "name": "Mohit Joshi",
+    "email": "employee178@example.com",
+    "phone": "9876510178",
+    "department": "Engineering",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2019-03-06",
+    "salary": "97279.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 180,
+  "fields": {
+    "employee_id": "EMP179",
+    "name": "Divya Gupta",
+    "email": "employee179@example.com",
+    "phone": "9876510179",
+    "department": "Finance",
+    "designation": "Content Strategist",
+    "date_of_joining": "2021-07-22",
+    "salary": "110982.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 181,
+  "fields": {
+    "employee_id": "EMP180",
+    "name": "Rohit Kaur",
+    "email": "employee180@example.com",
+    "phone": "9876510180",
+    "department": "Sales",
+    "designation": "Software Developer",
+    "date_of_joining": "2024-02-20",
+    "salary": "63530.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 182,
+  "fields": {
+    "employee_id": "EMP181",
+    "name": "Kavya Joshi",
+    "email": "employee181@example.com",
+    "phone": "9876510181",
+    "department": "Operations",
+    "designation": "Data Scientist",
+    "date_of_joining": "2020-10-29",
+    "salary": "101875.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 183,
+  "fields": {
+    "employee_id": "EMP182",
+    "name": "Ishaan Sharma",
+    "email": "employee182@example.com",
+    "phone": "9876510182",
+    "department": "HR",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2022-07-09",
+    "salary": "117546.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 184,
+  "fields": {
+    "employee_id": "EMP183",
+    "name": "Shivam Yadav",
+    "email": "employee183@example.com",
+    "phone": "9876510183",
+    "department": "Engineering",
+    "designation": "Software Developer",
+    "date_of_joining": "2021-05-04",
+    "salary": "50824.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 185,
+  "fields": {
+    "employee_id": "EMP184",
+    "name": "Manish Agarwal",
+    "email": "employee184@example.com",
+    "phone": "9876510184",
+    "department": "Operations",
+    "designation": "Operations Executive",
+    "date_of_joining": "2020-05-23",
+    "salary": "74908.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 186,
+  "fields": {
+    "employee_id": "EMP185",
+    "name": "Zoya Shah",
+    "email": "employee185@example.com",
+    "phone": "9876510185",
+    "department": "Operations",
+    "designation": "Sales Manager",
+    "date_of_joining": "2020-07-24",
+    "salary": "37070.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 187,
+  "fields": {
+    "employee_id": "EMP186",
+    "name": "Ishita Agarwal",
+    "email": "employee186@example.com",
+    "phone": "9876510186",
+    "department": "Marketing",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2021-07-26",
+    "salary": "72802.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 188,
+  "fields": {
+    "employee_id": "EMP187",
+    "name": "Manish Tiwari",
+    "email": "employee187@example.com",
+    "phone": "9876510187",
+    "department": "Engineering",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2021-01-20",
+    "salary": "146990.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 189,
+  "fields": {
+    "employee_id": "EMP188",
+    "name": "Ananya Chopra",
+    "email": "employee188@example.com",
+    "phone": "9876510188",
+    "department": "Customer Support",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2025-09-15",
+    "salary": "81935.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 190,
+  "fields": {
+    "employee_id": "EMP189",
+    "name": "Harsh Das",
+    "email": "employee189@example.com",
+    "phone": "9876510189",
+    "department": "IT",
+    "designation": "Backend Developer",
+    "date_of_joining": "2024-11-27",
+    "salary": "40846.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 191,
+  "fields": {
+    "employee_id": "EMP190",
+    "name": "Siddharth Joshi",
+    "email": "employee190@example.com",
+    "phone": "9876510190",
+    "department": "Data Science",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2021-10-10",
+    "salary": "109882.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 192,
+  "fields": {
+    "employee_id": "EMP191",
+    "name": "Manish Kapoor",
+    "email": "employee191@example.com",
+    "phone": "9876510191",
+    "department": "Operations",
+    "designation": "Content Strategist",
+    "date_of_joining": "2020-03-23",
+    "salary": "39238.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 193,
+  "fields": {
+    "employee_id": "EMP192",
+    "name": "Priya Rao",
+    "email": "employee192@example.com",
+    "phone": "9876510192",
+    "department": "Finance",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2019-06-18",
+    "salary": "55522.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 194,
+  "fields": {
+    "employee_id": "EMP193",
+    "name": "Dhruv Kaur",
+    "email": "employee193@example.com",
+    "phone": "9876510193",
+    "department": "Engineering",
+    "designation": "Team Lead",
+    "date_of_joining": "2019-06-29",
+    "salary": "80254.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 195,
+  "fields": {
+    "employee_id": "EMP194",
+    "name": "Rahul Mishra",
+    "email": "employee194@example.com",
+    "phone": "9876510194",
+    "department": "Engineering",
+    "designation": "Recruiter",
+    "date_of_joining": "2023-04-28",
+    "salary": "79193.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 196,
+  "fields": {
+    "employee_id": "EMP195",
+    "name": "Kavya Jain",
+    "email": "employee195@example.com",
+    "phone": "9876510195",
+    "department": "IT",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2022-02-18",
+    "salary": "126668.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 197,
+  "fields": {
+    "employee_id": "EMP196",
+    "name": "Zoya Mehta",
+    "email": "employee196@example.com",
+    "phone": "9876510196",
+    "department": "Administration",
+    "designation": "Business Analyst",
+    "date_of_joining": "2024-05-15",
+    "salary": "41183.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 198,
+  "fields": {
+    "employee_id": "EMP197",
+    "name": "Bhavya Joshi",
+    "email": "employee197@example.com",
+    "phone": "9876510197",
+    "department": "Finance",
+    "designation": "Operations Executive",
+    "date_of_joining": "2019-03-24",
+    "salary": "74748.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 199,
+  "fields": {
+    "employee_id": "EMP198",
+    "name": "Anjali Khanna",
+    "email": "employee198@example.com",
+    "phone": "9876510198",
+    "department": "Sales",
+    "designation": "Software Developer",
+    "date_of_joining": "2021-01-12",
+    "salary": "50888.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 200,
+  "fields": {
+    "employee_id": "EMP199",
+    "name": "Shivam Saxena",
+    "email": "employee199@example.com",
+    "phone": "9876510199",
+    "department": "Engineering",
+    "designation": "Project Manager",
+    "date_of_joining": "2020-08-17",
+    "salary": "142855.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 201,
+  "fields": {
+    "employee_id": "EMP200",
+    "name": "Komal Malhotra",
+    "email": "employee200@example.com",
+    "phone": "9876510200",
+    "department": "HR",
+    "designation": "Data Analyst",
+    "date_of_joining": "2024-08-13",
+    "salary": "141266.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 202,
+  "fields": {
+    "employee_id": "EMP201",
+    "name": "Amit Thakur",
+    "email": "employee201@example.com",
+    "phone": "9876510201",
+    "department": "HR",
+    "designation": "Team Lead",
+    "date_of_joining": "2019-04-30",
+    "salary": "49430.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 203,
+  "fields": {
+    "employee_id": "EMP202",
+    "name": "Simran Desai",
+    "email": "employee202@example.com",
+    "phone": "9876510202",
+    "department": "IT",
+    "designation": "Sales Executive",
+    "date_of_joining": "2020-12-09",
+    "salary": "83513.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 204,
+  "fields": {
+    "employee_id": "EMP203",
+    "name": "Ayush Thakur",
+    "email": "employee203@example.com",
+    "phone": "9876510203",
+    "department": "Engineering",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2022-01-05",
+    "salary": "51557.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 205,
+  "fields": {
+    "employee_id": "EMP204",
+    "name": "Divya Rao",
+    "email": "employee204@example.com",
+    "phone": "9876510204",
+    "department": "Administration",
+    "designation": "Software Developer",
+    "date_of_joining": "2019-09-12",
+    "salary": "42733.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 206,
+  "fields": {
+    "employee_id": "EMP205",
+    "name": "Mohit Kapoor",
+    "email": "employee205@example.com",
+    "phone": "9876510205",
+    "department": "Engineering",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2020-07-06",
+    "salary": "66214.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 207,
+  "fields": {
+    "employee_id": "EMP206",
+    "name": "Kartik Saxena",
+    "email": "employee206@example.com",
+    "phone": "9876510206",
+    "department": "Operations",
+    "designation": "Content Strategist",
+    "date_of_joining": "2024-09-21",
+    "salary": "131595.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 208,
+  "fields": {
+    "employee_id": "EMP207",
+    "name": "Dhruv Khanna",
+    "email": "employee207@example.com",
+    "phone": "9876510207",
+    "department": "Operations",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2020-01-03",
+    "salary": "106969.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 209,
+  "fields": {
+    "employee_id": "EMP208",
+    "name": "Komal Shah",
+    "email": "employee208@example.com",
+    "phone": "9876510208",
+    "department": "Marketing",
+    "designation": "Data Scientist",
+    "date_of_joining": "2025-10-02",
+    "salary": "146581.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 210,
+  "fields": {
+    "employee_id": "EMP209",
+    "name": "Karan Sharma",
+    "email": "employee209@example.com",
+    "phone": "9876510209",
+    "department": "Operations",
+    "designation": "Data Scientist",
+    "date_of_joining": "2020-12-21",
+    "salary": "66846.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 211,
+  "fields": {
+    "employee_id": "EMP210",
+    "name": "Ishita Das",
+    "email": "employee210@example.com",
+    "phone": "9876510210",
+    "department": "HR",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2021-10-01",
+    "salary": "37367.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 212,
+  "fields": {
+    "employee_id": "EMP211",
+    "name": "Tanvi Jain",
+    "email": "employee211@example.com",
+    "phone": "9876510211",
+    "department": "Administration",
+    "designation": "Data Analyst",
+    "date_of_joining": "2023-12-15",
+    "salary": "50293.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 213,
+  "fields": {
+    "employee_id": "EMP212",
+    "name": "Varun Kumar",
+    "email": "employee212@example.com",
+    "phone": "9876510212",
+    "department": "Operations",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2025-02-05",
+    "salary": "52527.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 214,
+  "fields": {
+    "employee_id": "EMP213",
+    "name": "Arjun Sharma",
+    "email": "employee213@example.com",
+    "phone": "9876510213",
+    "department": "Operations",
+    "designation": "Software Developer",
+    "date_of_joining": "2020-03-17",
+    "salary": "71423.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 215,
+  "fields": {
+    "employee_id": "EMP214",
+    "name": "Nikhil Verma",
+    "email": "employee214@example.com",
+    "phone": "9876510214",
+    "department": "Customer Support",
+    "designation": "Operations Executive",
+    "date_of_joining": "2019-01-15",
+    "salary": "147556.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 216,
+  "fields": {
+    "employee_id": "EMP215",
+    "name": "Shreya Sinha",
+    "email": "employee215@example.com",
+    "phone": "9876510215",
+    "department": "Sales",
+    "designation": "HR Manager",
+    "date_of_joining": "2019-08-14",
+    "salary": "96240.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 217,
+  "fields": {
+    "employee_id": "EMP216",
+    "name": "Arjun Das",
+    "email": "employee216@example.com",
+    "phone": "9876510216",
+    "department": "Data Science",
+    "designation": "QA Engineer",
+    "date_of_joining": "2022-06-20",
+    "salary": "68989.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 218,
+  "fields": {
+    "employee_id": "EMP217",
+    "name": "Amit Bhatia",
+    "email": "employee217@example.com",
+    "phone": "9876510217",
+    "department": "Finance",
+    "designation": "Data Scientist",
+    "date_of_joining": "2024-02-17",
+    "salary": "52794.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 219,
+  "fields": {
+    "employee_id": "EMP218",
+    "name": "Yash Singh",
+    "email": "employee218@example.com",
+    "phone": "9876510218",
+    "department": "Customer Support",
+    "designation": "Data Scientist",
+    "date_of_joining": "2024-02-24",
+    "salary": "107036.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 220,
+  "fields": {
+    "employee_id": "EMP219",
+    "name": "Kartik Desai",
+    "email": "employee219@example.com",
+    "phone": "9876510219",
+    "department": "HR",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2022-09-21",
+    "salary": "105082.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 221,
+  "fields": {
+    "employee_id": "EMP220",
+    "name": "Ishita Nair",
+    "email": "employee220@example.com",
+    "phone": "9876510220",
+    "department": "Administration",
+    "designation": "Team Lead",
+    "date_of_joining": "2020-08-23",
+    "salary": "54698.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 222,
+  "fields": {
+    "employee_id": "EMP221",
+    "name": "Rohit Mishra",
+    "email": "employee221@example.com",
+    "phone": "9876510221",
+    "department": "Administration",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2021-07-30",
+    "salary": "49474.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 223,
+  "fields": {
+    "employee_id": "EMP222",
+    "name": "Tanvi Malhotra",
+    "email": "employee222@example.com",
+    "phone": "9876510222",
+    "department": "Sales",
+    "designation": "Sales Executive",
+    "date_of_joining": "2024-03-05",
+    "salary": "68990.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 224,
+  "fields": {
+    "employee_id": "EMP223",
+    "name": "Abhishek Desai",
+    "email": "employee223@example.com",
+    "phone": "9876510223",
+    "department": "Marketing",
+    "designation": "Software Engineer",
+    "date_of_joining": "2025-03-31",
+    "salary": "81352.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 225,
+  "fields": {
+    "employee_id": "EMP224",
+    "name": "Shreya Shah",
+    "email": "employee224@example.com",
+    "phone": "9876510224",
+    "department": "Sales",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2023-05-25",
+    "salary": "113564.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 226,
+  "fields": {
+    "employee_id": "EMP225",
+    "name": "Vivek Patel",
+    "email": "employee225@example.com",
+    "phone": "9876510225",
+    "department": "Sales",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2021-10-30",
+    "salary": "85485.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 227,
+  "fields": {
+    "employee_id": "EMP226",
+    "name": "Tanya Menon",
+    "email": "employee226@example.com",
+    "phone": "9876510226",
+    "department": "Sales",
+    "designation": "Data Scientist",
+    "date_of_joining": "2022-11-24",
+    "salary": "36406.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 228,
+  "fields": {
+    "employee_id": "EMP227",
+    "name": "Bhavya Mehta",
+    "email": "employee227@example.com",
+    "phone": "9876510227",
+    "department": "Administration",
+    "designation": "HR Manager",
+    "date_of_joining": "2024-06-11",
+    "salary": "141810.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 229,
+  "fields": {
+    "employee_id": "EMP228",
+    "name": "Rahul Kumar",
+    "email": "employee228@example.com",
+    "phone": "9876510228",
+    "department": "IT",
+    "designation": "Team Lead",
+    "date_of_joining": "2021-11-30",
+    "salary": "69946.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 230,
+  "fields": {
+    "employee_id": "EMP229",
+    "name": "Yash Patel",
+    "email": "employee229@example.com",
+    "phone": "9876510229",
+    "department": "Marketing",
+    "designation": "Sales Executive",
+    "date_of_joining": "2023-05-21",
+    "salary": "64382.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 231,
+  "fields": {
+    "employee_id": "EMP230",
+    "name": "Ishaan Kumar",
+    "email": "employee230@example.com",
+    "phone": "9876510230",
+    "department": "Finance",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2023-01-23",
+    "salary": "144453.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 232,
+  "fields": {
+    "employee_id": "EMP231",
+    "name": "Deepak Joshi",
+    "email": "employee231@example.com",
+    "phone": "9876510231",
+    "department": "Finance",
+    "designation": "QA Engineer",
+    "date_of_joining": "2020-06-03",
+    "salary": "88820.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 233,
+  "fields": {
+    "employee_id": "EMP232",
+    "name": "Bhavya Gupta",
+    "email": "employee232@example.com",
+    "phone": "9876510232",
+    "department": "Data Science",
+    "designation": "HR Executive",
+    "date_of_joining": "2021-09-06",
+    "salary": "141539.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 234,
+  "fields": {
+    "employee_id": "EMP233",
+    "name": "Harsh Jain",
+    "email": "employee233@example.com",
+    "phone": "9876510233",
+    "department": "Sales",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2024-03-20",
+    "salary": "55348.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 235,
+  "fields": {
+    "employee_id": "EMP234",
+    "name": "Karan Chopra",
+    "email": "employee234@example.com",
+    "phone": "9876510234",
+    "department": "Engineering",
+    "designation": "HR Manager",
+    "date_of_joining": "2023-04-22",
+    "salary": "144194.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 236,
+  "fields": {
+    "employee_id": "EMP235",
+    "name": "Akash Khanna",
+    "email": "employee235@example.com",
+    "phone": "9876510235",
+    "department": "Finance",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2023-10-09",
+    "salary": "133277.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 237,
+  "fields": {
+    "employee_id": "EMP236",
+    "name": "Abhishek Chopra",
+    "email": "employee236@example.com",
+    "phone": "9876510236",
+    "department": "Operations",
+    "designation": "Project Manager",
+    "date_of_joining": "2022-04-16",
+    "salary": "56861.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 238,
+  "fields": {
+    "employee_id": "EMP237",
+    "name": "Simran Gupta",
+    "email": "employee237@example.com",
+    "phone": "9876510237",
+    "department": "Data Science",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2021-06-28",
+    "salary": "56076.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 239,
+  "fields": {
+    "employee_id": "EMP238",
+    "name": "Kartik Agarwal",
+    "email": "employee238@example.com",
+    "phone": "9876510238",
+    "department": "Sales",
+    "designation": "Sales Executive",
+    "date_of_joining": "2023-04-15",
+    "salary": "92964.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 240,
+  "fields": {
+    "employee_id": "EMP239",
+    "name": "Komal Mehta",
+    "email": "employee239@example.com",
+    "phone": "9876510239",
+    "department": "Sales",
+    "designation": "Accountant",
+    "date_of_joining": "2025-07-01",
+    "salary": "67869.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 241,
+  "fields": {
+    "employee_id": "EMP240",
+    "name": "Shreya Menon",
+    "email": "employee240@example.com",
+    "phone": "9876510240",
+    "department": "Engineering",
+    "designation": "Content Strategist",
+    "date_of_joining": "2021-04-06",
+    "salary": "58151.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 242,
+  "fields": {
+    "employee_id": "EMP241",
+    "name": "Meera Rao",
+    "email": "employee241@example.com",
+    "phone": "9876510241",
+    "department": "Marketing",
+    "designation": "Accountant",
+    "date_of_joining": "2023-12-06",
+    "salary": "145533.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 243,
+  "fields": {
+    "employee_id": "EMP242",
+    "name": "Simran Shah",
+    "email": "employee242@example.com",
+    "phone": "9876510242",
+    "department": "Finance",
+    "designation": "Operations Executive",
+    "date_of_joining": "2024-10-05",
+    "salary": "46412.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 244,
+  "fields": {
+    "employee_id": "EMP243",
+    "name": "Anjali Das",
+    "email": "employee243@example.com",
+    "phone": "9876510243",
+    "department": "HR",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2021-04-12",
+    "salary": "48242.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 245,
+  "fields": {
+    "employee_id": "EMP244",
+    "name": "Anjali Menon",
+    "email": "employee244@example.com",
+    "phone": "9876510244",
+    "department": "HR",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2024-05-25",
+    "salary": "114741.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 246,
+  "fields": {
+    "employee_id": "EMP245",
+    "name": "Anjali Tiwari",
+    "email": "employee245@example.com",
+    "phone": "9876510245",
+    "department": "Administration",
+    "designation": "Business Analyst",
+    "date_of_joining": "2022-11-03",
+    "salary": "78925.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 247,
+  "fields": {
+    "employee_id": "EMP246",
+    "name": "Yash Sinha",
+    "email": "employee246@example.com",
+    "phone": "9876510246",
+    "department": "Engineering",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2020-08-23",
+    "salary": "118269.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 248,
+  "fields": {
+    "employee_id": "EMP247",
+    "name": "Nikhil Malhotra",
+    "email": "employee247@example.com",
+    "phone": "9876510247",
+    "department": "Engineering",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2023-05-07",
+    "salary": "76445.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 249,
+  "fields": {
+    "employee_id": "EMP248",
+    "name": "Simran Tiwari",
+    "email": "employee248@example.com",
+    "phone": "9876510248",
+    "department": "IT",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2021-05-16",
+    "salary": "51756.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 250,
+  "fields": {
+    "employee_id": "EMP249",
+    "name": "Ananya Chopra",
+    "email": "employee249@example.com",
+    "phone": "9876510249",
+    "department": "Data Science",
+    "designation": "System Administrator",
+    "date_of_joining": "2022-12-08",
+    "salary": "105763.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 251,
+  "fields": {
+    "employee_id": "EMP250",
+    "name": "Rohit Saxena",
+    "email": "employee250@example.com",
+    "phone": "9876510250",
+    "department": "IT",
+    "designation": "HR Manager",
+    "date_of_joining": "2023-03-04",
+    "salary": "49372.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 252,
+  "fields": {
+    "employee_id": "EMP251",
+    "name": "Pooja Sinha",
+    "email": "employee251@example.com",
+    "phone": "9876510251",
+    "department": "Administration",
+    "designation": "System Administrator",
+    "date_of_joining": "2025-01-03",
+    "salary": "146965.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 253,
+  "fields": {
+    "employee_id": "EMP252",
+    "name": "Arjun Mishra",
+    "email": "employee252@example.com",
+    "phone": "9876510252",
+    "department": "Data Science",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-03-20",
+    "salary": "97027.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 254,
+  "fields": {
+    "employee_id": "EMP253",
+    "name": "Nikhil Gupta",
+    "email": "employee253@example.com",
+    "phone": "9876510253",
+    "department": "Administration",
+    "designation": "Team Lead",
+    "date_of_joining": "2021-01-23",
+    "salary": "38163.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 255,
+  "fields": {
+    "employee_id": "EMP254",
+    "name": "Aditya Desai",
+    "email": "employee254@example.com",
+    "phone": "9876510254",
+    "department": "HR",
+    "designation": "Software Developer",
+    "date_of_joining": "2024-05-28",
+    "salary": "126312.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 256,
+  "fields": {
+    "employee_id": "EMP255",
+    "name": "Anjali Jain",
+    "email": "employee255@example.com",
+    "phone": "9876510255",
+    "department": "Sales",
+    "designation": "Recruiter",
+    "date_of_joining": "2019-11-09",
+    "salary": "81794.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 257,
+  "fields": {
+    "employee_id": "EMP256",
+    "name": "Divya Mehta",
+    "email": "employee256@example.com",
+    "phone": "9876510256",
+    "department": "Data Science",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2025-08-02",
+    "salary": "121527.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 258,
+  "fields": {
+    "employee_id": "EMP257",
+    "name": "Kavya Singh",
+    "email": "employee257@example.com",
+    "phone": "9876510257",
+    "department": "Operations",
+    "designation": "Backend Developer",
+    "date_of_joining": "2023-04-16",
+    "salary": "120610.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 259,
+  "fields": {
+    "employee_id": "EMP258",
+    "name": "Nikhil Bansal",
+    "email": "employee258@example.com",
+    "phone": "9876510258",
+    "department": "Finance",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2024-10-21",
+    "salary": "120963.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 260,
+  "fields": {
+    "employee_id": "EMP259",
+    "name": "Yash Kaur",
+    "email": "employee259@example.com",
+    "phone": "9876510259",
+    "department": "HR",
+    "designation": "Operations Executive",
+    "date_of_joining": "2023-06-08",
+    "salary": "45078.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 261,
+  "fields": {
+    "employee_id": "EMP260",
+    "name": "Dhruv Patel",
+    "email": "employee260@example.com",
+    "phone": "9876510260",
+    "department": "Sales",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2020-04-04",
+    "salary": "83264.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 262,
+  "fields": {
+    "employee_id": "EMP261",
+    "name": "Zoya Gupta",
+    "email": "employee261@example.com",
+    "phone": "9876510261",
+    "department": "Customer Support",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2024-04-05",
+    "salary": "94778.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 263,
+  "fields": {
+    "employee_id": "EMP262",
+    "name": "Pooja Gupta",
+    "email": "employee262@example.com",
+    "phone": "9876510262",
+    "department": "Finance",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2023-07-21",
+    "salary": "108542.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 264,
+  "fields": {
+    "employee_id": "EMP263",
+    "name": "Dhruv Jain",
+    "email": "employee263@example.com",
+    "phone": "9876510263",
+    "department": "Customer Support",
+    "designation": "Recruiter",
+    "date_of_joining": "2025-03-06",
+    "salary": "48878.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 265,
+  "fields": {
+    "employee_id": "EMP264",
+    "name": "Tanya Kapoor",
+    "email": "employee264@example.com",
+    "phone": "9876510264",
+    "department": "Data Science",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2019-11-10",
+    "salary": "111393.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 266,
+  "fields": {
+    "employee_id": "EMP265",
+    "name": "Priya Nair",
+    "email": "employee265@example.com",
+    "phone": "9876510265",
+    "department": "Engineering",
+    "designation": "Data Analyst",
+    "date_of_joining": "2022-10-01",
+    "salary": "132695.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 267,
+  "fields": {
+    "employee_id": "EMP266",
+    "name": "Rohit Bansal",
+    "email": "employee266@example.com",
+    "phone": "9876510266",
+    "department": "Administration",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2019-11-22",
+    "salary": "57025.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 268,
+  "fields": {
+    "employee_id": "EMP267",
+    "name": "Ishaan Jain",
+    "email": "employee267@example.com",
+    "phone": "9876510267",
+    "department": "Customer Support",
+    "designation": "Recruiter",
+    "date_of_joining": "2023-04-18",
+    "salary": "145171.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 269,
+  "fields": {
+    "employee_id": "EMP268",
+    "name": "Nitin Desai",
+    "email": "employee268@example.com",
+    "phone": "9876510268",
+    "department": "Finance",
+    "designation": "HR Manager",
+    "date_of_joining": "2024-09-23",
+    "salary": "46143.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 270,
+  "fields": {
+    "employee_id": "EMP269",
+    "name": "Amit Thakur",
+    "email": "employee269@example.com",
+    "phone": "9876510269",
+    "department": "Customer Support",
+    "designation": "Software Engineer",
+    "date_of_joining": "2024-06-18",
+    "salary": "123595.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 271,
+  "fields": {
+    "employee_id": "EMP270",
+    "name": "Zoya Nair",
+    "email": "employee270@example.com",
+    "phone": "9876510270",
+    "department": "Finance",
+    "designation": "Operations Manager",
+    "date_of_joining": "2023-06-02",
+    "salary": "96928.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 272,
+  "fields": {
+    "employee_id": "EMP271",
+    "name": "Priya Malhotra",
+    "email": "employee271@example.com",
+    "phone": "9876510271",
+    "department": "Data Science",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2022-11-04",
+    "salary": "94969.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 273,
+  "fields": {
+    "employee_id": "EMP272",
+    "name": "Riya Nair",
+    "email": "employee272@example.com",
+    "phone": "9876510272",
+    "department": "Operations",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2021-10-20",
+    "salary": "104386.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 274,
+  "fields": {
+    "employee_id": "EMP273",
+    "name": "Sneha Chawla",
+    "email": "employee273@example.com",
+    "phone": "9876510273",
+    "department": "Customer Support",
+    "designation": "Data Analyst",
+    "date_of_joining": "2021-09-26",
+    "salary": "66143.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 275,
+  "fields": {
+    "employee_id": "EMP274",
+    "name": "Kunal Tiwari",
+    "email": "employee274@example.com",
+    "phone": "9876510274",
+    "department": "IT",
+    "designation": "Project Manager",
+    "date_of_joining": "2021-08-11",
+    "salary": "88347.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 276,
+  "fields": {
+    "employee_id": "EMP275",
+    "name": "Rohan Mishra",
+    "email": "employee275@example.com",
+    "phone": "9876510275",
+    "department": "Engineering",
+    "designation": "Backend Developer",
+    "date_of_joining": "2021-10-14",
+    "salary": "110483.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 277,
+  "fields": {
+    "employee_id": "EMP276",
+    "name": "Shreya Verma",
+    "email": "employee276@example.com",
+    "phone": "9876510276",
+    "department": "Customer Support",
+    "designation": "Software Engineer",
+    "date_of_joining": "2020-08-07",
+    "salary": "133902.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 278,
+  "fields": {
+    "employee_id": "EMP277",
+    "name": "Akash Patel",
+    "email": "employee277@example.com",
+    "phone": "9876510277",
+    "department": "Sales",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2021-05-08",
+    "salary": "67320.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 279,
+  "fields": {
+    "employee_id": "EMP278",
+    "name": "Chetan Thakur",
+    "email": "employee278@example.com",
+    "phone": "9876510278",
+    "department": "Sales",
+    "designation": "Data Scientist",
+    "date_of_joining": "2025-06-21",
+    "salary": "123593.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 280,
+  "fields": {
+    "employee_id": "EMP279",
+    "name": "Akash Kapoor",
+    "email": "employee279@example.com",
+    "phone": "9876510279",
+    "department": "Sales",
+    "designation": "Accountant",
+    "date_of_joining": "2024-01-16",
+    "salary": "136786.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 281,
+  "fields": {
+    "employee_id": "EMP280",
+    "name": "Rohit Agarwal",
+    "email": "employee280@example.com",
+    "phone": "9876510280",
+    "department": "Marketing",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2025-01-18",
+    "salary": "42240.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 282,
+  "fields": {
+    "employee_id": "EMP281",
+    "name": "Rahul Bansal",
+    "email": "employee281@example.com",
+    "phone": "9876510281",
+    "department": "Operations",
+    "designation": "Content Strategist",
+    "date_of_joining": "2024-06-09",
+    "salary": "126785.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 283,
+  "fields": {
+    "employee_id": "EMP282",
+    "name": "Simran Mehta",
+    "email": "employee282@example.com",
+    "phone": "9876510282",
+    "department": "Customer Support",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2021-04-05",
+    "salary": "108100.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 284,
+  "fields": {
+    "employee_id": "EMP283",
+    "name": "Ishita Patel",
+    "email": "employee283@example.com",
+    "phone": "9876510283",
+    "department": "Finance",
+    "designation": "Business Analyst",
+    "date_of_joining": "2024-12-28",
+    "salary": "36879.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 285,
+  "fields": {
+    "employee_id": "EMP284",
+    "name": "Kunal Joshi",
+    "email": "employee284@example.com",
+    "phone": "9876510284",
+    "department": "IT",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2020-09-06",
+    "salary": "41110.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 286,
+  "fields": {
+    "employee_id": "EMP285",
+    "name": "Harsh Nair",
+    "email": "employee285@example.com",
+    "phone": "9876510285",
+    "department": "HR",
+    "designation": "Team Lead",
+    "date_of_joining": "2025-03-30",
+    "salary": "60153.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 287,
+  "fields": {
+    "employee_id": "EMP286",
+    "name": "Rohan Chopra",
+    "email": "employee286@example.com",
+    "phone": "9876510286",
+    "department": "IT",
+    "designation": "Recruiter",
+    "date_of_joining": "2019-05-04",
+    "salary": "82121.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 288,
+  "fields": {
+    "employee_id": "EMP287",
+    "name": "Ayush Chopra",
+    "email": "employee287@example.com",
+    "phone": "9876510287",
+    "department": "Data Science",
+    "designation": "System Administrator",
+    "date_of_joining": "2024-12-18",
+    "salary": "63407.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 289,
+  "fields": {
+    "employee_id": "EMP288",
+    "name": "Aditya Kapoor",
+    "email": "employee288@example.com",
+    "phone": "9876510288",
+    "department": "Engineering",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2019-12-11",
+    "salary": "144273.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 290,
+  "fields": {
+    "employee_id": "EMP289",
+    "name": "Raj Rao",
+    "email": "employee289@example.com",
+    "phone": "9876510289",
+    "department": "Operations",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2023-01-18",
+    "salary": "35006.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 291,
+  "fields": {
+    "employee_id": "EMP290",
+    "name": "Arjun Agarwal",
+    "email": "employee290@example.com",
+    "phone": "9876510290",
+    "department": "IT",
+    "designation": "Project Manager",
+    "date_of_joining": "2022-07-28",
+    "salary": "43416.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 292,
+  "fields": {
+    "employee_id": "EMP291",
+    "name": "Deepak Mehta",
+    "email": "employee291@example.com",
+    "phone": "9876510291",
+    "department": "IT",
+    "designation": "System Administrator",
+    "date_of_joining": "2019-02-03",
+    "salary": "104676.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 293,
+  "fields": {
+    "employee_id": "EMP292",
+    "name": "Naman Rao",
+    "email": "employee292@example.com",
+    "phone": "9876510292",
+    "department": "Finance",
+    "designation": "HR Executive",
+    "date_of_joining": "2021-06-17",
+    "salary": "38661.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 294,
+  "fields": {
+    "employee_id": "EMP293",
+    "name": "Mohit Bansal",
+    "email": "employee293@example.com",
+    "phone": "9876510293",
+    "department": "Administration",
+    "designation": "Sales Executive",
+    "date_of_joining": "2021-03-23",
+    "salary": "84560.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 295,
+  "fields": {
+    "employee_id": "EMP294",
+    "name": "Rahul Kapoor",
+    "email": "employee294@example.com",
+    "phone": "9876510294",
+    "department": "Operations",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-08-06",
+    "salary": "145011.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 296,
+  "fields": {
+    "employee_id": "EMP295",
+    "name": "Zoya Sharma",
+    "email": "employee295@example.com",
+    "phone": "9876510295",
+    "department": "Operations",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2023-01-20",
+    "salary": "41064.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 297,
+  "fields": {
+    "employee_id": "EMP296",
+    "name": "Priya Malhotra",
+    "email": "employee296@example.com",
+    "phone": "9876510296",
+    "department": "Marketing",
+    "designation": "Data Scientist",
+    "date_of_joining": "2022-10-09",
+    "salary": "46736.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 298,
+  "fields": {
+    "employee_id": "EMP297",
+    "name": "Simran Yadav",
+    "email": "employee297@example.com",
+    "phone": "9876510297",
+    "department": "Operations",
+    "designation": "Operations Executive",
+    "date_of_joining": "2024-05-26",
+    "salary": "108351.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 299,
+  "fields": {
+    "employee_id": "EMP298",
+    "name": "Karan Tiwari",
+    "email": "employee298@example.com",
+    "phone": "9876510298",
+    "department": "Operations",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2024-06-21",
+    "salary": "123828.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 300,
+  "fields": {
+    "employee_id": "EMP299",
+    "name": "Ananya Kaur",
+    "email": "employee299@example.com",
+    "phone": "9876510299",
+    "department": "Data Science",
+    "designation": "Sales Executive",
+    "date_of_joining": "2025-09-22",
+    "salary": "52237.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 301,
+  "fields": {
+    "employee_id": "EMP300",
+    "name": "Naman Mehta",
+    "email": "employee300@example.com",
+    "phone": "9876510300",
+    "department": "Administration",
+    "designation": "HR Manager",
+    "date_of_joining": "2021-11-23",
+    "salary": "149449.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 302,
+  "fields": {
+    "employee_id": "EMP301",
+    "name": "Raj Agarwal",
+    "email": "employee301@example.com",
+    "phone": "9876510301",
+    "department": "Administration",
+    "designation": "System Administrator",
+    "date_of_joining": "2019-02-25",
+    "salary": "126213.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 303,
+  "fields": {
+    "employee_id": "EMP302",
+    "name": "Ishita Verma",
+    "email": "employee302@example.com",
+    "phone": "9876510302",
+    "department": "Finance",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2021-07-24",
+    "salary": "130440.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 304,
+  "fields": {
+    "employee_id": "EMP303",
+    "name": "Raj Tiwari",
+    "email": "employee303@example.com",
+    "phone": "9876510303",
+    "department": "Operations",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2024-02-21",
+    "salary": "87859.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 305,
+  "fields": {
+    "employee_id": "EMP304",
+    "name": "Raj Gupta",
+    "email": "employee304@example.com",
+    "phone": "9876510304",
+    "department": "Finance",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2022-08-15",
+    "salary": "54128.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 306,
+  "fields": {
+    "employee_id": "EMP305",
+    "name": "Shivam Menon",
+    "email": "employee305@example.com",
+    "phone": "9876510305",
+    "department": "IT",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2024-10-25",
+    "salary": "107866.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 307,
+  "fields": {
+    "employee_id": "EMP306",
+    "name": "Kartik Thakur",
+    "email": "employee306@example.com",
+    "phone": "9876510306",
+    "department": "IT",
+    "designation": "Project Manager",
+    "date_of_joining": "2024-03-14",
+    "salary": "53379.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 308,
+  "fields": {
+    "employee_id": "EMP307",
+    "name": "Yash Mehta",
+    "email": "employee307@example.com",
+    "phone": "9876510307",
+    "department": "Data Science",
+    "designation": "Data Analyst",
+    "date_of_joining": "2022-04-25",
+    "salary": "111740.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 309,
+  "fields": {
+    "employee_id": "EMP308",
+    "name": "Priya Bhatia",
+    "email": "employee308@example.com",
+    "phone": "9876510308",
+    "department": "Administration",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2025-07-13",
+    "salary": "91609.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 310,
+  "fields": {
+    "employee_id": "EMP309",
+    "name": "Tanya Sinha",
+    "email": "employee309@example.com",
+    "phone": "9876510309",
+    "department": "Finance",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2022-12-26",
+    "salary": "74632.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 311,
+  "fields": {
+    "employee_id": "EMP310",
+    "name": "Abhishek Agarwal",
+    "email": "employee310@example.com",
+    "phone": "9876510310",
+    "department": "IT",
+    "designation": "Software Developer",
+    "date_of_joining": "2025-07-22",
+    "salary": "125482.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 312,
+  "fields": {
+    "employee_id": "EMP311",
+    "name": "Dhruv Shah",
+    "email": "employee311@example.com",
+    "phone": "9876510311",
+    "department": "Sales",
+    "designation": "Sales Manager",
+    "date_of_joining": "2023-06-05",
+    "salary": "88224.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 313,
+  "fields": {
+    "employee_id": "EMP312",
+    "name": "Varun Patel",
+    "email": "employee312@example.com",
+    "phone": "9876510312",
+    "department": "HR",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2021-01-14",
+    "salary": "43864.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 314,
+  "fields": {
+    "employee_id": "EMP313",
+    "name": "Ishita Shah",
+    "email": "employee313@example.com",
+    "phone": "9876510313",
+    "department": "Sales",
+    "designation": "Business Analyst",
+    "date_of_joining": "2022-03-16",
+    "salary": "124007.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 315,
+  "fields": {
+    "employee_id": "EMP314",
+    "name": "Kunal Das",
+    "email": "employee314@example.com",
+    "phone": "9876510314",
+    "department": "Customer Support",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2023-04-21",
+    "salary": "101039.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 316,
+  "fields": {
+    "employee_id": "EMP315",
+    "name": "Ishita Menon",
+    "email": "employee315@example.com",
+    "phone": "9876510315",
+    "department": "HR",
+    "designation": "Accountant",
+    "date_of_joining": "2020-09-15",
+    "salary": "118695.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 317,
+  "fields": {
+    "employee_id": "EMP316",
+    "name": "Deepak Jain",
+    "email": "employee316@example.com",
+    "phone": "9876510316",
+    "department": "Administration",
+    "designation": "System Administrator",
+    "date_of_joining": "2025-05-23",
+    "salary": "36452.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 318,
+  "fields": {
+    "employee_id": "EMP317",
+    "name": "Nitin Verma",
+    "email": "employee317@example.com",
+    "phone": "9876510317",
+    "department": "HR",
+    "designation": "Project Manager",
+    "date_of_joining": "2025-04-05",
+    "salary": "128331.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 319,
+  "fields": {
+    "employee_id": "EMP318",
+    "name": "Neha Verma",
+    "email": "employee318@example.com",
+    "phone": "9876510318",
+    "department": "Administration",
+    "designation": "Business Analyst",
+    "date_of_joining": "2022-09-16",
+    "salary": "81155.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 320,
+  "fields": {
+    "employee_id": "EMP319",
+    "name": "Manish Agarwal",
+    "email": "employee319@example.com",
+    "phone": "9876510319",
+    "department": "IT",
+    "designation": "HR Manager",
+    "date_of_joining": "2020-04-07",
+    "salary": "95835.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 321,
+  "fields": {
+    "employee_id": "EMP320",
+    "name": "Kunal Chawla",
+    "email": "employee320@example.com",
+    "phone": "9876510320",
+    "department": "IT",
+    "designation": "Team Lead",
+    "date_of_joining": "2023-08-07",
+    "salary": "138615.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 322,
+  "fields": {
+    "employee_id": "EMP321",
+    "name": "Divya Tiwari",
+    "email": "employee321@example.com",
+    "phone": "9876510321",
+    "department": "HR",
+    "designation": "Operations Manager",
+    "date_of_joining": "2019-09-12",
+    "salary": "93259.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 323,
+  "fields": {
+    "employee_id": "EMP322",
+    "name": "Rohit Rao",
+    "email": "employee322@example.com",
+    "phone": "9876510322",
+    "department": "IT",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2023-01-08",
+    "salary": "145955.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 324,
+  "fields": {
+    "employee_id": "EMP323",
+    "name": "Shreya Patel",
+    "email": "employee323@example.com",
+    "phone": "9876510323",
+    "department": "Engineering",
+    "designation": "Team Lead",
+    "date_of_joining": "2019-09-10",
+    "salary": "120208.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 325,
+  "fields": {
+    "employee_id": "EMP324",
+    "name": "Vikas Bansal",
+    "email": "employee324@example.com",
+    "phone": "9876510324",
+    "department": "Customer Support",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2021-09-12",
+    "salary": "135250.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 326,
+  "fields": {
+    "employee_id": "EMP325",
+    "name": "Nikhil Verma",
+    "email": "employee325@example.com",
+    "phone": "9876510325",
+    "department": "HR",
+    "designation": "Accountant",
+    "date_of_joining": "2020-03-21",
+    "salary": "113519.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 327,
+  "fields": {
+    "employee_id": "EMP326",
+    "name": "Shivam Sinha",
+    "email": "employee326@example.com",
+    "phone": "9876510326",
+    "department": "Finance",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2021-12-20",
+    "salary": "86010.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 328,
+  "fields": {
+    "employee_id": "EMP327",
+    "name": "Kunal Yadav",
+    "email": "employee327@example.com",
+    "phone": "9876510327",
+    "department": "Operations",
+    "designation": "Software Engineer",
+    "date_of_joining": "2019-12-20",
+    "salary": "88198.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 329,
+  "fields": {
+    "employee_id": "EMP328",
+    "name": "Rahul Saxena",
+    "email": "employee328@example.com",
+    "phone": "9876510328",
+    "department": "Finance",
+    "designation": "System Administrator",
+    "date_of_joining": "2021-08-15",
+    "salary": "42926.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 330,
+  "fields": {
+    "employee_id": "EMP329",
+    "name": "Bhavya Khanna",
+    "email": "employee329@example.com",
+    "phone": "9876510329",
+    "department": "Administration",
+    "designation": "Recruiter",
+    "date_of_joining": "2021-03-29",
+    "salary": "96269.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 331,
+  "fields": {
+    "employee_id": "EMP330",
+    "name": "Deepak Bhatia",
+    "email": "employee330@example.com",
+    "phone": "9876510330",
+    "department": "Data Science",
+    "designation": "Recruiter",
+    "date_of_joining": "2019-01-31",
+    "salary": "142201.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 332,
+  "fields": {
+    "employee_id": "EMP331",
+    "name": "Manish Jain",
+    "email": "employee331@example.com",
+    "phone": "9876510331",
+    "department": "Sales",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2022-06-15",
+    "salary": "79658.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 333,
+  "fields": {
+    "employee_id": "EMP332",
+    "name": "Meera Kapoor",
+    "email": "employee332@example.com",
+    "phone": "9876510332",
+    "department": "Marketing",
+    "designation": "Sales Manager",
+    "date_of_joining": "2021-10-31",
+    "salary": "128796.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 334,
+  "fields": {
+    "employee_id": "EMP333",
+    "name": "Akash Nair",
+    "email": "employee333@example.com",
+    "phone": "9876510333",
+    "department": "IT",
+    "designation": "Recruiter",
+    "date_of_joining": "2024-08-04",
+    "salary": "66554.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 335,
+  "fields": {
+    "employee_id": "EMP334",
+    "name": "Naman Kumar",
+    "email": "employee334@example.com",
+    "phone": "9876510334",
+    "department": "Customer Support",
+    "designation": "Data Analyst",
+    "date_of_joining": "2025-10-03",
+    "salary": "117190.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 336,
+  "fields": {
+    "employee_id": "EMP335",
+    "name": "Abhishek Saxena",
+    "email": "employee335@example.com",
+    "phone": "9876510335",
+    "department": "Marketing",
+    "designation": "Operations Manager",
+    "date_of_joining": "2021-08-14",
+    "salary": "64998.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 337,
+  "fields": {
+    "employee_id": "EMP336",
+    "name": "Meera Sinha",
+    "email": "employee336@example.com",
+    "phone": "9876510336",
+    "department": "Sales",
+    "designation": "Project Manager",
+    "date_of_joining": "2021-11-15",
+    "salary": "107955.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 338,
+  "fields": {
+    "employee_id": "EMP337",
+    "name": "Rahul Verma",
+    "email": "employee337@example.com",
+    "phone": "9876510337",
+    "department": "IT",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2020-06-17",
+    "salary": "35946.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 339,
+  "fields": {
+    "employee_id": "EMP338",
+    "name": "Manish Tiwari",
+    "email": "employee338@example.com",
+    "phone": "9876510338",
+    "department": "Sales",
+    "designation": "Operations Executive",
+    "date_of_joining": "2022-08-18",
+    "salary": "121870.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 340,
+  "fields": {
+    "employee_id": "EMP339",
+    "name": "Sneha Gupta",
+    "email": "employee339@example.com",
+    "phone": "9876510339",
+    "department": "Customer Support",
+    "designation": "HR Executive",
+    "date_of_joining": "2023-02-27",
+    "salary": "36495.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 341,
+  "fields": {
+    "employee_id": "EMP340",
+    "name": "Ayush Kumar",
+    "email": "employee340@example.com",
+    "phone": "9876510340",
+    "department": "Finance",
+    "designation": "Data Analyst",
+    "date_of_joining": "2019-08-10",
+    "salary": "71514.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 342,
+  "fields": {
+    "employee_id": "EMP341",
+    "name": "Neha Sharma",
+    "email": "employee341@example.com",
+    "phone": "9876510341",
+    "department": "Customer Support",
+    "designation": "Business Analyst",
+    "date_of_joining": "2025-02-01",
+    "salary": "133703.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 343,
+  "fields": {
+    "employee_id": "EMP342",
+    "name": "Varun Yadav",
+    "email": "employee342@example.com",
+    "phone": "9876510342",
+    "department": "Operations",
+    "designation": "Software Developer",
+    "date_of_joining": "2019-11-07",
+    "salary": "94889.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 344,
+  "fields": {
+    "employee_id": "EMP343",
+    "name": "Manish Shah",
+    "email": "employee343@example.com",
+    "phone": "9876510343",
+    "department": "Operations",
+    "designation": "Operations Executive",
+    "date_of_joining": "2020-01-16",
+    "salary": "119107.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 345,
+  "fields": {
+    "employee_id": "EMP344",
+    "name": "Abhishek Verma",
+    "email": "employee344@example.com",
+    "phone": "9876510344",
+    "department": "Data Science",
+    "designation": "QA Engineer",
+    "date_of_joining": "2020-07-30",
+    "salary": "136458.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 346,
+  "fields": {
+    "employee_id": "EMP345",
+    "name": "Riya Chawla",
+    "email": "employee345@example.com",
+    "phone": "9876510345",
+    "department": "Engineering",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2019-05-23",
+    "salary": "69971.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 347,
+  "fields": {
+    "employee_id": "EMP346",
+    "name": "Aryan Kaur",
+    "email": "employee346@example.com",
+    "phone": "9876510346",
+    "department": "Sales",
+    "designation": "Operations Executive",
+    "date_of_joining": "2020-03-28",
+    "salary": "89203.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 348,
+  "fields": {
+    "employee_id": "EMP347",
+    "name": "Mohit Bhatia",
+    "email": "employee347@example.com",
+    "phone": "9876510347",
+    "department": "Administration",
+    "designation": "Operations Manager",
+    "date_of_joining": "2019-04-13",
+    "salary": "116598.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 349,
+  "fields": {
+    "employee_id": "EMP348",
+    "name": "Ishaan Malhotra",
+    "email": "employee348@example.com",
+    "phone": "9876510348",
+    "department": "Customer Support",
+    "designation": "Data Analyst",
+    "date_of_joining": "2019-12-28",
+    "salary": "73369.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 350,
+  "fields": {
+    "employee_id": "EMP349",
+    "name": "Varun Verma",
+    "email": "employee349@example.com",
+    "phone": "9876510349",
+    "department": "Engineering",
+    "designation": "Content Strategist",
+    "date_of_joining": "2022-06-27",
+    "salary": "132640.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 351,
+  "fields": {
+    "employee_id": "EMP350",
+    "name": "Siddharth Verma",
+    "email": "employee350@example.com",
+    "phone": "9876510350",
+    "department": "Finance",
+    "designation": "Sales Executive",
+    "date_of_joining": "2020-05-28",
+    "salary": "84086.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 352,
+  "fields": {
+    "employee_id": "EMP351",
+    "name": "Neha Das",
+    "email": "employee351@example.com",
+    "phone": "9876510351",
+    "department": "Finance",
+    "designation": "Business Analyst",
+    "date_of_joining": "2019-02-14",
+    "salary": "72960.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 353,
+  "fields": {
+    "employee_id": "EMP352",
+    "name": "Vivek Saxena",
+    "email": "employee352@example.com",
+    "phone": "9876510352",
+    "department": "Marketing",
+    "designation": "Content Strategist",
+    "date_of_joining": "2019-04-12",
+    "salary": "63759.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 354,
+  "fields": {
+    "employee_id": "EMP353",
+    "name": "Varun Singh",
+    "email": "employee353@example.com",
+    "phone": "9876510353",
+    "department": "Administration",
+    "designation": "System Administrator",
+    "date_of_joining": "2024-07-03",
+    "salary": "142191.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 355,
+  "fields": {
+    "employee_id": "EMP354",
+    "name": "Rohit Sharma",
+    "email": "employee354@example.com",
+    "phone": "9876510354",
+    "department": "Engineering",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2025-10-31",
+    "salary": "98351.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 356,
+  "fields": {
+    "employee_id": "EMP355",
+    "name": "Pooja Mehta",
+    "email": "employee355@example.com",
+    "phone": "9876510355",
+    "department": "IT",
+    "designation": "QA Engineer",
+    "date_of_joining": "2022-05-15",
+    "salary": "60059.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 357,
+  "fields": {
+    "employee_id": "EMP356",
+    "name": "Sneha Kumar",
+    "email": "employee356@example.com",
+    "phone": "9876510356",
+    "department": "Sales",
+    "designation": "Content Strategist",
+    "date_of_joining": "2019-04-29",
+    "salary": "117617.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 358,
+  "fields": {
+    "employee_id": "EMP357",
+    "name": "Aarav Sinha",
+    "email": "employee357@example.com",
+    "phone": "9876510357",
+    "department": "Marketing",
+    "designation": "Content Strategist",
+    "date_of_joining": "2025-02-27",
+    "salary": "98929.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 359,
+  "fields": {
+    "employee_id": "EMP358",
+    "name": "Tanya Singh",
+    "email": "employee358@example.com",
+    "phone": "9876510358",
+    "department": "Operations",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2019-11-07",
+    "salary": "149880.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 360,
+  "fields": {
+    "employee_id": "EMP359",
+    "name": "Komal Bansal",
+    "email": "employee359@example.com",
+    "phone": "9876510359",
+    "department": "Operations",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2023-03-13",
+    "salary": "60242.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 361,
+  "fields": {
+    "employee_id": "EMP360",
+    "name": "Karan Patel",
+    "email": "employee360@example.com",
+    "phone": "9876510360",
+    "department": "HR",
+    "designation": "Content Strategist",
+    "date_of_joining": "2025-07-22",
+    "salary": "47048.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 362,
+  "fields": {
+    "employee_id": "EMP361",
+    "name": "Bhavya Jain",
+    "email": "employee361@example.com",
+    "phone": "9876510361",
+    "department": "Administration",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2021-07-23",
+    "salary": "65823.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 363,
+  "fields": {
+    "employee_id": "EMP362",
+    "name": "Arjun Shah",
+    "email": "employee362@example.com",
+    "phone": "9876510362",
+    "department": "HR",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2020-04-06",
+    "salary": "137270.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 364,
+  "fields": {
+    "employee_id": "EMP363",
+    "name": "Arjun Desai",
+    "email": "employee363@example.com",
+    "phone": "9876510363",
+    "department": "Finance",
+    "designation": "Operations Manager",
+    "date_of_joining": "2021-11-04",
+    "salary": "142529.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 365,
+  "fields": {
+    "employee_id": "EMP364",
+    "name": "Aryan Menon",
+    "email": "employee364@example.com",
+    "phone": "9876510364",
+    "department": "Sales",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2022-05-19",
+    "salary": "68712.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 366,
+  "fields": {
+    "employee_id": "EMP365",
+    "name": "Ishita Sinha",
+    "email": "employee365@example.com",
+    "phone": "9876510365",
+    "department": "IT",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2020-06-17",
+    "salary": "121286.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 367,
+  "fields": {
+    "employee_id": "EMP366",
+    "name": "Shivam Das",
+    "email": "employee366@example.com",
+    "phone": "9876510366",
+    "department": "Data Science",
+    "designation": "Accountant",
+    "date_of_joining": "2024-10-03",
+    "salary": "90782.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 368,
+  "fields": {
+    "employee_id": "EMP367",
+    "name": "Arjun Khanna",
+    "email": "employee367@example.com",
+    "phone": "9876510367",
+    "department": "Engineering",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2023-04-06",
+    "salary": "94790.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 369,
+  "fields": {
+    "employee_id": "EMP368",
+    "name": "Shreya Kumar",
+    "email": "employee368@example.com",
+    "phone": "9876510368",
+    "department": "Operations",
+    "designation": "HR Executive",
+    "date_of_joining": "2021-09-11",
+    "salary": "46282.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 370,
+  "fields": {
+    "employee_id": "EMP369",
+    "name": "Dhruv Nair",
+    "email": "employee369@example.com",
+    "phone": "9876510369",
+    "department": "IT",
+    "designation": "Team Lead",
+    "date_of_joining": "2021-04-24",
+    "salary": "55297.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 371,
+  "fields": {
+    "employee_id": "EMP370",
+    "name": "Nikhil Patel",
+    "email": "employee370@example.com",
+    "phone": "9876510370",
+    "department": "Finance",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2020-10-22",
+    "salary": "70286.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 372,
+  "fields": {
+    "employee_id": "EMP371",
+    "name": "Ananya Shah",
+    "email": "employee371@example.com",
+    "phone": "9876510371",
+    "department": "Finance",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2024-03-20",
+    "salary": "67610.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 373,
+  "fields": {
+    "employee_id": "EMP372",
+    "name": "Raj Mishra",
+    "email": "employee372@example.com",
+    "phone": "9876510372",
+    "department": "Finance",
+    "designation": "Operations Executive",
+    "date_of_joining": "2025-05-13",
+    "salary": "110769.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 374,
+  "fields": {
+    "employee_id": "EMP373",
+    "name": "Ishita Mehta",
+    "email": "employee373@example.com",
+    "phone": "9876510373",
+    "department": "HR",
+    "designation": "HR Executive",
+    "date_of_joining": "2023-06-02",
+    "salary": "79751.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 375,
+  "fields": {
+    "employee_id": "EMP374",
+    "name": "Ananya Nair",
+    "email": "employee374@example.com",
+    "phone": "9876510374",
+    "department": "Finance",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2021-09-16",
+    "salary": "125824.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 376,
+  "fields": {
+    "employee_id": "EMP375",
+    "name": "Vikas Kumar",
+    "email": "employee375@example.com",
+    "phone": "9876510375",
+    "department": "Sales",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2019-05-02",
+    "salary": "44132.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 377,
+  "fields": {
+    "employee_id": "EMP376",
+    "name": "Raj Kapoor",
+    "email": "employee376@example.com",
+    "phone": "9876510376",
+    "department": "Sales",
+    "designation": "Accountant",
+    "date_of_joining": "2025-10-30",
+    "salary": "116315.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 378,
+  "fields": {
+    "employee_id": "EMP377",
+    "name": "Aryan Yadav",
+    "email": "employee377@example.com",
+    "phone": "9876510377",
+    "department": "Engineering",
+    "designation": "Software Developer",
+    "date_of_joining": "2024-03-29",
+    "salary": "55564.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 379,
+  "fields": {
+    "employee_id": "EMP378",
+    "name": "Tanvi Verma",
+    "email": "employee378@example.com",
+    "phone": "9876510378",
+    "department": "Marketing",
+    "designation": "Data Scientist",
+    "date_of_joining": "2025-06-05",
+    "salary": "73038.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 380,
+  "fields": {
+    "employee_id": "EMP379",
+    "name": "Raj Mehta",
+    "email": "employee379@example.com",
+    "phone": "9876510379",
+    "department": "HR",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2021-08-22",
+    "salary": "124251.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 381,
+  "fields": {
+    "employee_id": "EMP380",
+    "name": "Naman Singh",
+    "email": "employee380@example.com",
+    "phone": "9876510380",
+    "department": "Engineering",
+    "designation": "Team Lead",
+    "date_of_joining": "2020-10-09",
+    "salary": "141819.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 382,
+  "fields": {
+    "employee_id": "EMP381",
+    "name": "Aryan Thakur",
+    "email": "employee381@example.com",
+    "phone": "9876510381",
+    "department": "HR",
+    "designation": "Business Analyst",
+    "date_of_joining": "2024-12-28",
+    "salary": "114819.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 383,
+  "fields": {
+    "employee_id": "EMP382",
+    "name": "Sneha Patel",
+    "email": "employee382@example.com",
+    "phone": "9876510382",
+    "department": "Marketing",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2022-01-27",
+    "salary": "41833.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 384,
+  "fields": {
+    "employee_id": "EMP383",
+    "name": "Ishaan Gupta",
+    "email": "employee383@example.com",
+    "phone": "9876510383",
+    "department": "IT",
+    "designation": "Software Developer",
+    "date_of_joining": "2022-12-10",
+    "salary": "64087.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 385,
+  "fields": {
+    "employee_id": "EMP384",
+    "name": "Amit Kumar",
+    "email": "employee384@example.com",
+    "phone": "9876510384",
+    "department": "Data Science",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2024-06-21",
+    "salary": "52136.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 386,
+  "fields": {
+    "employee_id": "EMP385",
+    "name": "Dhruv Sharma",
+    "email": "employee385@example.com",
+    "phone": "9876510385",
+    "department": "Operations",
+    "designation": "HR Manager",
+    "date_of_joining": "2024-10-21",
+    "salary": "41425.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 387,
+  "fields": {
+    "employee_id": "EMP386",
+    "name": "Siddharth Thakur",
+    "email": "employee386@example.com",
+    "phone": "9876510386",
+    "department": "Administration",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-01-18",
+    "salary": "74675.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 388,
+  "fields": {
+    "employee_id": "EMP387",
+    "name": "Bhavya Nair",
+    "email": "employee387@example.com",
+    "phone": "9876510387",
+    "department": "HR",
+    "designation": "System Administrator",
+    "date_of_joining": "2019-08-23",
+    "salary": "136850.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 389,
+  "fields": {
+    "employee_id": "EMP388",
+    "name": "Naman Saxena",
+    "email": "employee388@example.com",
+    "phone": "9876510388",
+    "department": "Engineering",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2025-03-19",
+    "salary": "80940.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 390,
+  "fields": {
+    "employee_id": "EMP389",
+    "name": "Meera Saxena",
+    "email": "employee389@example.com",
+    "phone": "9876510389",
+    "department": "Marketing",
+    "designation": "Sales Executive",
+    "date_of_joining": "2022-11-18",
+    "salary": "45930.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 391,
+  "fields": {
+    "employee_id": "EMP390",
+    "name": "Nitin Mishra",
+    "email": "employee390@example.com",
+    "phone": "9876510390",
+    "department": "Customer Support",
+    "designation": "System Administrator",
+    "date_of_joining": "2024-05-12",
+    "salary": "111436.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 392,
+  "fields": {
+    "employee_id": "EMP391",
+    "name": "Rohit Khanna",
+    "email": "employee391@example.com",
+    "phone": "9876510391",
+    "department": "Sales",
+    "designation": "QA Engineer",
+    "date_of_joining": "2020-02-08",
+    "salary": "91984.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 393,
+  "fields": {
+    "employee_id": "EMP392",
+    "name": "Ayush Bansal",
+    "email": "employee392@example.com",
+    "phone": "9876510392",
+    "department": "Customer Support",
+    "designation": "Sales Executive",
+    "date_of_joining": "2019-11-11",
+    "salary": "125192.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 394,
+  "fields": {
+    "employee_id": "EMP393",
+    "name": "Raj Gupta",
+    "email": "employee393@example.com",
+    "phone": "9876510393",
+    "department": "Engineering",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2019-04-11",
+    "salary": "76988.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 395,
+  "fields": {
+    "employee_id": "EMP394",
+    "name": "Ananya Kapoor",
+    "email": "employee394@example.com",
+    "phone": "9876510394",
+    "department": "Customer Support",
+    "designation": "System Administrator",
+    "date_of_joining": "2023-02-04",
+    "salary": "78280.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 396,
+  "fields": {
+    "employee_id": "EMP395",
+    "name": "Aditya Kapoor",
+    "email": "employee395@example.com",
+    "phone": "9876510395",
+    "department": "Administration",
+    "designation": "Software Developer",
+    "date_of_joining": "2020-09-24",
+    "salary": "81376.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 397,
+  "fields": {
+    "employee_id": "EMP396",
+    "name": "Aryan Chopra",
+    "email": "employee396@example.com",
+    "phone": "9876510396",
+    "department": "Engineering",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2021-12-07",
+    "salary": "149241.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 398,
+  "fields": {
+    "employee_id": "EMP397",
+    "name": "Aditya Das",
+    "email": "employee397@example.com",
+    "phone": "9876510397",
+    "department": "Operations",
+    "designation": "Content Strategist",
+    "date_of_joining": "2023-09-30",
+    "salary": "137057.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 399,
+  "fields": {
+    "employee_id": "EMP398",
+    "name": "Simran Gupta",
+    "email": "employee398@example.com",
+    "phone": "9876510398",
+    "department": "Data Science",
+    "designation": "Sales Manager",
+    "date_of_joining": "2024-05-22",
+    "salary": "75317.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 400,
+  "fields": {
+    "employee_id": "EMP399",
+    "name": "Dhruv Desai",
+    "email": "employee399@example.com",
+    "phone": "9876510399",
+    "department": "Operations",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2020-12-04",
+    "salary": "70851.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 401,
+  "fields": {
+    "employee_id": "EMP400",
+    "name": "Meera Das",
+    "email": "employee400@example.com",
+    "phone": "9876510400",
+    "department": "HR",
+    "designation": "Software Developer",
+    "date_of_joining": "2021-11-15",
+    "salary": "102875.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 402,
+  "fields": {
+    "employee_id": "EMP401",
+    "name": "Sakshi Desai",
+    "email": "employee401@example.com",
+    "phone": "9876510401",
+    "department": "Data Science",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2022-02-17",
+    "salary": "115065.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 403,
+  "fields": {
+    "employee_id": "EMP402",
+    "name": "Rohan Mehta",
+    "email": "employee402@example.com",
+    "phone": "9876510402",
+    "department": "IT",
+    "designation": "Operations Executive",
+    "date_of_joining": "2024-02-19",
+    "salary": "130526.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 404,
+  "fields": {
+    "employee_id": "EMP403",
+    "name": "Sakshi Patel",
+    "email": "employee403@example.com",
+    "phone": "9876510403",
+    "department": "Marketing",
+    "designation": "Team Lead",
+    "date_of_joining": "2020-05-28",
+    "salary": "96164.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 405,
+  "fields": {
+    "employee_id": "EMP404",
+    "name": "Amit Sharma",
+    "email": "employee404@example.com",
+    "phone": "9876510404",
+    "department": "Administration",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2023-10-14",
+    "salary": "46139.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 406,
+  "fields": {
+    "employee_id": "EMP405",
+    "name": "Meera Shah",
+    "email": "employee405@example.com",
+    "phone": "9876510405",
+    "department": "IT",
+    "designation": "System Administrator",
+    "date_of_joining": "2019-04-12",
+    "salary": "74223.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 407,
+  "fields": {
+    "employee_id": "EMP406",
+    "name": "Rohit Mishra",
+    "email": "employee406@example.com",
+    "phone": "9876510406",
+    "department": "Operations",
+    "designation": "Accountant",
+    "date_of_joining": "2022-03-13",
+    "salary": "139408.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 408,
+  "fields": {
+    "employee_id": "EMP407",
+    "name": "Dhruv Chawla",
+    "email": "employee407@example.com",
+    "phone": "9876510407",
+    "department": "Administration",
+    "designation": "Backend Developer",
+    "date_of_joining": "2022-12-13",
+    "salary": "138187.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 409,
+  "fields": {
+    "employee_id": "EMP408",
+    "name": "Raj Bhatia",
+    "email": "employee408@example.com",
+    "phone": "9876510408",
+    "department": "HR",
+    "designation": "Data Analyst",
+    "date_of_joining": "2021-03-30",
+    "salary": "133879.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 410,
+  "fields": {
+    "employee_id": "EMP409",
+    "name": "Rohan Gupta",
+    "email": "employee409@example.com",
+    "phone": "9876510409",
+    "department": "Sales",
+    "designation": "QA Engineer",
+    "date_of_joining": "2023-06-30",
+    "salary": "36637.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 411,
+  "fields": {
+    "employee_id": "EMP410",
+    "name": "Mohit Sharma",
+    "email": "employee410@example.com",
+    "phone": "9876510410",
+    "department": "Sales",
+    "designation": "Software Engineer",
+    "date_of_joining": "2023-08-13",
+    "salary": "147746.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 412,
+  "fields": {
+    "employee_id": "EMP411",
+    "name": "Abhishek Nair",
+    "email": "employee411@example.com",
+    "phone": "9876510411",
+    "department": "Operations",
+    "designation": "Accountant",
+    "date_of_joining": "2025-07-31",
+    "salary": "83873.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 413,
+  "fields": {
+    "employee_id": "EMP412",
+    "name": "Arjun Gupta",
+    "email": "employee412@example.com",
+    "phone": "9876510412",
+    "department": "Sales",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2020-12-03",
+    "salary": "60046.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 414,
+  "fields": {
+    "employee_id": "EMP413",
+    "name": "Karan Sharma",
+    "email": "employee413@example.com",
+    "phone": "9876510413",
+    "department": "Marketing",
+    "designation": "Software Developer",
+    "date_of_joining": "2024-12-25",
+    "salary": "40043.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 415,
+  "fields": {
+    "employee_id": "EMP414",
+    "name": "Manish Chawla",
+    "email": "employee414@example.com",
+    "phone": "9876510414",
+    "department": "Operations",
+    "designation": "QA Engineer",
+    "date_of_joining": "2022-12-22",
+    "salary": "93010.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 416,
+  "fields": {
+    "employee_id": "EMP415",
+    "name": "Siddharth Sinha",
+    "email": "employee415@example.com",
+    "phone": "9876510415",
+    "department": "Operations",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2025-06-19",
+    "salary": "94092.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 417,
+  "fields": {
+    "employee_id": "EMP416",
+    "name": "Aryan Chawla",
+    "email": "employee416@example.com",
+    "phone": "9876510416",
+    "department": "Marketing",
+    "designation": "Operations Manager",
+    "date_of_joining": "2022-11-05",
+    "salary": "124736.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 418,
+  "fields": {
+    "employee_id": "EMP417",
+    "name": "Simran Shah",
+    "email": "employee417@example.com",
+    "phone": "9876510417",
+    "department": "Marketing",
+    "designation": "Software Developer",
+    "date_of_joining": "2020-12-27",
+    "salary": "63042.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 419,
+  "fields": {
+    "employee_id": "EMP418",
+    "name": "Siddharth Chopra",
+    "email": "employee418@example.com",
+    "phone": "9876510418",
+    "department": "IT",
+    "designation": "HR Executive",
+    "date_of_joining": "2025-10-22",
+    "salary": "83066.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 420,
+  "fields": {
+    "employee_id": "EMP419",
+    "name": "Varun Chawla",
+    "email": "employee419@example.com",
+    "phone": "9876510419",
+    "department": "Marketing",
+    "designation": "Operations Executive",
+    "date_of_joining": "2019-07-05",
+    "salary": "107661.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 421,
+  "fields": {
+    "employee_id": "EMP420",
+    "name": "Rohit Shah",
+    "email": "employee420@example.com",
+    "phone": "9876510420",
+    "department": "HR",
+    "designation": "Backend Developer",
+    "date_of_joining": "2022-03-23",
+    "salary": "93683.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 422,
+  "fields": {
+    "employee_id": "EMP421",
+    "name": "Anjali Kapoor",
+    "email": "employee421@example.com",
+    "phone": "9876510421",
+    "department": "Customer Support",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2025-09-22",
+    "salary": "126778.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 423,
+  "fields": {
+    "employee_id": "EMP422",
+    "name": "Vivek Sinha",
+    "email": "employee422@example.com",
+    "phone": "9876510422",
+    "department": "Engineering",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2021-03-31",
+    "salary": "105010.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 424,
+  "fields": {
+    "employee_id": "EMP423",
+    "name": "Priya Kapoor",
+    "email": "employee423@example.com",
+    "phone": "9876510423",
+    "department": "Sales",
+    "designation": "Accountant",
+    "date_of_joining": "2020-01-06",
+    "salary": "146359.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 425,
+  "fields": {
+    "employee_id": "EMP424",
+    "name": "Ishaan Sharma",
+    "email": "employee424@example.com",
+    "phone": "9876510424",
+    "department": "Engineering",
+    "designation": "Project Manager",
+    "date_of_joining": "2024-05-24",
+    "salary": "75153.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 426,
+  "fields": {
+    "employee_id": "EMP425",
+    "name": "Shivam Malhotra",
+    "email": "employee425@example.com",
+    "phone": "9876510425",
+    "department": "Data Science",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2022-03-31",
+    "salary": "46805.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 427,
+  "fields": {
+    "employee_id": "EMP426",
+    "name": "Priya Verma",
+    "email": "employee426@example.com",
+    "phone": "9876510426",
+    "department": "Data Science",
+    "designation": "Operations Manager",
+    "date_of_joining": "2019-12-16",
+    "salary": "68736.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 428,
+  "fields": {
+    "employee_id": "EMP427",
+    "name": "Ayush Gupta",
+    "email": "employee427@example.com",
+    "phone": "9876510427",
+    "department": "Engineering",
+    "designation": "Data Analyst",
+    "date_of_joining": "2023-10-30",
+    "salary": "61910.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 429,
+  "fields": {
+    "employee_id": "EMP428",
+    "name": "Komal Bansal",
+    "email": "employee428@example.com",
+    "phone": "9876510428",
+    "department": "Finance",
+    "designation": "Business Analyst",
+    "date_of_joining": "2020-05-08",
+    "salary": "116218.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 430,
+  "fields": {
+    "employee_id": "EMP429",
+    "name": "Nikhil Yadav",
+    "email": "employee429@example.com",
+    "phone": "9876510429",
+    "department": "Data Science",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2024-10-11",
+    "salary": "53232.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 431,
+  "fields": {
+    "employee_id": "EMP430",
+    "name": "Nikhil Bhatia",
+    "email": "employee430@example.com",
+    "phone": "9876510430",
+    "department": "Data Science",
+    "designation": "Operations Executive",
+    "date_of_joining": "2023-05-13",
+    "salary": "45175.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 432,
+  "fields": {
+    "employee_id": "EMP431",
+    "name": "Aarav Singh",
+    "email": "employee431@example.com",
+    "phone": "9876510431",
+    "department": "Operations",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2020-05-02",
+    "salary": "148818.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 433,
+  "fields": {
+    "employee_id": "EMP432",
+    "name": "Kunal Chawla",
+    "email": "employee432@example.com",
+    "phone": "9876510432",
+    "department": "HR",
+    "designation": "Recruiter",
+    "date_of_joining": "2022-08-04",
+    "salary": "94120.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 434,
+  "fields": {
+    "employee_id": "EMP433",
+    "name": "Nitin Saxena",
+    "email": "employee433@example.com",
+    "phone": "9876510433",
+    "department": "IT",
+    "designation": "Software Engineer",
+    "date_of_joining": "2023-06-25",
+    "salary": "93728.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 435,
+  "fields": {
+    "employee_id": "EMP434",
+    "name": "Manish Jain",
+    "email": "employee434@example.com",
+    "phone": "9876510434",
+    "department": "Finance",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2024-12-20",
+    "salary": "122036.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 436,
+  "fields": {
+    "employee_id": "EMP435",
+    "name": "Sakshi Mishra",
+    "email": "employee435@example.com",
+    "phone": "9876510435",
+    "department": "Finance",
+    "designation": "Team Lead",
+    "date_of_joining": "2022-02-16",
+    "salary": "96377.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 437,
+  "fields": {
+    "employee_id": "EMP436",
+    "name": "Rohan Verma",
+    "email": "employee436@example.com",
+    "phone": "9876510436",
+    "department": "Sales",
+    "designation": "HR Manager",
+    "date_of_joining": "2019-10-01",
+    "salary": "98873.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 438,
+  "fields": {
+    "employee_id": "EMP437",
+    "name": "Aryan Bansal",
+    "email": "employee437@example.com",
+    "phone": "9876510437",
+    "department": "IT",
+    "designation": "Software Engineer",
+    "date_of_joining": "2021-07-14",
+    "salary": "112211.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 439,
+  "fields": {
+    "employee_id": "EMP438",
+    "name": "Karan Malhotra",
+    "email": "employee438@example.com",
+    "phone": "9876510438",
+    "department": "Customer Support",
+    "designation": "Content Strategist",
+    "date_of_joining": "2024-10-07",
+    "salary": "60534.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 440,
+  "fields": {
+    "employee_id": "EMP439",
+    "name": "Kartik Mehta",
+    "email": "employee439@example.com",
+    "phone": "9876510439",
+    "department": "Customer Support",
+    "designation": "Business Analyst",
+    "date_of_joining": "2023-08-31",
+    "salary": "138916.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 441,
+  "fields": {
+    "employee_id": "EMP440",
+    "name": "Sneha Singh",
+    "email": "employee440@example.com",
+    "phone": "9876510440",
+    "department": "Customer Support",
+    "designation": "Software Developer",
+    "date_of_joining": "2024-01-04",
+    "salary": "89985.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 442,
+  "fields": {
+    "employee_id": "EMP441",
+    "name": "Tanvi Saxena",
+    "email": "employee441@example.com",
+    "phone": "9876510441",
+    "department": "Marketing",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2020-03-03",
+    "salary": "115985.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 443,
+  "fields": {
+    "employee_id": "EMP442",
+    "name": "Priya Kumar",
+    "email": "employee442@example.com",
+    "phone": "9876510442",
+    "department": "Administration",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2020-03-19",
+    "salary": "88464.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 444,
+  "fields": {
+    "employee_id": "EMP443",
+    "name": "Tanya Bhatia",
+    "email": "employee443@example.com",
+    "phone": "9876510443",
+    "department": "Marketing",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2023-12-09",
+    "salary": "138434.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 445,
+  "fields": {
+    "employee_id": "EMP444",
+    "name": "Shreya Thakur",
+    "email": "employee444@example.com",
+    "phone": "9876510444",
+    "department": "Customer Support",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2024-10-15",
+    "salary": "62860.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 446,
+  "fields": {
+    "employee_id": "EMP445",
+    "name": "Tanvi Jain",
+    "email": "employee445@example.com",
+    "phone": "9876510445",
+    "department": "Sales",
+    "designation": "Software Developer",
+    "date_of_joining": "2024-12-14",
+    "salary": "145511.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 447,
+  "fields": {
+    "employee_id": "EMP446",
+    "name": "Ishita Kapoor",
+    "email": "employee446@example.com",
+    "phone": "9876510446",
+    "department": "IT",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2019-01-26",
+    "salary": "97719.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 448,
+  "fields": {
+    "employee_id": "EMP447",
+    "name": "Vivek Thakur",
+    "email": "employee447@example.com",
+    "phone": "9876510447",
+    "department": "Sales",
+    "designation": "Sales Executive",
+    "date_of_joining": "2021-12-01",
+    "salary": "119390.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 449,
+  "fields": {
+    "employee_id": "EMP448",
+    "name": "Sneha Kaur",
+    "email": "employee448@example.com",
+    "phone": "9876510448",
+    "department": "Operations",
+    "designation": "Digital Marketing Executive",
+    "date_of_joining": "2021-12-10",
+    "salary": "131744.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 450,
+  "fields": {
+    "employee_id": "EMP449",
+    "name": "Shreya Sharma",
+    "email": "employee449@example.com",
+    "phone": "9876510449",
+    "department": "Finance",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2024-07-18",
+    "salary": "121150.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 451,
+  "fields": {
+    "employee_id": "EMP450",
+    "name": "Amit Kumar",
+    "email": "employee450@example.com",
+    "phone": "9876510450",
+    "department": "HR",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2021-11-02",
+    "salary": "91637.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 452,
+  "fields": {
+    "employee_id": "EMP451",
+    "name": "Pooja Bansal",
+    "email": "employee451@example.com",
+    "phone": "9876510451",
+    "department": "Customer Support",
+    "designation": "Data Analyst",
+    "date_of_joining": "2023-09-17",
+    "salary": "76644.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 453,
+  "fields": {
+    "employee_id": "EMP452",
+    "name": "Naman Saxena",
+    "email": "employee452@example.com",
+    "phone": "9876510452",
+    "department": "HR",
+    "designation": "Accountant",
+    "date_of_joining": "2019-01-06",
+    "salary": "109343.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 454,
+  "fields": {
+    "employee_id": "EMP453",
+    "name": "Rohit Desai",
+    "email": "employee453@example.com",
+    "phone": "9876510453",
+    "department": "Data Science",
+    "designation": "HR Executive",
+    "date_of_joining": "2020-03-22",
+    "salary": "99837.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 455,
+  "fields": {
+    "employee_id": "EMP454",
+    "name": "Harsh Menon",
+    "email": "employee454@example.com",
+    "phone": "9876510454",
+    "department": "Data Science",
+    "designation": "Software Engineer",
+    "date_of_joining": "2020-01-02",
+    "salary": "73204.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 456,
+  "fields": {
+    "employee_id": "EMP455",
+    "name": "Rohit Tiwari",
+    "email": "employee455@example.com",
+    "phone": "9876510455",
+    "department": "Administration",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2025-10-15",
+    "salary": "86974.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 457,
+  "fields": {
+    "employee_id": "EMP456",
+    "name": "Arjun Nair",
+    "email": "employee456@example.com",
+    "phone": "9876510456",
+    "department": "HR",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2021-07-06",
+    "salary": "68528.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 458,
+  "fields": {
+    "employee_id": "EMP457",
+    "name": "Rohit Malhotra",
+    "email": "employee457@example.com",
+    "phone": "9876510457",
+    "department": "Operations",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2020-10-16",
+    "salary": "108920.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 459,
+  "fields": {
+    "employee_id": "EMP458",
+    "name": "Tanya Chopra",
+    "email": "employee458@example.com",
+    "phone": "9876510458",
+    "department": "Finance",
+    "designation": "Business Analyst",
+    "date_of_joining": "2024-05-02",
+    "salary": "136129.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 460,
+  "fields": {
+    "employee_id": "EMP459",
+    "name": "Tanya Patel",
+    "email": "employee459@example.com",
+    "phone": "9876510459",
+    "department": "Administration",
+    "designation": "HR Manager",
+    "date_of_joining": "2020-11-18",
+    "salary": "119230.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 461,
+  "fields": {
+    "employee_id": "EMP460",
+    "name": "Arjun Rao",
+    "email": "employee460@example.com",
+    "phone": "9876510460",
+    "department": "Marketing",
+    "designation": "Software Engineer",
+    "date_of_joining": "2019-12-06",
+    "salary": "139355.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 462,
+  "fields": {
+    "employee_id": "EMP461",
+    "name": "Kavya Jain",
+    "email": "employee461@example.com",
+    "phone": "9876510461",
+    "department": "Finance",
+    "designation": "Full Stack Developer",
+    "date_of_joining": "2020-05-09",
+    "salary": "140674.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 463,
+  "fields": {
+    "employee_id": "EMP462",
+    "name": "Rohan Chawla",
+    "email": "employee462@example.com",
+    "phone": "9876510462",
+    "department": "Data Science",
+    "designation": "Frontend Developer",
+    "date_of_joining": "2021-03-06",
+    "salary": "134442.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 464,
+  "fields": {
+    "employee_id": "EMP463",
+    "name": "Naman Verma",
+    "email": "employee463@example.com",
+    "phone": "9876510463",
+    "department": "Administration",
+    "designation": "Sales Manager",
+    "date_of_joining": "2020-09-10",
+    "salary": "138169.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 465,
+  "fields": {
+    "employee_id": "EMP464",
+    "name": "Aditya Kaur",
+    "email": "employee464@example.com",
+    "phone": "9876510464",
+    "department": "HR",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2019-03-20",
+    "salary": "116995.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 466,
+  "fields": {
+    "employee_id": "EMP465",
+    "name": "Sakshi Desai",
+    "email": "employee465@example.com",
+    "phone": "9876510465",
+    "department": "Finance",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2020-07-13",
+    "salary": "75551.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 467,
+  "fields": {
+    "employee_id": "EMP466",
+    "name": "Raj Thakur",
+    "email": "employee466@example.com",
+    "phone": "9876510466",
+    "department": "Marketing",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2022-11-12",
+    "salary": "82693.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 468,
+  "fields": {
+    "employee_id": "EMP467",
+    "name": "Bhavya Chopra",
+    "email": "employee467@example.com",
+    "phone": "9876510467",
+    "department": "Operations",
+    "designation": "HR Manager",
+    "date_of_joining": "2022-04-07",
+    "salary": "52737.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 469,
+  "fields": {
+    "employee_id": "EMP468",
+    "name": "Karan Menon",
+    "email": "employee468@example.com",
+    "phone": "9876510468",
+    "department": "Sales",
+    "designation": "Sales Executive",
+    "date_of_joining": "2022-01-27",
+    "salary": "62967.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 470,
+  "fields": {
+    "employee_id": "EMP469",
+    "name": "Yash Bhatia",
+    "email": "employee469@example.com",
+    "phone": "9876510469",
+    "department": "IT",
+    "designation": "Software Engineer",
+    "date_of_joining": "2025-09-12",
+    "salary": "98376.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 471,
+  "fields": {
+    "employee_id": "EMP470",
+    "name": "Kartik Verma",
+    "email": "employee470@example.com",
+    "phone": "9876510470",
+    "department": "Finance",
+    "designation": "Software Engineer",
+    "date_of_joining": "2025-08-13",
+    "salary": "147104.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 472,
+  "fields": {
+    "employee_id": "EMP471",
+    "name": "Aditya Tiwari",
+    "email": "employee471@example.com",
+    "phone": "9876510471",
+    "department": "Operations",
+    "designation": "Content Strategist",
+    "date_of_joining": "2025-06-15",
+    "salary": "97294.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 473,
+  "fields": {
+    "employee_id": "EMP472",
+    "name": "Dhruv Yadav",
+    "email": "employee472@example.com",
+    "phone": "9876510472",
+    "department": "IT",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2019-05-06",
+    "salary": "127299.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 474,
+  "fields": {
+    "employee_id": "EMP473",
+    "name": "Kartik Nair",
+    "email": "employee473@example.com",
+    "phone": "9876510473",
+    "department": "Customer Support",
+    "designation": "Data Analyst",
+    "date_of_joining": "2020-06-09",
+    "salary": "84127.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 475,
+  "fields": {
+    "employee_id": "EMP474",
+    "name": "Vivek Singh",
+    "email": "employee474@example.com",
+    "phone": "9876510474",
+    "department": "IT",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2024-06-03",
+    "salary": "82752.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 476,
+  "fields": {
+    "employee_id": "EMP475",
+    "name": "Rohan Joshi",
+    "email": "employee475@example.com",
+    "phone": "9876510475",
+    "department": "Finance",
+    "designation": "Project Manager",
+    "date_of_joining": "2023-11-20",
+    "salary": "89336.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 477,
+  "fields": {
+    "employee_id": "EMP476",
+    "name": "Ishaan Sinha",
+    "email": "employee476@example.com",
+    "phone": "9876510476",
+    "department": "Data Science",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2025-06-30",
+    "salary": "42825.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 478,
+  "fields": {
+    "employee_id": "EMP477",
+    "name": "Siddharth Gupta",
+    "email": "employee477@example.com",
+    "phone": "9876510477",
+    "department": "Engineering",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2019-08-05",
+    "salary": "42306.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 479,
+  "fields": {
+    "employee_id": "EMP478",
+    "name": "Rohit Saxena",
+    "email": "employee478@example.com",
+    "phone": "9876510478",
+    "department": "Administration",
+    "designation": "Business Analyst",
+    "date_of_joining": "2023-02-02",
+    "salary": "84017.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 480,
+  "fields": {
+    "employee_id": "EMP479",
+    "name": "Akash Bhatia",
+    "email": "employee479@example.com",
+    "phone": "9876510479",
+    "department": "Operations",
+    "designation": "Data Scientist",
+    "date_of_joining": "2023-02-13",
+    "salary": "88162.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 481,
+  "fields": {
+    "employee_id": "EMP480",
+    "name": "Priya Patel",
+    "email": "employee480@example.com",
+    "phone": "9876510480",
+    "department": "IT",
+    "designation": "Team Lead",
+    "date_of_joining": "2023-07-12",
+    "salary": "136294.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 482,
+  "fields": {
+    "employee_id": "EMP481",
+    "name": "Raj Menon",
+    "email": "employee481@example.com",
+    "phone": "9876510481",
+    "department": "Data Science",
+    "designation": "DevOps Engineer",
+    "date_of_joining": "2019-01-24",
+    "salary": "41728.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 483,
+  "fields": {
+    "employee_id": "EMP482",
+    "name": "Yash Das",
+    "email": "employee482@example.com",
+    "phone": "9876510482",
+    "department": "Data Science",
+    "designation": "Sales Executive",
+    "date_of_joining": "2022-08-07",
+    "salary": "106187.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 484,
+  "fields": {
+    "employee_id": "EMP483",
+    "name": "Akash Mehta",
+    "email": "employee483@example.com",
+    "phone": "9876510483",
+    "department": "Administration",
+    "designation": "Backend Developer",
+    "date_of_joining": "2021-01-28",
+    "salary": "106349.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 485,
+  "fields": {
+    "employee_id": "EMP484",
+    "name": "Kunal Gupta",
+    "email": "employee484@example.com",
+    "phone": "9876510484",
+    "department": "Sales",
+    "designation": "Financial Analyst",
+    "date_of_joining": "2022-10-27",
+    "salary": "42673.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 486,
+  "fields": {
+    "employee_id": "EMP485",
+    "name": "Yash Nair",
+    "email": "employee485@example.com",
+    "phone": "9876510485",
+    "department": "Engineering",
+    "designation": "Data Analyst",
+    "date_of_joining": "2020-06-01",
+    "salary": "148285.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 487,
+  "fields": {
+    "employee_id": "EMP486",
+    "name": "Anjali Chawla",
+    "email": "employee486@example.com",
+    "phone": "9876510486",
+    "department": "Finance",
+    "designation": "Accountant",
+    "date_of_joining": "2020-01-14",
+    "salary": "39231.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 488,
+  "fields": {
+    "employee_id": "EMP487",
+    "name": "Kartik Sinha",
+    "email": "employee487@example.com",
+    "phone": "9876510487",
+    "department": "Sales",
+    "designation": "HR Executive",
+    "date_of_joining": "2025-11-04",
+    "salary": "40433.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 489,
+  "fields": {
+    "employee_id": "EMP488",
+    "name": "Vivek Yadav",
+    "email": "employee488@example.com",
+    "phone": "9876510488",
+    "department": "Engineering",
+    "designation": "Operations Executive",
+    "date_of_joining": "2023-07-08",
+    "salary": "100142.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 490,
+  "fields": {
+    "employee_id": "EMP489",
+    "name": "Ananya Joshi",
+    "email": "employee489@example.com",
+    "phone": "9876510489",
+    "department": "Engineering",
+    "designation": "QA Engineer",
+    "date_of_joining": "2019-03-07",
+    "salary": "100004.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 491,
+  "fields": {
+    "employee_id": "EMP490",
+    "name": "Varun Kaur",
+    "email": "employee490@example.com",
+    "phone": "9876510490",
+    "department": "Administration",
+    "designation": "Recruiter",
+    "date_of_joining": "2021-12-26",
+    "salary": "116334.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 492,
+  "fields": {
+    "employee_id": "EMP491",
+    "name": "Riya Verma",
+    "email": "employee491@example.com",
+    "phone": "9876510491",
+    "department": "Data Science",
+    "designation": "Operations Manager",
+    "date_of_joining": "2022-03-05",
+    "salary": "106616.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 493,
+  "fields": {
+    "employee_id": "EMP492",
+    "name": "Chetan Mehta",
+    "email": "employee492@example.com",
+    "phone": "9876510492",
+    "department": "Customer Support",
+    "designation": "Content Strategist",
+    "date_of_joining": "2022-09-08",
+    "salary": "121223.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 494,
+  "fields": {
+    "employee_id": "EMP493",
+    "name": "Anjali Mishra",
+    "email": "employee493@example.com",
+    "phone": "9876510493",
+    "department": "Marketing",
+    "designation": "UI/UX Designer",
+    "date_of_joining": "2023-11-24",
+    "salary": "116626.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 495,
+  "fields": {
+    "employee_id": "EMP494",
+    "name": "Kunal Verma",
+    "email": "employee494@example.com",
+    "phone": "9876510494",
+    "department": "Finance",
+    "designation": "Team Lead",
+    "date_of_joining": "2022-10-05",
+    "salary": "143395.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 496,
+  "fields": {
+    "employee_id": "EMP495",
+    "name": "Naman Tiwari",
+    "email": "employee495@example.com",
+    "phone": "9876510495",
+    "department": "Data Science",
+    "designation": "Machine Learning Engineer",
+    "date_of_joining": "2024-12-28",
+    "salary": "132583.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 497,
+  "fields": {
+    "employee_id": "EMP496",
+    "name": "Rohit Gupta",
+    "email": "employee496@example.com",
+    "phone": "9876510496",
+    "department": "Marketing",
+    "designation": "Project Coordinator",
+    "date_of_joining": "2022-03-15",
+    "salary": "137334.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 498,
+  "fields": {
+    "employee_id": "EMP497",
+    "name": "Kavya Menon",
+    "email": "employee497@example.com",
+    "phone": "9876510497",
+    "department": "Administration",
+    "designation": "Project Manager",
+    "date_of_joining": "2021-01-15",
+    "salary": "70887.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 499,
+  "fields": {
+    "employee_id": "EMP498",
+    "name": "Divya Desai",
+    "email": "employee498@example.com",
+    "phone": "9876510498",
+    "department": "Administration",
+    "designation": "Accountant",
+    "date_of_joining": "2019-05-30",
+    "salary": "104666.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 500,
+  "fields": {
+    "employee_id": "EMP499",
+    "name": "Meera Das",
+    "email": "employee499@example.com",
+    "phone": "9876510499",
+    "department": "HR",
+    "designation": "Marketing Executive",
+    "date_of_joining": "2021-11-03",
+    "salary": "128475.00",
+    "is_active": false
+  }
+},
+{
+  "model": "core.employee",
+  "pk": 501,
+  "fields": {
+    "employee_id": "EMP500",
+    "name": "Kartik Bansal",
+    "email": "employee500@example.com",
+    "phone": "9876510500",
+    "department": "Data Science",
+    "designation": "Sales Executive",
+    "date_of_joining": "2025-06-21",
+    "salary": "95377.00",
+    "is_active": true
+  }
+},
+{
+  "model": "core.project",
+  "pk": 1,
+  "fields": {
+    "project_name": "HRMS",
+    "client_name": "ABC pvt.ltd",
+    "description": "A Human Resource Information System (HRIS) project description is a formal summary that outlines the goals, scope, and key deliverables of implementing or upgrading a workforce management software.",
+    "start_date": "2025-10-05",
+    "end_date": null,
+    "status": "In Progress",
+    "project_manager": 2,
+    "employees": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+},
+{
+  "model": "core.project",
+  "pk": 2,
+  "fields": {
+    "project_name": "Frontend",
+    "client_name": "CBA",
+    "description": "Frontend development",
+    "start_date": "2024-10-05",
+    "end_date": "2026-10-05",
+    "status": "Completed",
+    "project_manager": 11,
+    "employees": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ]
+  }
+},
+{
+  "model": "core.project",
+  "pk": 3,
+  "fields": {
+    "project_name": "ML",
+    "client_name": "TIF",
+    "description": "This is a ml project",
+    "start_date": "2026-08-04",
+    "end_date": null,
+    "status": "In Progress",
+    "project_manager": 18,
+    "employees": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "core.project",
+  "pk": 4,
+  "fields": {
+    "project_name": "Backend",
+    "client_name": "RIT",
+    "description": "This is a backend project",
+    "start_date": "2026-06-16",
+    "end_date": null,
+    "status": "In Progress",
+    "project_manager": 176,
+    "employees": [
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500
+    ]
+  }
+}
+]

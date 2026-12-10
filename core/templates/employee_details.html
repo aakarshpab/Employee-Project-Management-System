@@ -144,10 +144,14 @@
                     <span class="info-label">Date of Joining</span>
                     <span class="info-value tabular">{{ employee.date_of_joining }}</span>
                 </div>
+
+                {% if user.is_staff %}
                 <div class="info-item">
                     <span class="info-label">Salary</span>
                     <span class="info-value tabular">${{ employee.salary }}</span>
                 </div>
+                {% endif %}
+
                 <div class="info-item">
                     <span class="info-label">Status</span>
                     <span class="info-value">

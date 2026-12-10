@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+
+{% block title %}Sign in - Proflow{% endblock %}
+
+{% block extra_css %}
+<style>
+    .login-wrap {
+        display: flex;
+        justify-content: center;
+        padding: 3rem 0 2rem;
+    }
+
+    .login-card {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .login-body {
+        padding: 1.75rem 1.5rem 1.5rem;
+    }
+
+    .login-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        margin: 0 0 0.35rem;
+    }
+
+    .login-title span {
+        font-weight: 400;
+        color: var(--ink-secondary);
+    }
+
+    .login-sub {
+        margin: 0 0 1.25rem;
+        font-size: 0.875rem;
+        color: var(--ink-secondary);
+    }
+
+    .field {
+        margin-bottom: 1rem;
+    }
+
+    .field label {
+        display: block;
+        margin-bottom: 0.35rem;
+        font-size: 0.7rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--ink-muted);
+    }
+
+    .field input {
+        width: 100%;
+        padding: 0.65rem 0.8rem;
+        font: inherit;
+        font-size: 0.9rem;
+        color: var(--ink-primary);
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-md);
+    }
+
+    .field input:focus {
+        outline: none;
+        border-color: var(--ink-primary);
+        box-shadow: 0 0 0 3px rgba(20, 20, 19, 0.08);
+    }
+
+    .login-error {
+        margin-bottom: 1rem;
+        padding: 0.65rem 0.85rem;
+        font-size: 0.8125rem;
+        color: #991B1B;
+        background-color: #FEF2F2;
+        border: 1px solid #FECACA;
+        border-radius: var(--radius-md);
+    }
+
+    .login-btn {
+        width: 100%;
+        margin-top: 0.5rem;
+        padding: 0.7rem 1rem;
+        font-size: 0.875rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="login-wrap">
+    <div class="card login-card">
+        <div class="card-header">
+            <h3>Secure sign in</h3>
+        </div>
+        <div class="login-body">
+            <p class="page-eyebrow">Employee &amp; Project Management System</p>
+            <h1 class="login-title">Welcome back <span>to Proflow.</span></h1>
+            <p class="login-sub">Sign in with the credentials your administrator gave you.</p>
+
+            {% if form.errors %}
+                <div class="login-error">Incorrect username or password. Please try again.</div>
+            {% endif %}
+
+            <form method="post">
+                {% csrf_token %}
+                <div class="field">
+                    <label for="id_username">Username</label>
+                    <input type="text" name="username" id="id_username"
+                           autocomplete="username" required autofocus>
+                </div>
+                <div class="field">
+                    <label for="id_password">Password</label>
+                    <input type="password" name="password" id="id_password"
+                           autocomplete="current-password" required>
+                </div>
+                <input type="hidden" name="next" value="{{ next }}">
+                <button type="submit" class="btn btn-primary login-btn">Sign in</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
